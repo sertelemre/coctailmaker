@@ -15,7 +15,7 @@
       @keyframes sipIn { from { opacity: 0; } }
     </style>
     <script>
-      if (location.pathname === '/' && sessionStorage.getItem('sip-seen') !== '1' && !/[?&]skip/.test(location.search)) document.documentElement.classList.add('intro-boot');
+      if (/^\/(en\/?)?$/.test(location.pathname) && sessionStorage.getItem('sip-seen') !== '1' && !/[?&]skip/.test(location.search)) document.documentElement.classList.add('intro-boot');
     </script>
     <link rel="preload" as="image" href="/img/intro/wall.jpg" />
     <link rel="preload" as="image" href="/img/intro/glass.webp" />

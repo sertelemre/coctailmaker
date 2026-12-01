@@ -50,7 +50,7 @@ export class TimelineView {
         <div class="eras-line"><i></i></div>
         ${[...groups.entries()].map(([k, list]) => `
           <section class="era">
-            <div class="era-head"><h2 class="era-year">${eraName(k)}</h2><p class="era-note">${esc(ERA_NOTE[k] || ERA_NOTE[Math.floor(k / 50) * 50] || '')}</p><span class="era-n">${t(`${list.length} kokteyl`, `${list.length} cocktail${list.length === 1 ? '' : 's'}`)}</span></div>
+            <div class="era-head"><h2 class="era-year">${eraName(k)}</h2><p class="era-note">${esc(ERA_NOTE[k] || '')}</p><span class="era-n">${t(`${list.length} kokteyl`, `${list.length} cocktail${list.length === 1 ? '' : 's'}`)}</span></div>
             <div class="era-items">
               ${list.map((c) => `
                 <a class="era-card" href="${P.detail(c.slug)}" style="--a:${c.palette.a};--b:${c.palette.b}" data-hover data-cursor="${t('Gir', 'Enter')}">

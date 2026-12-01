@@ -535,7 +535,8 @@ export function shotLabel(ml) {
   else if (Math.abs(frac - 1 / 3) < 0.04) f = '⅓';
   if (whole === 0 && f) return `${f} shot`;
   if (whole === 0) return `${ml} ml`;
-  return `${whole}${f} shot`;
+  // İngilizcede 1'den fazlası çoğul: "1½ shots", "2 shots"
+  return `${whole}${f} shot${t('', whole > 1 || f ? 's' : '')}`;
 }
 
 export function formatAmount(ing, unit = 'ml') {

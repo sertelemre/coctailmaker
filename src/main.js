@@ -197,6 +197,8 @@ async function render({ pop = false, dive = null, first = false } = {}) {
   if (st) st.textContent = t('Ara', 'Search');
   const snd = document.querySelector('.sound-toggle span');
   if (snd) snd.textContent = t('Ses', 'Sound');
+  document.querySelector('.sound-toggle')?.setAttribute('aria-label', t('Sesi aç/kapat', 'Toggle sound'));
+  document.querySelector('.search-toggle')?.setAttribute('aria-label', t('Ara (⌘K)', 'Search (⌘K)'));
   if (isEN) {
     const tx = (sel, v) => { const e = document.querySelector(sel); if (e) e.innerHTML = v; };
     tx('.intro-load-text', 'Setting up the bar');
@@ -242,7 +244,7 @@ async function boot() {
       await ensureScene(c);
       n++;
       if (pct) pct.textContent = `${Math.round((n / first.length) * 100)}%`;
-      if (n === first.length) { const t = document.querySelector('.intro-load-text'); if (t) t.textContent = 'Bar hazır'; }
+      if (n === first.length) { const t = document.querySelector('.intro-load-text'); if (t) t.textContent = isEN ? 'The bar is ready' : 'Bar hazır'; }
     }
   })();
   const intro = runIntro({
