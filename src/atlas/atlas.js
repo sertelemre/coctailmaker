@@ -456,6 +456,29 @@ export class Atlas {
       if (near) { near.groups.push(p.g); near.n += p.g.list.length; }
       else clusters.push({ x: p.x, y: p.y, groups: [p.g], n: p.g.list.length });
     }
+    // balonları birbirine değen kümeleri de birleştir (ağırlıklı merkez), üst üste binme olmasın
+    const portalR = k >= 3.2 ? (k > 10 ? 30 : 24) : 7;
+    const rOf = (n) => (n === 1 ? portalR : 13 + Math.log2(n) * 5);
+    if (k < 11) {
+      for (let guard = 0, merged = true; merged && guard < 200; guard++) {
+        merged = false;
+        for (let i = 0; i < clusters.length && !merged; i++) {
+          for (let j = i + 1; j < clusters.length; j++) {
+            const a = clusters[i], b = clusters[j];
+            if (Math.hypot(a.x - b.x, a.y - b.y) < rOf(a.n) + rOf(b.n) + 10) {
+              const w = a.n + b.n;
+              a.x = (a.x * a.n + b.x * b.n) / w;
+              a.y = (a.y * a.n + b.y * b.n) / w;
+              a.groups.push(...b.groups);
+              a.n = w;
+              clusters.splice(j, 1);
+              merged = true;
+              break;
+            }
+          }
+        }
+      }
+    }
     const nodes = [];
     const visible = [];
     for (const c of clusters) {
@@ -483,6 +506,14 @@ export class Atlas {
         const label = c.groups.length === 1 ? c.groups[0].city : c.groups.map((g) => g.city).slice(0, 2).join(' · ') + (c.groups.length > 2 ? ' …' : '');
         nodes.push({ type: items.length === 1 ? 'dot' : 'cluster', items, item: items[0], x: c.x, y: c.y, n: items.length, label, groups: c.groups, r: items.length === 1 ? 7 : 13 + Math.log2(items.length) * 5 });
       }
+    }
+    // etiket çakışması: büyük kümeden küçüğe yerleştir, çakışanın etiketini (üzerine gelinmedikçe) gizle
+    const placed = nodes.filter((n) => n.type !== 'hub').map((n) => ({ x0: n.x - n.r, x1: n.x + n.r, y0: n.y - n.r, y1: n.y + n.r }));
+    for (const n of nodes.filter((m) => m.type === 'cluster').sort((a, b) => b.n - a.n)) {
+      const w = n.label.length * 8.6 + 10, ly = n.y + n.r + 16;
+      const rect = { x0: n.x - w / 2, x1: n.x + w / 2, y0: ly - 10, y1: ly + 3 };
+      n.hideLabel = placed.some((q) => rect.x0 < q.x1 && rect.x1 > q.x0 && rect.y0 < q.y1 && rect.y1 > q.y0);
+      if (!n.hideLabel) placed.push(rect);
     }
     this.nodes = nodes;
     this.visible = visible;
@@ -633,7 +664,7 @@ export class Atlas {
       x.textBaseline = 'alphabetic';
       x.font = '700 9.5px "Manrope Variable", sans-serif';
       x.fillStyle = hov ? '#fff' : 'rgba(255,248,235,0.75)';
-      spaced(x, n.label.toLocaleUpperCase(UPPER), n.x, n.y + r + 16, 2.5);
+      if (!n.hideLabel || hov) spaced(x, n.label.toLocaleUpperCase(UPPER), n.x, n.y + r + 16, 2.5);
     }
   }
 
