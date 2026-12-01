@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "sip-atlas",
+  "compatibility_date": "2026-12-01",
+  // Statik site: Vite çıktısı (dist) Workers static assets ile sunulur.
+  // Bilinmeyen yollar (/kokteyl/negroni, /en/atlas …) index.html'e düşer; yönlendirmeyi istemci yapar.
+  "assets": {
+    "directory": "./dist/",
+    "not_found_handling": "single-page-application"
+  }
+}

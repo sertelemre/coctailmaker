@@ -1,0 +1,890 @@
+[
+ {
+  "slug": "alexander",
+  "city": "New York",
+  "country": "USA",
+  "tagline": "A velvet dance of cognac, cacao and cream.",
+  "world": "1910s New York lobster palace · white & gold · snow on the glass",
+  "intro": "Cognac, brown crème de cacao and fresh cream, finished with grated nutmeg: the most elegant dessert in a glass. The classic known today as the Brandy Alexander was born of a gin-based ancestor.",
+  "method": "Shaken",
+  "glassName": "Coupe",
+  "garnishText": "Freshly grated nutmeg",
+  "tip": "Grate the nutmeg from a whole seed at the moment of serving: pre-ground nutmeg has long since lost its aroma and merely sits on the cream like dust.",
+  "story": [
+   {
+    "year": "1910s",
+    "title": "A toast to Phoebe Snow",
+    "text": "As the story goes, the drink was created at Rector’s, one of New York’s flamboyant ‘lobster palaces’, by bartender Troy Alexander for a dinner celebrating Phoebe Snow, the white-clad heroine of a railroad advertisement. The earliest known source for this story is a 1929 newspaper column, so it remains a legend."
+   },
+   {
+    "year": "1916",
+    "title": "The first recipe",
+    "text": "Hugo Ensslin, head bartender at the Hotel Wallick, set down the Alexander in his 1916 book Recipes for Mixed Drinks with equal parts gin, white crème de cacao and sweet cream. The first Alexander, in other words, was snow-white and made with gin."
+   },
+   {
+    "year": "1930",
+    "title": "Cognac takes over",
+    "text": "Harry Craddock’s 1930 The Savoy Cocktail Book added a second, cognac-based version alongside the gin recipe. Over time the cognac Alexander pulled ahead, and the IBA today defines the recipe with cognac."
+   },
+   {
+    "year": "1974",
+    "title": "A night at the Troubadour",
+    "text": "In March 1974, at the Troubadour club in Los Angeles, John Lennon was thrown out after downing Brandy Alexanders with Harry Nilsson and heckling the Smothers Brothers’ act on stage. That night carried the drink into one of the most famous anecdotes in rock history."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "cognac",
+    "name": "Cognac"
+   },
+   {
+    "id": "cacao",
+    "name": "Brown Crème de Cacao"
+   },
+   {
+    "id": "cream",
+    "name": "Fresh Cream"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake hard for 12–15 seconds until the cream turns silky",
+   "Strain into a chilled coupe",
+   "Grate fresh nutmeg over the top"
+  ]
+ },
+ {
+  "slug": "americano",
+  "city": "Milan",
+  "country": "Italy",
+  "tagline": "A sparkling meeting of Milan and Turin.",
+  "world": "Milan gallery café · glass dome · afternoon aperitivo",
+  "intro": "Campari’s bitter red, the spice of sweet vermouth and a splash of soda. Ancestor of the Negroni, this light aperitivo is the Italian afternoon itself.",
+  "method": "Built",
+  "glassName": "Old Fashioned",
+  "garnishText": "Half an orange slice and lemon peel",
+  "tip": "Vermouth is a wine: once opened, keep it in the fridge and finish it within a few weeks. Oxidised vermouth instantly dulls an Americano’s brightness.",
+  "story": [
+   {
+    "year": "1860s",
+    "title": "Milano-Torino",
+    "text": "Gaspare Campari created his own red bitter in 1860 and paired it with Turin’s sweet vermouth at his café in Milan. Born of Milan’s bitter and Turin’s vermouth, the mix was naturally named ‘Milano-Torino’."
+   },
+   {
+    "year": "Early 20th century",
+    "title": "The Americans’ drink",
+    "text": "Once this refreshing, soda-lengthened version became a favourite of Americans visiting Italy, it came to be known as the ‘Americano’. Exactly where the name came from is disputed; the tale involving the boxer Primo Carnera is just one of many legends."
+   },
+   {
+    "year": "1919",
+    "title": "The birth of the Negroni",
+    "text": "According to the most widespread account, Count Camillo Negroni in Florence asked for gin instead of soda in his Americano, and so the Negroni was born. Although the story cannot be proven by contemporary sources, the Americano is accepted as the Negroni’s ancestor."
+   },
+   {
+    "year": "1953",
+    "title": "Bond’s first drink",
+    "text": "The first drink James Bond orders in Ian Fleming’s debut novel, Casino Royale, is an Americano. In later books Bond returns to this light aperitivo time and again."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "campari",
+    "name": "Campari Bitter"
+   },
+   {
+    "id": "vermouth",
+    "name": "Sweet Red Vermouth"
+   },
+   {
+    "id": "soda",
+    "name": "Soda Water (a splash)"
+   }
+  ],
+  "steps": [
+   "Fill an old fashioned glass with ice cubes",
+   "",
+   "",
+   "Add a splash of cold soda water",
+   "Stir gently with a bar spoon",
+   "Add the half orange slice and express the lemon peel over the glass"
+  ]
+ },
+ {
+  "slug": "angel-face",
+  "city": "London",
+  "country": "England",
+  "tagline": "The face of an angel, the strength of a devil.",
+  "world": "1930 London hotel · apricot & silver Art Deco · dawn light",
+  "intro": "Equal parts gin, apricot brandy and calvados, Normandy’s apple brandy. A Savoy classic that hides a powerful character behind its soft, fruity face.",
+  "method": "Shaken",
+  "glassName": "Cocktail Glass",
+  "garnishText": "No garnish (IBA)",
+  "tip": "The ‘apricot brandy’ here is a sweetened apricot liqueur. Use a dry, unsweetened apricot eau-de-vie and you lose the sweetness that holds the balance, leaving the drink far too harsh.",
+  "story": [
+   {
+    "year": "1920",
+    "title": "The bartender who crossed the Atlantic",
+    "text": "When Prohibition began in America, English bartender Harry Craddock left the USA, where he had worked for years, returned to England and in 1920 began working at the American Bar of London’s Savoy Hotel. He soon became one of the city’s most famous bartenders."
+   },
+   {
+    "year": "1930",
+    "title": "The Savoy Cocktail Book",
+    "text": "Craddock’s The Savoy Cocktail Book, published in 1930 with 750 recipes, is the earliest known printed record of the Angel Face. The recipe is the same as today’s: equal parts gin, apricot brandy and calvados, shaken well and strained into a cocktail glass."
+   },
+   {
+    "year": "1930s",
+    "title": "Named for whom?",
+    "text": "Who created the drink, and where its name came from, is unknown. Some credit it to Craddock; tales that the name comes from a gangster nicknamed ‘Angel Face’ are unproven legends."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "London Dry Gin"
+   },
+   {
+    "id": "apricot",
+    "name": "Apricot Brandy"
+   },
+   {
+    "id": "calvados",
+    "name": "Calvados"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake well until the shaker frosts over",
+   "Strain into a chilled cocktail glass"
+  ]
+ },
+ {
+  "slug": "aviation",
+  "city": "New York",
+  "country": "USA",
+  "tagline": "A spring sky in a glass.",
+  "world": "1916 New York rooftop terrace · lavender sky · biplane",
+  "intro": "Gin, maraschino, lemon and a bar spoon of crème de violette. With its pale lavender hue, a memento of the years when flight was still a miracle.",
+  "method": "Shaken",
+  "glassName": "Coupe",
+  "garnishText": "Maraschino cherry (optional)",
+  "tip": "Always measure the crème de violette with a bar spoon: any more and the drink turns soapy and perfumed. The goal is not purple but a pale morning sky.",
+  "story": [
+   {
+    "year": "1916",
+    "title": "Hotel Wallick",
+    "text": "Hugo Ensslin, head bartender at New York’s Hotel Wallick, set down the Aviation with gin, lemon, maraschino and crème de violette in his 1916 book Recipes for Mixed Drinks. This is the cocktail’s earliest known recipe."
+   },
+   {
+    "year": "1910s",
+    "title": "The age of flight",
+    "text": "Ensslin left no account of the name, but the drink was born in the years when aeroplanes were still a new wonder. Its name is thought to nod to the aviation fever of the era, and the pale colour lent by the violette to the sky."
+   },
+   {
+    "year": "1930",
+    "title": "The vanishing violet",
+    "text": "Harry Craddock’s 1930 The Savoy Cocktail Book left the crème de violette out of the recipe, and the drink became a pale, lemony gin sour. In post-Prohibition America, violet liqueur grew ever harder to find."
+   },
+   {
+    "year": "2007",
+    "title": "The sky returns",
+    "text": "In 2007 crème de violette re-entered the US market, and craft cocktail bartenders rediscovered the Aviation in its original lavender hue. Today it is one of the emblems of the cocktail renaissance."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "Gin"
+   },
+   {
+    "id": "maraschino",
+    "name": "Maraschino Liqueur"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   },
+   {
+    "id": "violette",
+    "name": "Crème de Violette (1 bar spoon)"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Add a bar spoon of crème de violette",
+   "Add crushed ice to the shaker",
+   "Shake with the crushed ice for 10–12 seconds",
+   "Double strain into a chilled coupe so no ice shards remain",
+   "Drop a maraschino cherry into the bottom of the glass"
+  ]
+ },
+ {
+  "slug": "bees-knees",
+  "city": "Paris",
+  "country": "France",
+  "tagline": "A honey-coloured compliment from the Jazz Age.",
+  "world": "1920s Paris, the Ritz · honey-hued salon · gold dust",
+  "intro": "Gin, honey, lemon and orange. A silky, luminous sour whose name meant ‘the very best’ in 1920s slang.",
+  "method": "Shaken",
+  "glassName": "Coupe",
+  "garnishText": "Lemon or orange peel (optional)",
+  "tip": "Honey seizes in the cold: dissolve it completely in the juices first, then add the gin and the ice. Otherwise some of the honey stays in clumps at the bottom of the shaker.",
+  "story": [
+   {
+    "year": "1920s",
+    "title": "The bee’s knees",
+    "text": "‘The bee’s knees’ was a Jazz Age American slang expression meaning ‘wonderful, the very best’. This honeyed gin sour of the Prohibition years took its name from that cheerful compliment."
+   },
+   {
+    "year": "1929",
+    "title": "Molly Brown’s drink",
+    "text": "Describing the women-only bars of Paris on 22 April 1929, the Brooklyn newspaper Standard Union credited this honey-and-lemon drink to ‘Mrs J. J. Brown of Denver and Paris’. The woman in question was Margaret Brown, the Titanic survivor remembered as ‘the Unsinkable Molly Brown’."
+   },
+   {
+    "year": "1929",
+    "title": "The Ritz’s bartender",
+    "text": "That same year, the book Cocktails de Paris, printed in France, credited the drink to Frank Meier, head bartender of the Hôtel Ritz Paris; Meier also stressed that the recipe was his in his own 1936 book, The Artistry of Mixing Drinks. Perhaps he created it for Mrs Brown, one of the Ritz’s regulars."
+   },
+   {
+    "year": "1948",
+    "title": "Enter the orange",
+    "text": "In The Fine Art of Mixing Drinks in 1948, David Embury suggested that honey was used to mask bad Prohibition-era gin; today this is considered a myth, since the drink was born in Paris. Embury recommended a little orange juice as ‘an interesting variation’, and orange features in the IBA’s recipe today."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "Dry Gin"
+   },
+   {
+    "id": "honey",
+    "name": "Honey Syrup (2 teaspoons)"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   },
+   {
+    "id": "orange",
+    "name": "Fresh Orange Juice"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Stir until the honey dissolves into the lemon and orange juices",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake hard until ice-cold",
+   "Strain into a chilled coupe",
+   "Express the lemon peel over the glass to release its oils"
+  ]
+ },
+ {
+  "slug": "bellini",
+  "city": "Venice",
+  "country": "Italy",
+  "tagline": "A Venetian sunset in a flute.",
+  "world": "Venetian lagoon · sunset · peach blush",
+  "intro": "White peach purée and ice-cold Prosecco. Named after the Renaissance painter Giovanni Bellini, it is Venice’s most elegant summer drink.",
+  "method": "Stirred",
+  "glassName": "Flute",
+  "garnishText": "No garnish (IBA)",
+  "tip": "Both the peach purée and the Prosecco must be ice-cold, and the Prosecco should be added to the purée slowly, with the vessel tilted: warm purée kills the bubbles instantly.",
+  "story": [
+   {
+    "year": "1931",
+    "title": "Repaying a debt",
+    "text": "Venetian bartender Giuseppe Cipriani lent money to Harry Pickering, a regular from Boston who had run out of funds. In February 1931 Pickering came back and repaid him with plenty to spare; Cipriani used the money to open his own bar and named it after his friend: Harry’s Bar."
+   },
+   {
+    "year": "1948",
+    "title": "A rosy painting",
+    "text": "Cipriani is believed to have created the drink, pairing white peach purée with Prosecco, between 1934 and 1948; many sources give the summer of 1948. Its pink glow reminded him of a painting by the 15th-century Venetian artist Giovanni Bellini, and so it got its name."
+   },
+   {
+    "year": "After 1948",
+    "title": "From one season to all year",
+    "text": "The Bellini was at first a Harry’s Bar special made only in white peach season, then found fame at the bar’s New York sibling too. Thanks to an enterprising Frenchman who shipped fresh white peach purée to both addresses, it became a drink for the whole year."
+   },
+   {
+    "year": "2001",
+    "title": "National heritage",
+    "text": "In 2001 the Italian government declared Harry’s Bar a national landmark. Today the Bellini is a symbol of summer evenings and long brunches all over the world."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "prosecco",
+    "name": "Prosecco"
+   },
+   {
+    "id": "peach",
+    "name": "White Peach Purée"
+   }
+  ],
+  "steps": [
+   "Put ice cubes in the mixing glass",
+   "",
+   "Slowly add the cold Prosecco",
+   "Stir very gently so as not to lose the fizz",
+   "Strain into a chilled flute"
+  ]
+ },
+ {
+  "slug": "between-the-sheets",
+  "city": "London",
+  "country": "England",
+  "tagline": "The Sidecar’s daring, after-midnight cousin.",
+  "world": "1920s London suite · silk sheets · moonlight",
+  "intro": "Cognac, white rum, triple sec and lemon: the Sidecar’s bolder, two-spirit cousin. As seductive as its name, as strong as its taste.",
+  "method": "Shaken",
+  "glassName": "Cocktail Glass",
+  "garnishText": "No garnish (IBA)",
+  "tip": "Three spirits in equal measure: here a good shake is no luxury but part of the balance. Proper dilution softens the edge of the alcohol, so use plenty of hard ice.",
+  "story": [
+   {
+    "year": "1921",
+    "title": "The Berkeley claim",
+    "text": "According to one account, the drink was created around 1921 at the bar of London’s Berkeley Hotel by a manager known as ‘Mr Polly’. No contemporary source confirming this claim has been found."
+   },
+   {
+    "year": "1929",
+    "title": "The first recipe",
+    "text": "The earliest known printed recipe appeared in Frank Shay’s 1929 book Drawn From the Wood, calling for equal parts gin, Cuban rum and orange liqueur. According to Difford’s Guide, the drink was most likely born as a gin drink during America’s Prohibition years."
+   },
+   {
+    "year": "1930",
+    "title": "The cognac version",
+    "text": "A year later, Harry Craddock’s The Savoy Cocktail Book swapped the gin for cognac: equal parts cognac, rum and orange liqueur, with a dash of lemon. Today’s framework of cognac, rum and triple sec comes from this recipe."
+   },
+   {
+    "year": "1930s",
+    "title": "Harry in Paris",
+    "text": "The drink is also often credited to Harry MacElhone, owner of Harry’s New York Bar in Paris. According to historians, rather than inventing it, MacElhone may have brought it closer to its present form by replacing the gin with cognac."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "rum",
+    "name": "White Rum"
+   },
+   {
+    "id": "cognac",
+    "name": "Cognac"
+   },
+   {
+    "id": "triple",
+    "name": "Triple Sec"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake hard and long",
+   "Strain into a chilled cocktail glass"
+  ]
+ },
+ {
+  "slug": "black-russian",
+  "city": "Brussels",
+  "country": "Belgium",
+  "tagline": "Dark as midnight, smooth as velvet.",
+  "world": "1949 Brussels · Belle Époque café · snowy night",
+  "intro": "Vodka and coffee liqueur over ice. This two-ingredient night owl is credited to a Brussels hotel in the early years of the Cold War.",
+  "method": "Built",
+  "glassName": "Old Fashioned",
+  "garnishText": "No garnish (IBA)",
+  "tip": "Use large, hard ice cubes: slow-melting ice chills the drink without watering down its velvety body. For a White Russian, float fresh cream on top and stir slowly.",
+  "story": [
+   {
+    "year": "1949",
+    "title": "Hotel Métropole",
+    "text": "The drink is credited to the Belgian bartender Gustave Tops. As the story goes, Tops created it in 1949 at the Hotel Métropole in Brussels in honour of Perle Mesta, the US ambassador to Luxembourg."
+   },
+   {
+    "year": "1956",
+    "title": "The first trace",
+    "text": "No contemporary document confirming the Brussels story has been found; according to historian Barry Popik, the drink’s first printed trace appears in a San Francisco newspaper in 1956. The name comes from its two ingredients: vodka, synonymous with Russia, and the deep black of coffee liqueur."
+   },
+   {
+    "year": "1960s",
+    "title": "A white sibling",
+    "text": "The White Russian, topped with cream, appeared in the 1960s and quickly became popular. The IBA still lists it today as a variation of the Black Russian."
+   },
+   {
+    "year": "1998",
+    "title": "A film icon",
+    "text": "The Coen brothers’ 1998 film The Big Lebowski turned the White Russian into a pop culture icon. And so the two ‘Russians’ became bar favourites once again."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "vodka",
+    "name": "Vodka"
+   },
+   {
+    "id": "coffee",
+    "name": "Coffee Liqueur"
+   }
+  ],
+  "steps": [
+   "Fill an old fashioned glass with ice cubes",
+   "",
+   "",
+   "Stir gently"
+  ]
+ },
+ {
+  "slug": "bloody-mary",
+  "city": "Paris",
+  "country": "France",
+  "tagline": "Sunday morning’s velvet-red remedy.",
+  "world": "1920s Paris American bar · Sunday morning · tomato red",
+  "intro": "Vodka, tomato juice, lemon and a pinch of fire: Worcestershire, hot sauce, celery salt and black pepper. The world’s most famous ‘morning after’ cocktail.",
+  "method": "Stirred",
+  "glassName": "Rocks",
+  "garnishText": "Celery stalk and lemon slice (optional)",
+  "tip": "Never shake tomato juice hard: it foams and its texture turns watery. Stir it, or gently ‘roll’ it between two vessels; per the IBA, if it is wanted on ice, serve it in a highball glass.",
+  "story": [
+   {
+    "year": "1921",
+    "title": "New York Bar, Paris",
+    "text": "According to the account of the New York Bar in Paris (today’s Harry’s New York Bar), French bartender Fernand Petiot first mixed vodka and tomato juice here around 1921. The origin of the name is disputed: the bar’s own story points to a regular’s sweetheart named Mary, while other theories range from Mary I to Mary Pickford."
+   },
+   {
+    "year": "1934",
+    "title": "King Cole Bar",
+    "text": "After Prohibition, Petiot began working at the King Cole Bar of New York’s St. Regis Hotel and spiced the drink with salt, black pepper, red pepper, Worcestershire sauce and lemon. It is said that when the name ‘Bloody Mary’ was deemed too crude for the hotel, the drink was served for a time as the ‘Red Snapper’."
+   },
+   {
+    "year": "1939",
+    "title": "Jessel’s vodka",
+    "text": "In a 1939 column, New York journalist Lucius Beebe mentioned comedian George Jessel’s new drink, ‘half tomato juice, half vodka’. This is one of the earliest known printed traces of the Bloody Mary; who first invented it is still disputed."
+   },
+   {
+    "year": "1960s",
+    "title": "The celery stalk",
+    "text": "Legend has it that in the Pump Room of Chicago’s Ambassador East Hotel, a guest without a swizzle stick stirred their drink with a celery stalk close at hand, and so the iconic garnish was born. No document confirms this, but celery has been an inseparable part of the Bloody Mary ever since."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "vodka",
+    "name": "Vodka"
+   },
+   {
+    "id": "tomato",
+    "name": "Tomato Juice"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   },
+   {
+    "id": "worcestershire",
+    "name": "Worcestershire Sauce"
+   },
+   {
+    "id": "hotsauce",
+    "name": "Tabasco (to taste)"
+   },
+   {
+    "id": "spice",
+    "name": "Celery Salt & Black Pepper",
+    "unit": "to taste"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Add 2 dashes of Worcestershire sauce",
+   "A few drops of Tabasco, to taste",
+   "Fill the mixing glass with ice cubes",
+   "Add the celery salt and black pepper and stir gently",
+   "Strain into a rocks glass",
+   "Garnish with a celery stalk and a lemon slice"
+  ]
+ },
+ {
+  "slug": "boulevardier",
+  "city": "Paris",
+  "country": "France",
+  "tagline": "The Negroni’s whiskey-loving elder brother, at home in Paris.",
+  "world": "1920s Paris boulevard · twilight terrace · autumn lanterns",
+  "intro": "Bourbon, Campari and sweet vermouth: an autumn classic from 1920s Paris that dresses the Negroni’s framework in the warmth of whiskey.",
+  "method": "Stirred",
+  "glassName": "Cocktail Glass",
+  "garnishText": "Orange peel (or lemon peel, if preferred)",
+  "tip": "The IBA keeps the whiskey one step ahead of the Campari and vermouth (45/30/30). Rye makes the drink drier and spicier; bourbon makes it rounder and sweeter.",
+  "story": [
+   {
+    "year": "1923",
+    "title": "Harry’s New York Bar",
+    "text": "In 1923 the Scottish bartender Harry MacElhone bought the New York Bar in Paris and renamed it Harry’s New York Bar. It soon became the meeting place of American writers, journalists and artists in Paris."
+   },
+   {
+    "year": "1927",
+    "title": "A magazine’s name",
+    "text": "Erskine Gwynne, an American writer from the Vanderbilt family, founded Boulevardier, a monthly magazine published in Paris from 1927 to 1932. Gwynne was a regular at Harry’s Bar, and his drink bore the name of his magazine."
+   },
+   {
+    "year": "1927",
+    "title": "Barflies and Cocktails",
+    "text": "The recipe first appeared in MacElhone’s Barflies and Cocktails, printed in Paris in 1927, in a piece by Arthur Moss that credited it to Gwynne: equal parts Campari, Italian vermouth and bourbon. This was roughly twenty years before the Negroni’s first printed recipe."
+   },
+   {
+    "year": "2007",
+    "title": "Rebirth",
+    "text": "Forgotten for some eighty years, the drink was brought back into the light by cocktail historian Ted Haigh in a 2007 article for Imbibe magazine. On the rise through the 2010s, the Boulevardier joined the IBA official cocktails in 2020."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "bourbon",
+    "name": "Bourbon or Rye Whiskey"
+   },
+   {
+    "id": "campari",
+    "name": "Campari Bitter"
+   },
+   {
+    "id": "vermouth",
+    "name": "Sweet Red Vermouth"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Fill the mixing glass with ice cubes",
+   "Stir for 20–30 seconds until well chilled",
+   "Strain into a chilled cocktail glass",
+   "Express the orange peel over the drink and drop it into the glass"
+  ]
+ },
+ {
+  "slug": "bramble",
+  "city": "London",
+  "country": "England",
+  "tagline": "A blackberry memory, trickling through crushed ice.",
+  "world": "1980s Soho · rainy neon night · blackberry purple",
+  "intro": "Gin, lemon and sugar, with blackberry liqueur trickling down through crushed ice. A modern British classic born of London’s 1980s cocktail renaissance.",
+  "method": "Shaken",
+  "glassName": "Old Fashioned",
+  "garnishText": "Lemon slice and blackberry (optional)",
+  "tip": "Add the crème de mûre last, without stirring: as it trickles through the crushed ice it forms purple veins, and each sip is a little different from the one before.",
+  "story": [
+   {
+    "year": "1984",
+    "title": "Fred’s Club",
+    "text": "In the mid-1980s, while head bartender at Fred’s Club in Soho, Dick Bradsell set out to create a ‘British cocktail’. According to most sources, the Bramble was born at this small club in 1984."
+   },
+   {
+    "year": "1960s",
+    "title": "Blackberries on the Isle of Wight",
+    "text": "A ‘bramble’ is a blackberry bush. Bradsell’s inspiration was the summer days of his childhood spent picking blackberries on the Isle of Wight."
+   },
+   {
+    "year": "1980s",
+    "title": "Crushed ice and a volcano",
+    "text": "The first attempt, served in a cocktail glass, did not catch on; Bradsell eventually built the drink in a small old fashioned glass over crushed ice piled up like a volcano. Having no blackberries to hand, he garnished the first Brambles with raspberries."
+   },
+   {
+    "year": "2016",
+    "title": "A master’s legacy",
+    "text": "When Dick Bradsell, also the creator of the Espresso Martini, died in 2016, he was remembered as one of the fathers of the modern London bar scene. Today the Bramble is a modern classic the world over."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "London Dry Gin"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   },
+   {
+    "id": "syrup",
+    "name": "Sugar Syrup"
+   },
+   {
+    "id": "mure",
+    "name": "Blackberry Liqueur (Crème de Mûre)"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake well",
+   "Fill an old fashioned glass to heaping with crushed ice",
+   "Strain over the crushed ice",
+   "Drizzle the blackberry liqueur over the top in a circular motion so it trickles down through the ice",
+   "Garnish with a lemon slice and a blackberry"
+  ]
+ },
+ {
+  "slug": "brandy-crusta",
+  "city": "New Orleans",
+  "country": "USA",
+  "tagline": "The sugar-crowned great-grandfather of the Sidecar.",
+  "world": "1850s New Orleans · gaslit saloon · cast-iron balconies",
+  "intro": "Brandy, maraschino, curaçao, lemon and bitters, with a sugar-crusted rim and a long peel lining the inside of the glass. From 1850s New Orleans, one of the first ‘fancy’ drinks in cocktail history.",
+  "method": "Stirred",
+  "glassName": "Slender Glass (Crusta)",
+  "garnishText": "Sugared rim and a long lemon (or orange) peel lining the inside of the glass",
+  "tip": "Prepare the sugared rim a few minutes before serving and rest the glass in the freezer: the sugar hardens into a true ‘crust’ and does not dissolve when the drink is poured.",
+  "story": [
+   {
+    "year": "1855",
+    "title": "Jewel of the South",
+    "text": "In 1855 the Trieste-born Italian bartender Joseph Santini opened his bar, the Jewel of the South, on Gravier Street in New Orleans. The Brandy Crusta was born in the 1850s, either at this bar or at Santini’s City Exchange in the French Quarter."
+   },
+   {
+    "year": "1862",
+    "title": "Jerry Thomas’s book",
+    "text": "The recipe was first published in Jerry Thomas’s 1862 Bar-Tender’s Guide, considered the world’s first cocktail book. Thomas mistakenly introduces Santini, the only bartender he names in the book, as Spanish, and spells his name ‘Santina’."
+   },
+   {
+    "year": "1922",
+    "title": "Ancestor of the Sidecar",
+    "text": "The name ‘crusta’ comes from the thick crust of sugar on the rim of the glass. The trio of brandy, orange liqueur and lemon is also the foundation of the Sidecar, which appeared in print in 1922; this is why many historians consider the Crusta the ancestor of the Sidecar, and therefore of the Margarita."
+   },
+   {
+    "year": "2019",
+    "title": "Homecoming",
+    "text": "In March 2019, bartenders Chris Hannah and Nick Detrich opened a new Jewel of the South on the edge of the French Quarter, bearing the name of Santini’s bar. Some 160 years on, the Brandy Crusta once again became the signature drink of a bar of that name."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "brandy",
+    "name": "Brandy"
+   },
+   {
+    "id": "maraschino",
+    "name": "Maraschino Liqueur"
+   },
+   {
+    "id": "curacao",
+    "name": "Orange Curaçao (1 bar spoon)"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   },
+   {
+    "id": "syrup",
+    "name": "Sugar Syrup (1 bar spoon)"
+   },
+   {
+    "id": "bitters",
+    "name": "Aromatic Bitters"
+   },
+   {
+    "id": "rimsugar",
+    "name": "Powdered Sugar (for the rim)",
+    "unit": "rim"
+   }
+  ],
+  "steps": [
+   "Rub the rim of the glass with an orange slice and dip it in powdered sugar",
+   "",
+   "",
+   "Add a bar spoon of curaçao",
+   "",
+   "Add a bar spoon of sugar syrup",
+   "2 dashes of aromatic bitters",
+   "Fill the mixing glass with ice cubes",
+   "Stir until well chilled",
+   "Strain into the sugar-rimmed glass",
+   "Curl the long lemon peel around the inside wall of the glass"
+  ]
+ },
+ {
+  "slug": "caipirinha",
+  "city": "Piracicaba",
+  "country": "Brazil",
+  "tagline": "The green, sugared soul of the Brazilian countryside.",
+  "world": "São Paulo sugarcane farm · golden hour · lush green fields",
+  "intro": "Muddled lime, white cane sugar and cachaça over crushed ice. Brazil’s national cocktail, and one of the rare drinks to be defined by law.",
+  "method": "Muddled & built",
+  "glassName": "Double Old Fashioned",
+  "garnishText": "No garnish (IBA); the muddled lime is already in the glass",
+  "tip": "Before cutting the lime, remove the white, fibrous pith at its centre: when muddled, that is the part that gives the drink most of its bitterness.",
+  "story": [
+   {
+    "year": "19th century",
+    "title": "Sugarcane country",
+    "text": "According to some historians, the drink first appeared at landowners’ festivities in the Piracicaba region of São Paulo state, famed for its sugarcane. Its name is the diminutive of ‘caipira’, the word for the state’s country folk."
+   },
+   {
+    "year": "1918",
+    "title": "From flu remedy to cocktail",
+    "text": "According to a popular account, the Caipirinha’s ancestor was a folk remedy made with lemon, garlic, honey and sugarcane spirit during the 1918 Spanish flu pandemic; where this remedy was born is also disputed. Over time the garlic and honey were dropped, and sugar was added to balance the sourness of the lemon, and ice for freshness."
+   },
+   {
+    "year": "2003",
+    "title": "A drink defined by law",
+    "text": "With Decree No. 4,851 of 2 October 2003, Brazil defined the Caipirinha as a ‘typically Brazilian drink’: one made only with cachaça, lime and sugar, at 15–36% alcohol by volume."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "cachaca",
+    "name": "Cachaça"
+   },
+   {
+    "id": "lime",
+    "name": "Lime (cut into small wedges)",
+    "unit": "whole"
+   },
+   {
+    "id": "sugar",
+    "name": "White Cane Sugar",
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Place the lime, cut into small wedges, in the glass",
+   "Add 4 teaspoons of white cane sugar on top",
+   "Gently muddle the lime and sugar; don’t shred the peel and turn it bitter",
+   "Fill the glass with crushed ice",
+   "",
+   "Stir gently to bring the ingredients together"
+  ]
+ },
+ {
+  "slug": "canchanchara",
+  "city": "Trinidad",
+  "country": "Cuba",
+  "tagline": "The honeyed clay cup of the independence fighters.",
+  "world": "Trinidad, Cuba · pastel colonial houses · clay cups",
+  "intro": "Cuban aguardiente, raw honey, lime and water, served in a clay cup with crushed ice. The emblem of the town of Trinidad, with roots reaching back to the wars of the 19th century.",
+  "method": "Built",
+  "glassName": "Clay Cup",
+  "garnishText": "Lime slice",
+  "tip": "Dissolve the honey completely in the lime and water before adding the aguardiente: honey that meets cold alcohol seizes and stays at the bottom of the cup, so no two sips are equally sweet.",
+  "story": [
+   {
+    "year": "1868–1878",
+    "title": "Drink of the mambises",
+    "text": "Tradition holds that during the Ten Years’ War against Spain, the Cuban independence fighters known as mambises mixed sugarcane aguardiente with honey and lemon. It is said that the drink was served warm in vessels made from gourds, both warming the body and easing the airways."
+   },
+   {
+    "year": "1988",
+    "title": "Town of the sugar valley",
+    "text": "Trinidad is a colonial town that rose on the wealth of the surrounding sugarcane plantations; the raw material of aguardiente comes from this valley too. The town and the nearby Valle de los Ingenios were inscribed on the UNESCO World Heritage List in 1988."
+   },
+   {
+    "year": "1980s",
+    "title": "La Canchánchara",
+    "text": "In the 1980s a tavern named La Canchánchara opened in one of Trinidad’s historic colonial houses, and the drink became synonymous with the town. It is still served there today, to live traditional Cuban music, in small clay cups recalling the fighters’ vessels."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "aguardiente",
+    "name": "Cuban Aguardiente"
+   },
+   {
+    "id": "lime",
+    "name": "Fresh Lime Juice"
+   },
+   {
+    "id": "honey",
+    "name": "Raw Honey"
+   },
+   {
+    "id": "water",
+    "name": "Water"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Dissolve the honey in the lime and water; spread the mixture over the bottom and sides of the cup",
+   "Add crushed ice",
+   "",
+   "Stir energetically from the bottom up",
+   "Garnish with a lime slice"
+  ]
+ },
+ {
+  "slug": "cardinale",
+  "city": "Rome",
+  "country": "Italy",
+  "tagline": "The cardinal-red elegance of the Via Veneto.",
+  "world": "1950s Rome, Via Veneto · Dolce Vita night · cardinal red",
+  "intro": "Gin, dry vermouth and a touch of Campari: the Negroni’s drier, more elegant Roman cousin. In its cardinal-red hue, a memento of Rome’s Dolce Vita years.",
+  "method": "Stirred",
+  "glassName": "Coupe",
+  "garnishText": "Lemon peel",
+  "tip": "If you are after the original, try a dry Mosel Riesling in place of the dry vermouth and use a 3:2:1 ratio: you will come very close to the 1950 recipe from the Excelsior.",
+  "story": [
+   {
+    "year": "1950",
+    "title": "The Holy Year",
+    "text": "According to testimonies gathered by Luca Di Francia, today’s head bartender at Rome’s Hotel Excelsior, the Cardinale was created by bartender Giovanni Raimondo at the hotel’s bar on the Via Veneto during Pope Pius XII’s Holy Year of 1950. Some sources, however, credit the drink to Harry’s Bar in Venice."
+   },
+   {
+    "year": "1950",
+    "title": "For a cardinal",
+    "text": "As the accounts have it, Raimondo created the drink for a cardinal who loved Riesling: three parts gin, two parts Riesling and one part Campari. Who the cardinal was is disputed; Difford’s Guide points to Cardinal Spellman of New York, while other sources speak of a German cardinal."
+   },
+   {
+    "year": "1950s",
+    "title": "Dolce Vita",
+    "text": "According to Di Francia, the Cardinale won great fame between 1950 and 1960 thanks to the celebrities passing through Rome. The glittering nights of the Via Veneto became the whole world’s with Fellini’s 1960 film La Dolce Vita."
+   },
+   {
+    "year": "2024",
+    "title": "On the IBA list",
+    "text": "The IBA added the Cardinale to its official cocktails, with dry vermouth taking the place of Riesling in the recipe: 40 ml gin, 20 ml dry vermouth and 10 ml Campari. The drink is still served today at the bar of the hotel where it was born."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "Gin"
+   },
+   {
+    "id": "vermouth",
+    "name": "Dry Vermouth"
+   },
+   {
+    "id": "campari",
+    "name": "Campari Bitter"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Fill the mixing glass with ice cubes",
+   "Stir until well chilled",
+   "Strain into a chilled coupe",
+   "Express the lemon peel over the drink to release its oils"
+  ]
+ }
+]

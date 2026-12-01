@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Sip Atlas — Kokteyllerin Görsel Dünya Atlası</title>
+    <meta name="description" content="12 efsane kokteyl, 12 dünya, 500 yıllık hikâye. Her tarifi adım adım izleyebileceğin lüks bir kokteyl atlası." />
+    <meta name="theme-color" content="#0a0708" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><path d='M8 10h48L34 34v16h10v4H20v-4h10V34z' fill='%23d4af37'/><circle cx='44' cy='16' r='5' fill='%23c1121f'/></svg>" />
+    <style>
+      html, body { margin: 0; background: #0a0708; }
+      html:not(.is-ready) body > * { visibility: hidden; }
+      html.intro-boot:not(.is-ready), html.intro-boot:not(.is-ready) body { background: #e9dcc0 url(/img/intro/wall.jpg) center / cover; }
+      html.is-ready #intro, html.is-ready main, html.is-ready .nav { animation: sipIn 0.55s ease; }
+      @keyframes sipIn { from { opacity: 0; } }
+    </style>
+    <script>
+      if (location.pathname === '/' && sessionStorage.getItem('sip-seen') !== '1' && !/[?&]skip/.test(location.search)) document.documentElement.classList.add('intro-boot');
+    </script>
+    <link rel="preload" as="image" href="/img/intro/wall.jpg" />
+    <link rel="preload" as="image" href="/img/intro/glass.webp" />
+  </head>
+  <body class="is-intro">
+    <canvas id="gl" aria-hidden="true"></canvas>
+    <canvas id="fx" aria-hidden="true"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- AÇILIŞ: Shake / Stir anahtarı -->
+    <section id="intro" aria-label="Açılış">
+      <div class="intro-top">
+        <div class="intro-brand"><span>Sip</span> <em>Atlas</em></div>
+        <div class="intro-load"><span class="intro-load-text">Bar hazırlanıyor</span> <b class="intro-pct">0%</b></div>
+      </div>
+      <div class="intro-center">
+        <p class="intro-eyebrow">Kokteyllerin görsel dünya atlası</p>
+        <div class="toggle" role="group" aria-label="18 yaşından büyük müsün?">
+          <button class="toggle-label" data-side="no" type="button">HAYIR</button>
+          <div class="track">
+            <div class="track-hole"></div>
+            <div class="knob" tabindex="0" role="slider" aria-label="Bardağı sürükle" aria-valuemin="-1" aria-valuemax="1" aria-valuenow="0">
+              <div class="knob-shadow"></div>
+              <div class="knob-glass"><img src="/img/intro/glass.webp" alt="" draggable="false" /></div>
+              <div class="knob-shine"></div>
+            </div>
+          </div>
+          <button class="toggle-label" data-side="yes" type="button">EVET</button>
+        </div>
+        <p class="intro-q">Önce bir soru: <em>18 yaşından büyük müsün?</em></p>
+        <p class="intro-hint"><span>←</span> hayır &nbsp;·&nbsp; bardağı sürükle &nbsp;·&nbsp; evet <span>→</span></p>
+      </div>
+      <svg class="intro-hand" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M24 30V12a4 4 0 0 1 8 0v14l1-10a4 4 0 0 1 8 .5V28l1-8a4 4 0 0 1 8 .5V40c0 10-7 18-17 18h-2c-6 0-10-3-13-8l-8-12a4 4 0 0 1 6-5l8 7z" fill="#fff" stroke="#1a1410" stroke-width="2.4" stroke-linejoin="round"/>
+        <path d="M33 40v8M40 40v8M47 40v8" stroke="#1a1410" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <div class="intro-foot">12 kokteyl · 12 dünya · 500 yıllık hikâye</div>
+    </section>
+    <div id="flood" aria-hidden="true"><svg class="flood-svg" preserveAspectRatio="none"><defs><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="14" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 26 -11" result="g"/><feComposite in="SourceGraphic" in2="g" operator="atop"/></filter></defs><g class="flood-blobs" filter="url(#goo)"></g></svg><div class="flood-swirl"></div></div>
+
+    <header class="nav">
+      <a class="nav-logo" href="/" data-hover><span>Sip</span> <em>Atlas</em></a>
+      <nav class="nav-links">
+        <a href="/atlas" data-hover>Atlas</a>
+        <a href="/kokteyller" data-hover>Kokteyller</a>
+        <a href="/zaman" data-hover>Zaman</a>
+        <a href="/rehber" data-hover>Rehber</a>
+      </nav>
+      <div class="nav-tools">
+        <button class="search-toggle" type="button" data-search data-hover aria-label="Ara (⌘K)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><span>Ara</span><kbd>⌘K</kbd></button>
+        <button class="sound-toggle" type="button" data-hover aria-label="Sesi aç/kapat"><i></i><i></i><i></i><i></i><span>Ses</span></button>
+      </div>
+    </header>
+
+    <main id="app">
+      <div id="view"></div>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb0c8"/><stop offset="1" stop-color="#d6245e"/></linearGradient>
+  </defs>
+  <path d="M3 3 L3.9 5.4 L6.3 6.3 L3.9 7.2 L3 9.6 L2.1 7.2 L-0.3 6.3 L2.1 5.4 Z" transform="translate(0.6 -2.4)" fill="#fff6d6" stroke="#150b06" stroke-width=".7"/>
+  <g transform="rotate(-16 17 17)">
+    <path d="M6.5 10.5 Q6.5 19.5 17 20.5 Q27.5 19.5 27.5 10.5 Z" fill="url(#l)"/>
+    <path d="M5.6 9.6 Q5.6 21 17 21.6 Q28.4 21 28.4 9.6" fill="none" stroke="#150b06" stroke-width="3"/>
+    <path d="M5.6 9.6 Q5.6 21 17 21.6 Q28.4 21 28.4 9.6" fill="none" stroke="#fffaf0" stroke-width="1.4"/>
+    <path d="M5.6 9.6 L28.4 9.6" stroke="#fffaf0" stroke-width="1.2" opacity=".8"/>
+    <path d="M17 21.6 L17 28.4" stroke="#150b06" stroke-width="3"/>
+    <path d="M17 21.6 L17 28.4" stroke="#fffaf0" stroke-width="1.4"/>
+    <path d="M11.6 29 L22.4 29" stroke="#150b06" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M11.6 29 L22.4 29" stroke="#fffaf0" stroke-width="1.6" stroke-linecap="round"/>
+    <ellipse cx="11" cy="13.4" rx="1.4" ry="2.6" fill="#fff" opacity=".7"/>
+  </g>
+</svg>

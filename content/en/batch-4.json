@@ -1,0 +1,710 @@
+[
+  {
+    "slug": "mary-pickford",
+    "city": "Havana",
+    "country": "Cuba",
+    "tagline": "The rosy glow of the silent screen.",
+    "world": "1920s Havana hotel · Moorish arches · silver-screen shimmer",
+    "intro": "White rum, fresh pineapple, a few drops of maraschino and a rosy touch of grenadine. The glass raised by Americans who fled to Havana during Prohibition to the silver screen’s most beloved star.",
+    "method": "Shaken",
+    "glassName": "Coupe",
+    "garnishText": "",
+    "tip": "Press the pineapple fresh and shake it well: its natural froth gives the cocktail a velvety surface. Swap ready-made red syrup for true pomegranate syrup and the color deepens while the flavor grows more refined.",
+    "story": [
+      {
+        "year": "1920",
+        "title": "Prohibition and Havana",
+        "text": "Prohibition, which took effect in the USA in 1920, sent thirsty Americans to Havana, just a short steamship ride away. The city’s hotel bars began to fill with master American bartenders who had found themselves out of work."
+      },
+      {
+        "year": "1920s",
+        "title": "A legend",
+        "text": "As the story goes, the drink was made for silent-film star Mary Pickford, “America’s Sweetheart,” while she was filming in Cuba with her husband Douglas Fairbanks and Charlie Chaplin. Travel records, however, confirm no such trip; the tale is most likely a Havana legend."
+      },
+      {
+        "year": "1928",
+        "title": "Kaufman’s signature",
+        "text": "Basil Woon’s 1928 Havana cocktail book records the recipe and credits it to Fred Kaufman, a Liverpool-born bartender working in Havana. A year earlier, a promotional booklet printed in Havana had featured a version made with rum and egg white."
+      },
+      {
+        "year": "1930",
+        "title": "Crossing to London",
+        "text": "Harry Craddock’s The Savoy Cocktail Book, published in London, took in the recipe of rum, pineapple, grenadine and a few drops of maraschino. Havana’s rosy secret thus reached Europe’s most elegant bars."
+      }
+    ],
+    "ingredients": [
+      { "id": "rum", "name": "White Rum" },
+      { "id": "pineapple", "name": "Fresh Pineapple Juice" },
+      { "id": "maraschino", "name": "Maraschino Liqueur" },
+      { "id": "grenadine", "name": "Grenadine Syrup" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake well for 12 seconds so the pineapple froths",
+      "Strain into a chilled coupe"
+    ]
+  },
+  {
+    "slug": "mimosa",
+    "city": "Paris",
+    "country": "France",
+    "tagline": "A Paris morning in a glass.",
+    "world": "1920s Paris hotel · Place Vendôme · a spring morning of mimosa sprays",
+    "intro": "Freshly squeezed orange juice and cold sparkling wine in equal measure. Named for the mimosa blossom that paints the Mediterranean spring yellow, it is the sparkling emblem of brunch.",
+    "method": "Built",
+    "glassName": "Flute",
+    "garnishText": "Orange peel (optional)",
+    "tip": "Pour the orange juice first, then add the sparkling wine slowly on top: you will barely need to stir, and the bubbles won’t escape. Both ingredients should be ice-cold.",
+    "story": [
+      {
+        "year": "1921",
+        "title": "Buck’s Club",
+        "text": "Pat McGarry, bartender at London’s Buck’s Club, is credited with creating the Buck’s Fizz in 1921, uniting orange juice and champagne. Today the IBA lists the Mimosa with the note “also known as Buck’s Fizz.”"
+      },
+      {
+        "year": "1925",
+        "title": "The Ritz bartender",
+        "text": "Frank Meier, the legendary bartender of the Ritz Hotel in Paris, is said to have created the Mimosa around 1925. The claim is poorly documented, however: in his book Meier marks his own inventions with a special symbol, and the Mimosa does not carry it."
+      },
+      {
+        "year": "1936",
+        "title": "The mimosa blossom",
+        "text": "Meier’s The Artistry of Mixing Drinks, published in 1936, is the first known book to print the recipe, under the name “Mimosa or Champagne Orange.” The name comes from the mimosa tree, whose yellow pompom blossoms herald the end of winter on the French Riviera."
+      },
+      {
+        "year": "1960s",
+        "title": "Star of brunch",
+        "text": "The Mimosa caught on in America in the 1960s and became an essential of weekend brunch. Today, from weddings to first-class flights, it is the lightest, most sparkling drink of celebration."
+      }
+    ],
+    "ingredients": [
+      { "id": "orange", "name": "Freshly Squeezed Orange Juice" },
+      { "id": "prosecco", "name": "Prosecco" }
+    ],
+    "steps": [
+      "",
+      "Slowly add the cold prosecco, tilting the glass slightly",
+      "Stir once, very gently, with a bar spoon",
+      "Garnish with orange peel"
+    ]
+  },
+  {
+    "slug": "mint-julep",
+    "city": "Richmond",
+    "country": "USA",
+    "tagline": "Ice-cold spring in a silver cup.",
+    "world": "Kentucky Derby · springtime racetrack · roses and silver cups",
+    "intro": "Bourbon, fresh mint, sugar and a mound of crushed ice. Stirred until the cup grows a coat of frost, it is the American South’s most graceful ritual.",
+    "method": "Muddled & built",
+    "glassName": "Silver Julep Cup",
+    "garnishText": "Fresh mint sprig",
+    "tip": "Before garnishing, give the mint sprig a gentle slap in your palm: it wakes the oils and sends a fresh aroma to your nose before every sip. Hold the cup only by its base and rim so the frost stays intact.",
+    "story": [
+      {
+        "year": "1784",
+        "title": "From rose water",
+        "text": "The word “julep” comes, by way of Arabic and Spanish, from the Persian “gulab,” meaning rose water, and for centuries it described a sweet syrup that made medicines easier to swallow. In an American medical text from 1784, a “mint julep” was still being prescribed to a patient as medicine."
+      },
+      {
+        "year": "1803",
+        "title": "Virginia mornings",
+        "text": "John Davis’s travel book, published in London in 1803, described the mint julep as a strong drink steeped with mint that Virginians took in the morning. Jasper Crouch of Richmond, who presented himself as a free Black man, is remembered as the first julep master on record."
+      },
+      {
+        "year": "1862",
+        "title": "An American signature",
+        "text": "Jerry Thomas’s celebrated 1862 bartender’s guide gave five separate julep recipes, made with brandy, gin, whiskey and even sparkling wine, and presented the drink as a true American original. It is also said that Kentucky senator Henry Clay brought the julep to the bar of the Willard Hotel in Washington."
+      },
+      {
+        "year": "1938",
+        "title": "The Derby’s drink",
+        "text": "Since 1938, Churchill Downs racetrack has made the mint julep synonymous with the Kentucky Derby. Today more than a hundred thousand juleps are served over the two days of the Kentucky Oaks and the Derby."
+      }
+    ],
+    "ingredients": [
+      { "id": "bourbon", "name": "Bourbon Whiskey" },
+      { "id": "mint", "name": "Fresh Mint Sprigs", "unit": "sprigs" },
+      { "id": "sugar", "name": "Powdered Sugar", "unit": "tsp" },
+      { "id": "water", "name": "Water" }
+    ],
+    "steps": [
+      "Place 4 fresh mint sprigs in the silver julep cup",
+      "Add a teaspoon of powdered sugar",
+      "Add two teaspoons of water",
+      "Gently press the mint with the sugar and water; don’t tear the leaves",
+      "Fill the cup with a mound of crushed ice",
+      "",
+      "Stir until the outside of the cup frosts over",
+      "Garnish with a fresh mint sprig"
+    ]
+  },
+  {
+    "slug": "missionarys-downfall",
+    "city": "Hollywood",
+    "country": "USA",
+    "tagline": "A sweet fall in paradise.",
+    "world": "1930s Hollywood · Polynesian bamboo lounge · artificial rain on the roof",
+    "intro": "White rum, peach brandy, honey, lime, fresh mint and pineapple, blended with ice into a vivid green chill. One of the secret recipes of Donn Beach, the father of tiki.",
+    "method": "Blended",
+    "glassName": "Coppa Grande",
+    "garnishText": "Mint sprig and pineapple slice",
+    "tip": "Keep the blend short: mint blended too long warms up, turns bitter and fades to a murky green. Make the honey mix by loosening honey with an equal amount of warm water so it doesn’t seize as the ice chills it.",
+    "story": [
+      {
+        "year": "1933",
+        "title": "Don’s beach bar",
+        "text": "Ernest Raymond Beaumont Gantt, a young adventurer who had roamed the South Pacific, opened a small bar in Hollywood in 1933, the year Prohibition ended, and later took the name Donn Beach. With its escapist world of rum and tropical fruit, Don the Beachcomber became the birthplace of “tiki” culture."
+      },
+      {
+        "year": "1930s",
+        "title": "Rain on the roof",
+        "text": "To transport his guests into the heart of a tropical storm, Donn Beach had a water system fitted to the roof that mimicked the sound of rain. The Missionary’s Downfall, a frozen drink cooled with mint and pineapple, was born in this bamboo lounge in the late 1930s."
+      },
+      {
+        "year": "1940s",
+        "title": "Coded recipes",
+        "text": "To protect his recipes from rivals, Donn coded his bottles and gave his bartenders ciphered instructions. That is why the true recipes for drinks like the Missionary’s Downfall remained secret for decades."
+      },
+      {
+        "year": "1998",
+        "title": "Tiki archaeology",
+        "text": "Tiki historian Jeff “Beachbum” Berry tracked down the notebooks of old bartenders and put these recipes into print for the first time in Grog Log, published in 1998. The Missionary’s Downfall was thus reborn in a new generation of tiki bars."
+      }
+    ],
+    "ingredients": [
+      { "id": "rum", "name": "White Rum" },
+      { "id": "peach", "name": "Peach Brandy" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "honey", "name": "Honey Mix" },
+      { "id": "mint", "name": "Fresh Mint Leaves", "unit": "leaves" },
+      { "id": "pineapplechunks", "name": "Fresh Pineapple Chunks", "unit": "chunks" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Add 10 mint leaves, 3–4 pineapple chunks and half a cup of crushed ice to the blender",
+      "Blend until the mint and pineapple are fully broken down into a smooth, ice-cold texture",
+      "Pour into a coppa grande glass",
+      "Garnish with a mint sprig and a pineapple slice"
+    ]
+  },
+  {
+    "slug": "monkey-gland",
+    "city": "Paris",
+    "country": "France",
+    "tagline": "An elixir of youth, Jazz Age style.",
+    "world": "1920s Paris · Art Deco jungle wallpaper · absinthe-green light",
+    "intro": "Gin, orange, grenadine and a spoonful of absinthe. A sunset-colored classic named after a curious rejuvenation experiment that shook Jazz Age Paris.",
+    "method": "Shaken",
+    "glassName": "Cocktail Glass",
+    "garnishText": "",
+    "tip": "Pre-chill the glass with ice and squeeze the orange just before serving: fresh orange is what softens the absinthe’s sharp anise edge.",
+    "story": [
+      {
+        "year": "1920s",
+        "title": "Doctor Voronoff",
+        "text": "In 1920s Paris, the Russian-born surgeon Serge Voronoff claimed that grafting monkey testicle tissue onto older men would restore their youth. Now considered pseudoscience, these “monkey gland” operations were among the most talked-about, and most ridiculed, subjects of the day."
+      },
+      {
+        "year": "1923",
+        "title": "Harry’s New York Bar",
+        "text": "In 1923 the Scottish bartender Harry MacElhone bought the New York Bar in Paris and renamed it Harry’s New York Bar. The 1923 edition of his book Harry’s ABC of Mixing Cocktails recorded the Monkey Gland as the author’s own invention, noting that its name came from Voronoff’s rejuvenation experiments."
+      },
+      {
+        "year": "1930",
+        "title": "The road to the Savoy",
+        "text": "The cocktail soon crossed the Channel and took its place in Harry Craddock’s 1930 The Savoy Cocktail Book. In the years that followed, versions using pastis or Bénédictine in place of absinthe also became common."
+      }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "Dry Gin" },
+      { "id": "orange", "name": "Fresh Orange Juice" },
+      { "id": "absinthe", "name": "Absinthe" },
+      { "id": "grenadine", "name": "Grenadine Syrup" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake well for 10 seconds",
+      "Strain into a chilled cocktail glass"
+    ]
+  },
+  {
+    "slug": "moscow-mule",
+    "city": "Los Angeles",
+    "country": "USA",
+    "tagline": "A ginger kick in a copper mug.",
+    "world": "1940s Sunset Strip · Hollywood evening · copper mugs",
+    "intro": "Vodka, ginger beer and lime in an ice-cold copper mug. The cool classic, born of a marketing genius, that taught America to love vodka.",
+    "method": "Built",
+    "glassName": "Copper Mug",
+    "garnishText": "Lime slice",
+    "tip": "Ginger beer is the backbone of the drink: choose one with a fiery ginger bite and little sugar. Chill the mug in the freezer beforehand; a copper mug lined with stainless steel is both colder and safer.",
+    "story": [
+      {
+        "year": "1939",
+        "title": "The drink nobody knew",
+        "text": "Smirnoff vodka, which the Russian émigré Rudolph Kunett was trying to produce in America, was barely selling; in 1939 the brand’s rights passed to Heublein, the company run by John G. Martin. In those years vodka was a spirit most Americans had scarcely heard of."
+      },
+      {
+        "year": "1941",
+        "title": "Cock ’n’ Bull",
+        "text": "According to the best-known account, Martin met Jack Morgan, owner of the Cock ’n’ Bull restaurant on the Sunset Strip, who was struggling to sell his own ginger beer; when the two hard-to-sell products met with lime, the Moscow Mule was born. Bartender Wes Price, however, used to say he had invented the drink himself to clear unsold stock from the cellar."
+      },
+      {
+        "year": "1943",
+        "title": "Darling of the West",
+        "text": "In 1942 a Hollywood publication wrote that the Mule was loved most in Los Angeles; in 1943 a Nevada newspaper hailed it as a star climbing the ranks of the most popular mixed drinks. It was also known as the favorite drink of casino owner William F. Harrah."
+      },
+      {
+        "year": "1950s",
+        "title": "The copper mug tour",
+        "text": "Martin traveled America bar by bar, photographing bartenders holding a copper mug and a bottle of vodka with an instant-print camera. He left one print at the bar and showed the other at the next bar as proof; the copper mug thus became the drink’s signature."
+      }
+    ],
+    "ingredients": [
+      { "id": "vodka", "name": "Vodka" },
+      { "id": "gingerbeer", "name": "Ginger Beer" },
+      { "id": "lime", "name": "Fresh Lime Juice" }
+    ],
+    "steps": [
+      "Fill the copper mug with ice cubes",
+      "",
+      "Top up with cold ginger beer",
+      "",
+      "Stir gently, just enough to bring the ingredients together",
+      "Garnish with a lime slice"
+    ]
+  },
+  {
+    "slug": "naked-and-famous",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "A smoky love affair in the mountains of Oaxaca.",
+    "world": "Oaxaca mountains · palenque at sunset · agave and ember light",
+    "intro": "Equal parts mezcal, yellow Chartreuse, Aperol and lime. A smoky, bright new-era classic that marries the structure of the Last Word with the spirit of the Paper Plane.",
+    "method": "Shaken",
+    "glassName": "Coupe",
+    "garnishText": "",
+    "tip": "Equal-parts recipes leave no margin for error: measure every ingredient precisely with a jigger. For a softer smoke try an espadín mezcal; for a wilder character, one made from wild agave.",
+    "story": [
+      {
+        "year": "1996",
+        "title": "Tricky Kid",
+        "text": "The cocktail’s name comes from the lyrics of “Tricky Kid,” a song on the 1996 album Pre-Millennium Tension by the trip-hop artist Tricky, a favorite of bartender Joaquín Simó in his youth."
+      },
+      {
+        "year": "2011",
+        "title": "Death & Co",
+        "text": "In 2011, in the orbit of the legendary Death & Co in New York’s East Village, Simó created this recipe of four equal parts; the first version was built on a single-village mezcal from Chichicapa in Oaxaca. Simó describes the drink as the wayward child of the Last Word and the Paper Plane, born in the mountains of Oaxaca."
+      },
+      {
+        "year": "2010s",
+        "title": "From Paris to Portland",
+        "text": "The recipe first appeared on the opening menu of Candelaria in Paris and at Teardrop Lounge in Portland, Oregon, then spread to bars around the world. Its equal-parts structure made it one of bartenders’ favorite modern recipes to know “by heart.”"
+      }
+    ],
+    "ingredients": [
+      { "id": "mezcal", "name": "Mezcal" },
+      { "id": "chartreuse", "name": "Yellow Chartreuse" },
+      { "id": "aperol", "name": "Aperol" },
+      { "id": "lime", "name": "Fresh Lime Juice" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard for 12 seconds",
+      "Double strain into a chilled coupe"
+    ]
+  },
+  {
+    "slug": "new-york-sour",
+    "city": "Chicago",
+    "country": "USA",
+    "tagline": "A wine-red horizon above the whiskey.",
+    "world": "1880s Chicago · Gilded Age hotel · crimson sunset over the lake",
+    "intro": "A classic sour of rye whiskey, lemon and sugar, crowned with a layer of red wine poured over a bar spoon. Gilded Age elegance in two colors and two textures.",
+    "method": "Shaken & floated",
+    "glassName": "Rocks",
+    "garnishText": "Lemon peel and cherry",
+    "tip": "Hold the wine close to the edge of the glass and pour very slowly over the back of the spoon. A fruity Malbec or Shiraz with soft tannins keeps the layer crisp and bright.",
+    "story": [
+      {
+        "year": "1870",
+        "title": "Ancestor of the sours",
+        "text": "The earliest known printed trace of the whiskey sour appears in 1870 in the Waukesha Plain Dealer, a newspaper published in Wisconsin. This simple balance of whiskey, lemon and sugar is also the foundation of the New York Sour."
+      },
+      {
+        "year": "1883",
+        "title": "Chicago’s sour",
+        "text": "An 1883 article in the Chicago Tribune describes one of the city’s bartenders carefully preparing a sour much like this drink. Known in Chicago bars as the Continental Sour, the Southern Whiskey Sour or, for its wine layer, the Claret Snap, the drink’s true inventor remains unknown."
+      },
+      {
+        "year": "1930s",
+        "title": "Moving to New York",
+        "text": "In 1933 a Boston newspaper described the Continental Sour as a sour served with claret, while the Mr. Boston bartender’s guide, published after Prohibition, recorded the drink as the “New York Sour.” The name is thought to come from the Manhattan bars that popularized it."
+      }
+    ],
+    "ingredients": [
+      { "id": "rye", "name": "Rye Whiskey or Bourbon" },
+      { "id": "syrup", "name": "Simple Syrup" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "egg", "name": "Egg White (a few drops)" },
+      { "id": "wine", "name": "Red Wine (Shiraz or Malbec)" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard so the egg white turns the texture silky",
+      "Fill a chilled rocks glass with ice cubes",
+      "Strain into the iced glass",
+      "Slowly float the red wine over the back of a bar spoon",
+      "Garnish with lemon peel and a cherry"
+    ]
+  },
+  {
+    "slug": "old-cuban",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "A Mojito in a tuxedo.",
+    "world": "Manhattan penthouse · emerald velvet and palms · midnight city lights",
+    "intro": "Aged rum, mint, lime, Angostura and a crown of champagne. A modern classic that brings the Mojito to Manhattan in evening dress.",
+    "method": "Shaken & topped",
+    "glassName": "Coupe",
+    "garnishText": "Mint sprig",
+    "tip": "Don’t muddle the mint leaves in the shaker; shaking with ice is enough to release their oils. Double straining is a must: the champagne’s clear bubbles should not be broken up by green flecks.",
+    "story": [
+      {
+        "year": "1999",
+        "title": "DeGroff’s protégée",
+        "text": "Audrey Saunders trained under Dale DeGroff, pioneer of the modern cocktail renaissance, and in 1999 became bar chef at Beacon restaurant in New York. Her passion for fresh ingredients and flawless balance made her one of the most influential bartenders of the new generation."
+      },
+      {
+        "year": "2001",
+        "title": "El Cubano",
+        "text": "Saunders created the drink in 2001, swapping the Mojito’s white rum for aged rum and enriching it with Angostura and champagne; its working title was “El Cubano.” Soon after, she took it to the menu of the Carlyle Hotel’s famed Bemelmans Bar."
+      },
+      {
+        "year": "2005",
+        "title": "Pegu Club",
+        "text": "Pegu Club, which Saunders opened in SoHo in 2005, became a school for a new generation of bartenders, and the Old Cuban spread from there to the world. The bar closed in 2020, but the Old Cuban lives on in the IBA’s official list."
+      }
+    ],
+    "ingredients": [
+      { "id": "mint", "name": "Fresh Mint Leaves", "unit": "leaves" },
+      { "id": "rum", "name": "Aged Rum" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "syrup", "name": "Simple Syrup" },
+      { "id": "bitters", "name": "Angostura Bitters" },
+      { "id": "champ", "name": "Brut Champagne or Prosecco" }
+    ],
+    "steps": [
+      "Add 6–8 mint leaves and ¾ shot of lime juice to the shaker",
+      "",
+      "",
+      "Add 2 dashes of Angostura bitters",
+      "Fill the shaker with ice cubes",
+      "Shake well, enough to awaken the mint",
+      "Double strain into a chilled coupe so no flecks of mint remain",
+      "Top up with 2 shots of cold champagne",
+      "Garnish with a mint sprig"
+    ]
+  },
+  {
+    "slug": "paloma",
+    "city": "Mexico City",
+    "country": "Mexico",
+    "tagline": "Midday sun scented with grapefruit.",
+    "world": "Mexico City terrace · pink walls and bougainvillea · midday sun",
+    "intro": "Tequila, fresh lime, a pinch of salt and pink grapefruit soda. A simple, sparkling highball said to be loved in Mexico even more than the margarita.",
+    "method": "Built",
+    "glassName": "Highball",
+    "garnishText": "Lime slice",
+    "tip": "Don’t skip the salt: a single pinch softens the grapefruit’s bitterness and brings its fruity sweetness forward. Add the soda last, and ice-cold, so its fizz stays lively.",
+    "story": [
+      {
+        "year": "1860s",
+        "title": "The dove",
+        "text": "“Paloma” means dove in Spanish. The name is thought to come from “La Paloma,” a song composed in the 1860s and much loved in Mexico; others link it to “pomelo,” meaning grapefruit."
+      },
+      {
+        "year": "1938",
+        "title": "A soda from Arizona",
+        "text": "Squirt, the grapefruit-flavored soda, was born in Phoenix, Arizona, in 1938. Its sweet-tart citrus fizz would soon become a favorite in the cantinas across the border too."
+      },
+      {
+        "year": "1950s",
+        "title": "Born in the cantina",
+        "text": "The Paloma is thought to have been born in the cantinas shortly after Squirt reached Mexico in the mid-1950s; its exact inventor and date are unknown. It is also attributed to Don Javier Delgado Corona, owner of La Capilla in the town of Tequila, but he did not accept the credit, saying he had created its cola-based cousin, the Batanga."
+      }
+    ],
+    "ingredients": [
+      { "id": "tequila", "name": "100% Agave Tequila" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "salt", "name": "Salt", "unit": "pinch" },
+      { "id": "grapefruit", "name": "Pink Grapefruit Soda" }
+    ],
+    "steps": [
+      "",
+      "Squeeze fresh lime over it",
+      "Fill the glass with ice and sprinkle in a pinch of salt",
+      "Top up with pink grapefruit soda",
+      "Stir gently",
+      "Garnish with a lime slice"
+    ]
+  },
+  {
+    "slug": "paper-plane",
+    "city": "Chicago",
+    "country": "USA",
+    "tagline": "Balance gliding on a summer breeze.",
+    "world": "Chicago summer · rooftop terrace · paper planes at golden hour",
+    "intro": "Bourbon, Amaro Nonino, Aperol and lemon, all four in equal measure. With its flawless balance of bitter, sweet and sour, it is one of the most beloved classics of the new era.",
+    "method": "Shaken",
+    "glassName": "Coupe",
+    "garnishText": "",
+    "tip": "Replace the Amaro Nonino with another amaro and you get an entirely different drink: the key to the balance is its orange and caramel notes. A tiny paper-plane garnish is a beloved tradition, but the IBA serves the cocktail ungarnished.",
+    "story": [
+      {
+        "year": "2008",
+        "title": "A summer favor",
+        "text": "Sam Ross, a bartender of the Milk & Honey school, developed this recipe with Sasha Petraske in 2008, after his former colleague Toby Maloney asked him for a summer drink for The Violet Hour, his bar in Chicago. Before settling on bourbon, he also experimented with rye whiskey, applejack and brandy."
+      },
+      {
+        "year": "2008",
+        "title": "A song, a voicemail",
+        "text": "The name came from M.I.A.’s song “Paper Planes,” which Ross played on repeat while working on the recipe; when Maloney misheard the voicemail, the drink went onto the menu for a while as the “Paper Airplane.” The Campari in the first recipe proved too bitter and gave way to the gentler Aperol."
+      },
+      {
+        "year": "2020",
+        "title": "A classic of the new era",
+        "text": "In 2020 the IBA added the Paper Plane to its official list in the “New Era” category. Today it is an equal-parts modern classic made by heart all over the world."
+      }
+    ],
+    "ingredients": [
+      { "id": "bourbon", "name": "Bourbon Whiskey" },
+      { "id": "amaro", "name": "Amaro Nonino" },
+      { "id": "aperol", "name": "Aperol" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake well for 12 seconds",
+      "Double strain into a chilled coupe"
+    ]
+  },
+  {
+    "slug": "paradise",
+    "city": "London",
+    "country": "England",
+    "tagline": "An apricot-colored escape.",
+    "world": "1930s ocean liner · deck bar · tropical sunset",
+    "intro": "Gin, apricot brandy and orange juice. An apricot-hued aperitif that travels from the pages of the Savoy to Hollywood’s most romantic bar scene.",
+    "method": "Shaken",
+    "glassName": "Cocktail Glass",
+    "garnishText": "",
+    "tip": "“Apricot brandy” usually means apricot liqueur, and its sweetness varies greatly from brand to brand. Squeeze the orange fresh; if the drink tastes too sweet, a dash of lemon, as at the Savoy, restores the balance.",
+    "story": [
+      {
+        "year": "1922",
+        "title": "The first recipe",
+        "text": "The Paradise appeared in Harry MacElhone’s 1922 book Harry’s ABC of Mixing Cocktails as a recipe uniting gin, apricot brandy and orange juice in equal measure. Who first created the cocktail, however, is unknown."
+      },
+      {
+        "year": "1930",
+        "title": "The Savoy formula",
+        "text": "In The Savoy Cocktail Book, compiled from the American Bar of London’s Savoy Hotel, Harry Craddock rebalanced the recipe as half gin, a quarter apricot brandy, a quarter orange juice and a dash of lemon. This gin-forward formula also shaped today’s IBA measures."
+      },
+      {
+        "year": "1932",
+        "title": "A love of broken stems",
+        "text": "In the Hollywood film One Way Passage, two lovers drink Paradise cocktails at a bar in Hong Kong, snap the stems of their glasses and leave them crossed on the counter. The gesture, which returns in the film’s finale, made the cocktail one of the silver screen’s most romantic drinks."
+      }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "Gin" },
+      { "id": "apricot", "name": "Apricot Brandy" },
+      { "id": "orange", "name": "Fresh Orange Juice" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake well for 10 seconds",
+      "Strain into a chilled cocktail glass"
+    ]
+  },
+  {
+    "slug": "penicillin",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "A cure of honey, ginger and smoke.",
+    "world": "Islay coast · peat-fired stone room · stormy sunset",
+    "intro": "Blended Scotch whisky, fresh ginger, honey and lemon, crowned with a smoky breath of Islay whisky. A remedy true to its name, and the most reinterpreted classic of the new century.",
+    "method": "Shaken & floated",
+    "glassName": "Old Fashioned",
+    "garnishText": "Candied ginger slices",
+    "tip": "Don’t stir in the Islay whisky: left on top, it makes the first aroma one of smoke while the first sip is all honey and ginger. The fresher the ginger, the livelier the burn.",
+    "story": [
+      {
+        "year": "2001",
+        "title": "Gold rush",
+        "text": "At the legendary Milk & Honey on New York’s Lower East Side, T.J. Siegal created the Gold Rush with bourbon, honey and lemon. This simple trio soon became one of the bar’s best-selling drinks."
+      },
+      {
+        "year": "2005",
+        "title": "A box of whisky",
+        "text": "In 2005 at Milk & Honey, the Australian bartender Sam Ross rethought the Gold Rush using samples left by a Scotch whisky producer. He replaced the bourbon with blended whisky, added fresh ginger alongside the honey and floated peaty Islay whisky on top."
+      },
+      {
+        "year": "2013",
+        "title": "A cure that spread worldwide",
+        "text": "In 2013 Ross took over Milk & Honey’s original space and reopened it as Attaboy; in those years the Penicillin spread to every corner of the world. Its name winks at Alexander Fleming, the Scottish scientist who discovered penicillin, and at the healing reputation of honey and ginger."
+      }
+    ],
+    "ingredients": [
+      { "id": "scotch", "name": "Blended Scotch Whisky" },
+      { "id": "islay", "name": "Lagavulin 16 (Islay Single Malt)" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "honey", "name": "Honey Syrup" },
+      { "id": "ginger", "name": "Fresh Ginger Slices", "unit": "slices" }
+    ],
+    "steps": [
+      "Muddle 2–3 slices of fresh ginger thoroughly in the shaker",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard for 12 seconds",
+      "Fill a chilled old fashioned glass with ice",
+      "Fine strain so no ginger fibers remain",
+      "Float the Islay whisky on top over the back of a bar spoon",
+      "Garnish with candied ginger slices"
+    ]
+  },
+  {
+    "slug": "pisco-punch",
+    "city": "San Francisco",
+    "country": "USA",
+    "tagline": "Gold distilled from angels’ wings.",
+    "world": "1890s San Francisco · Victorian saloon · golden fog and crystal chandeliers",
+    "intro": "Pisco, Peru’s grape brandy, with pineapple, lemon, clove syrup and a touch of white wine. The most famous, and most mysterious, drink of post-Gold Rush San Francisco.",
+    "method": "Shaken & topped",
+    "glassName": "Large Goblet",
+    "garnishText": "",
+    "tip": "Don’t crush the cloves, just press them: the aim is to give the syrup the spice’s aroma, not its bitterness. An aromatic Italia or acholado pisco lends the punch a floral depth.",
+    "story": [
+      {
+        "year": "1853",
+        "title": "Bank Exchange",
+        "text": "The Bank Exchange saloon opened in 1853 at the corner of Montgomery and Washington streets in San Francisco; the Transamerica Pyramid rises on the site today. Pisco, shipped in from Peruvian ports, was already well known in this cosmopolitan Gold Rush city."
+      },
+      {
+        "year": "1880s",
+        "title": "Nicol’s secret",
+        "text": "Duncan Nicol, a Scottish immigrant and the bar’s last owner, never shared the punch recipe with anyone; it is said he made his pineapple gum syrup in the basement, away from prying eyes. Writers of the era wrote that the drink went down like lemonade but kicked like a bull."
+      },
+      {
+        "year": "1889",
+        "title": "Angels’ wings",
+        "text": "Rudyard Kipling is reported to have described the punch he drank on his 1889 visit to San Francisco as if it were made “from the wing feathers of angels,” and the lines have become synonymous with the Pisco Punch. Some researchers, however, say the drink the writer praised may have been a different pisco mix."
+      },
+      {
+        "year": "1919",
+        "title": "The lost recipe",
+        "text": "Prohibition closed the doors of the Bank Exchange, and when Nicol died in 1926 his secret was thought to have been buried with him. The recipe passed on by the bar’s last manager, John Lannes, was published only in 1973, in a history journal; the IBA recipe with cloves and white wine is a modern interpretation."
+      }
+    ],
+    "ingredients": [
+      { "id": "pisco", "name": "Pisco" },
+      { "id": "pineapple", "name": "Fresh Pineapple Juice" },
+      { "id": "syrup", "name": "Simple Syrup" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "wine", "name": "Dry White Wine" },
+      { "id": "cloves", "name": "Cloves", "unit": "whole" }
+    ],
+    "steps": [
+      "Add ½ shot of simple syrup to the shaker",
+      "Gently muddle the syrup with 3 cloves",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard",
+      "Double strain into a large goblet",
+      "Add the cold white wine on top",
+      "Stir gently, once"
+    ]
+  },
+  {
+    "slug": "pisco-sour",
+    "city": "Lima",
+    "country": "Peru",
+    "tagline": "Lima’s silky white cloud.",
+    "world": "1920s Lima · carved wooden balconies · Pacific light",
+    "intro": "Pisco, lemon, sugar and egg white, topped with a few drops of amargo bitters. Peru’s national pride: a sour with a velvet foam.",
+    "method": "Hard shake",
+    "glassName": "Goblet",
+    "garnishText": "Drops of amargo bitters on the foam",
+    "tip": "For a denser foam, shake first without ice, then shake once more with ice. Draw the bitters drops through the foam with a toothpick to sketch a small pattern.",
+    "story": [
+      {
+        "year": "1916",
+        "title": "Morris’ Bar",
+        "text": "Victor Vaughen Morris, an American who had come to Peru for railroad work, opened Morris’ Bar on Lima’s Calle Boza in 1916. The bar soon became a meeting place for the city’s elite and English-speaking foreigners."
+      },
+      {
+        "year": "1921",
+        "title": "Mister Morris’s invention",
+        "text": "The first known mention of the pisco sour appears in 1920 in Peru’s Hogar magazine; a 1921 advertisement names “Mister Morris” as the inventor of this white drink. Morris made his first versions, inspired by the whiskey sour, with pisco, lemon and sugar."
+      },
+      {
+        "year": "1924",
+        "title": "Birth of the foam",
+        "text": "The Peruvian Mario Bruiget, who started out as Morris’s apprentice in 1924, added egg white and Angostura bitters to the recipe, giving the drink its silky texture and foam. Today’s Peruvian recipe took shape with these touches in the late 1920s."
+      },
+      {
+        "year": "2003",
+        "title": "National pride",
+        "text": "In 2003 Peru declared a National Pisco Sour Day, celebrated each year on the first Saturday of February. Chile also claims the drink, but an 1872 legend from Iquique has been largely undermined by researchers’ findings."
+      }
+    ],
+    "ingredients": [
+      { "id": "pisco", "name": "Pisco" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "syrup", "name": "Simple Syrup" },
+      { "id": "egg", "name": "Egg White (1 egg)" },
+      { "id": "bitters", "name": "Amargo Bitters" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard for at least 15 seconds for a thick foam",
+      "Strain into a chilled goblet",
+      "Add a few drops of amargo bitters onto the foam"
+    ]
+  }
+]

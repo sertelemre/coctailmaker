@@ -1,0 +1,400 @@
+[
+  {
+    "slug": "pina-colada",
+    "city": "San Juan",
+    "country": "Puerto Rico",
+    "tagline": "An island, strained through a sunset.",
+    "world": "Caribbean sunset · palm trees · turquoise lagoon",
+    "intro": "A silken meeting of coconut cream, pineapple and white rum; the official drink of Puerto Rico.",
+    "method": "Blended",
+    "glassName": "Hurricane",
+    "garnishText": "Pineapple slice and a cocktail cherry",
+    "tip": "Juice the pineapple fresh and keep the cream cold; it is the quality of the cream, not the amount of ice, that defines the texture.",
+    "story": [
+      { "year": "1820s", "title": "A pirate’s legend", "text": "Legend has it that the pirate Roberto Cofresí lifted his crew’s spirits with a blend of coconut, pineapple and rum. The recipe was buried at sea with him." },
+      { "year": "1954", "title": "Beachcomber Bar", "text": "Ramón “Monchito” Marrero, bartender at the Caribe Hilton, served today’s recipe at the hotel bar after three months of experimentation. The hotel still celebrates the date as its birthday." },
+      { "year": "1950s", "title": "The cream revolution", "text": "Ready-made coconut cream, developed by Puerto Rican Ramón López Irizarry, meant the drink could be made anywhere with the same silken texture." },
+      { "year": "1978", "title": "National drink", "text": "Puerto Rico declared the Piña Colada its official national drink. A year later, a pop song bearing its name topped the charts around the world." }
+    ],
+    "ingredients": [
+      { "id": "rum", "name": "White Rum" },
+      { "id": "coco", "name": "Coconut Cream" },
+      { "id": "pine", "name": "Fresh Pineapple Juice" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Add a handful of crushed ice to the blender",
+      "Blend for 15 seconds until smooth and creamy",
+      "Pour into a hurricane glass",
+      "Garnish with a pineapple slice and a cherry"
+    ]
+  },
+  {
+    "slug": "mojito",
+    "city": "Havana",
+    "country": "Cuba",
+    "tagline": "Mint, lime and the Havana sun.",
+    "world": "Colonial courtyard · pastel walls · late-afternoon sun",
+    "intro": "Fresh mint, lime, sugar and white rum, cooled with soda; the very breath of Havana’s streets.",
+    "method": "Muddled & built",
+    "glassName": "Highball",
+    "garnishText": "Mint sprig and lime wedge",
+    "tip": "Don’t tear the mint leaves: just press them. Torn mint turns bitter.",
+    "story": [
+      { "year": "1586", "title": "El Draque", "text": "Legend has it that as Sir Francis Drake’s crew battled sickness off Havana, they turned to a mixture of local aguardiente, lime, mint and sugar. This primitive blend was named “El Draque”, after the captain." },
+      { "year": "1862", "title": "The white rum era", "text": "Distilleries founded in Santiago de Cuba began producing lighter, cleaner white rums. Taking the place of the harsh aguardiente, these rums transformed El Draque into the elegant drink of today." },
+      { "year": "1930s", "title": "A name is given", "text": "The name “Mojito” appeared on the menus of Havana’s bars. It is thought to come either from “mojo”, the Afro-Cuban sauce, or from “mojadito”, meaning “slightly wet”." },
+      { "year": "1942", "title": "La Bodeguita", "text": "La Bodeguita del Medio, a small Havana tavern, opened its doors and became the Mojito’s world-famous home. Famous writers are said to have signed its walls." }
+    ],
+    "ingredients": [
+      { "id": "mint", "name": "Fresh Mint Leaves", "unit": "leaves" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "syrup", "name": "Simple Syrup" },
+      { "id": "rum", "name": "White Rum" },
+      { "id": "soda", "name": "Soda Water" }
+    ],
+    "steps": [
+      "Place 8 fresh mint leaves in a highball glass",
+      "",
+      "",
+      "Press the mint gently to release its aroma, without crushing it",
+      "",
+      "Fill the glass with crushed ice",
+      "Top up with chilled soda water",
+      "Stir gently from the bottom up with a bar spoon",
+      "Garnish with a mint sprig and a lime wedge"
+    ]
+  },
+  {
+    "slug": "daiquiri",
+    "city": "Daiquirí",
+    "country": "Cuba",
+    "tagline": "Three ingredients, perfect balance.",
+    "world": "1930s Havana cantina · ceiling fans · coral walls",
+    "intro": "Rum, lime and sugar. What bartenders call the “test of mastery”: simplicity at its most demanding.",
+    "method": "Shaken",
+    "glassName": "Coupe",
+    "garnishText": "Thin lime wheel",
+    "tip": "Chill the coupe in the freezer beforehand. A Daiquiri lives entirely in its first three minutes.",
+    "story": [
+      { "year": "1898", "title": "The mining town", "text": "It is said that Jennings Cox, an American engineer at the Daiquirí iron mines in eastern Cuba, made this drink for his guests from the rum, lime and sugar at hand when the gin ran out." },
+      { "year": "1909", "title": "Journey to Washington", "text": "A navy doctor carried the recipe to the Army and Navy Club in Washington. The club still has a room dedicated to the drink." },
+      { "year": "1930s", "title": "The Floridita master", "text": "Constantino Ribalaigua, head bartender of Havana’s legendary bar, turned the Daiquiri into an art with his iced and blended versions; he even created a sugarless, double-rum version for a famous writer among his regulars." },
+      { "year": "1940s", "title": "Rum on the rise", "text": "In the war years, when whiskey and vodka were hard to come by, Caribbean rum flooded into America; the Daiquiri became one of the country’s most fashionable cocktails." }
+    ],
+    "ingredients": [
+      { "id": "rum", "name": "White Rum" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "syrup", "name": "Simple Syrup" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard for 12 seconds",
+      "Double strain into a chilled coupe",
+      "Garnish with a lime wheel"
+    ]
+  },
+  {
+    "slug": "mai-tai",
+    "city": "Oakland",
+    "country": "California",
+    "tagline": "In Tahitian: “The very best!”",
+    "world": "Polynesian lagoon · tiki torches · blue hour",
+    "intro": "Two rums, almond syrup, orange liqueur and lime. The crown jewel of tiki culture.",
+    "method": "Shaken & floated",
+    "glassName": "Double Rocks",
+    "garnishText": "Mint sprig and lime shell",
+    "tip": "Before garnishing, give the mint sprig a single slap in your palm: the aroma awakens, and it is the first thing to reach the nose.",
+    "story": [
+      { "year": "1933", "title": "Tiki is born", "text": "A Polynesian-themed bar that opened in Hollywood sparked America’s “tiki” craze with bamboo, torches and exotic rum blends." },
+      { "year": "1944", "title": "Trader Vic", "text": "At his bar in Oakland, Victor Bergeron mixed 17-year-old Jamaican rum with lime, curaçao and almond syrup. At the first sip, his Tahitian guest exclaimed “Maita’i roa ae!”: “Very good, the very best!”" },
+      { "year": "1953", "title": "Sailing to Hawaii", "text": "The drink found its way onto the menus of Hawaii’s hotels and became the emblem of the island holiday; the golden age of tiki had begun." },
+      { "year": "1950s", "title": "The lost rum", "text": "When the original 17-year-old rum ran out, bartenders blended Jamaican and Martinique rums in an attempt to recapture its deep character. Today’s recipe is the legacy of that quest." }
+    ],
+    "ingredients": [
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "orgeat", "name": "Orgeat (Almond Syrup)" },
+      { "id": "curacao", "name": "Orange Curaçao" },
+      { "id": "agricole", "name": "Martinique Rhum Agricole" },
+      { "id": "jam", "name": "Aged Jamaican Rum" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Add crushed ice to the shaker",
+      "Give it a short, hard shake",
+      "Pour, ice and all, into a double rocks glass",
+      "Float 1 shot of Jamaican rum over the back of a bar spoon",
+      "Create an “island” with a mint sprig and lime shell"
+    ]
+  },
+  {
+    "slug": "margarita",
+    "city": "Tijuana",
+    "country": "Mexico",
+    "tagline": "Salt, fire and agave.",
+    "world": "Jalisco hacienda · blue agave fields · twilight",
+    "intro": "Tequila, orange liqueur and lime; Mexican sunshine balanced by a salted rim.",
+    "method": "Shaken",
+    "glassName": "Salt-rimmed Coupe",
+    "garnishText": "Lime wheel",
+    "tip": "Salt only half the rim: with every sip, the salt is your choice.",
+    "story": [
+      { "year": "1930s", "title": "The Daisy family", "text": "“Margarita” is Spanish for daisy. The drink was born as the Mexican cousin of the spirit + citrus + orange liqueur family known as the “Daisy”." },
+      { "year": "1938", "title": "Rancho La Gloria", "text": "It is said that near Tijuana, bartender Carlos “Danny” Herrera invented the recipe for a dancer who could tolerate no spirit other than tequila." },
+      { "year": "1948", "title": "An Acapulco party", "text": "According to another claim, Texan socialite Margarita Sames created the mix for guests at her holiday home in Acapulco. Who is right is still debated." },
+      { "year": "1971", "title": "The frozen machine", "text": "In Dallas, Mariano Martinez converted an ice cream machine into the first frozen margarita machine. It now belongs to the Smithsonian collection." }
+    ],
+    "ingredients": [
+      { "id": "salt", "name": "Sea Salt (for the rim)", "unit": "rim" },
+      { "id": "tequila", "name": "100% Agave Tequila" },
+      { "id": "triple", "name": "Triple Sec / Cointreau" },
+      { "id": "lime", "name": "Fresh Lime Juice" }
+    ],
+    "steps": [
+      "Moisten the rim of the glass with lime and dip it in salt",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice",
+      "Shake hard for 10 seconds",
+      "Strain into the salt-rimmed glass",
+      "Garnish with a lime wheel"
+    ]
+  },
+  {
+    "slug": "aperol-spritz",
+    "city": "Padua",
+    "country": "Italy",
+    "tagline": "An orange hour in Venice.",
+    "world": "Venetian canal · gondolas · peach-hued sky",
+    "intro": "Prosecco, Aperol and a splash of soda: Italy’s best-loved aperitivo ritual.",
+    "method": "Built",
+    "glassName": "Wine Glass",
+    "garnishText": "Orange slice",
+    "tip": "Pour the prosecco before the Aperol: being heavier, the Aperol mixes itself in and the fizz is preserved.",
+    "story": [
+      { "year": "1800s", "title": "“Spritzen!”", "text": "Austrian soldiers in the Veneto found the local wines too strong and asked for a little water to be “sprayed” (spritzen) into them. So the name Spritz was born." },
+      { "year": "1919", "title": "The Padua Fair", "text": "After seven years of experimentation, the Barbieri brothers unveiled the orange, gently bitter Aperol at the Padua International Fair." },
+      { "year": "1950s", "title": "A ritual is born", "text": "Today’s recipe, uniting Aperol, prosecco and soda, became an essential of the aperitivo hour in the cafés of northern Italy." },
+      { "year": "2000s", "title": "3 · 2 · 1", "text": "3 parts prosecco, 2 parts Aperol, 1 part soda. This simple formula carried the Spritz from Venice to summer terraces all over the world." }
+    ],
+    "ingredients": [
+      { "id": "prosecco", "name": "Prosecco" },
+      { "id": "aperol", "name": "Aperol" },
+      { "id": "soda", "name": "Soda Water" }
+    ],
+    "steps": [
+      "Fill the glass with ice cubes",
+      "Start with 3 shots of chilled prosecco",
+      "",
+      "Add a splash of soda",
+      "Stir once, without losing the bubbles",
+      "Garnish with an orange slice"
+    ]
+  },
+  {
+    "slug": "french-75",
+    "city": "Paris",
+    "country": "France",
+    "tagline": "Champagne’s cannon shot.",
+    "world": "Belle Époque Paris bar · chandeliers · Eiffel lights",
+    "intro": "Gin, lemon and syrup crowned with Champagne: elegant, yet it hits hard.",
+    "method": "Shaken & topped",
+    "glassName": "Flute",
+    "garnishText": "Long lemon twist",
+    "tip": "Pour the Champagne slowly, with the glass slightly tilted: the bubbles are the soul of the 75.",
+    "story": [
+      { "year": "1915", "title": "Named for a gun", "text": "The drink took its name from the rapid-firing French 75mm field gun of the First World War: it is said to “hit” just as hard with the first sip." },
+      { "year": "1922", "title": "First recipes", "text": "Early versions made with gin and calvados appeared under the name “75” in the cocktail books of the day." },
+      { "year": "1927", "title": "The Champagne version", "text": "Today’s recipe of gin, lemon, sugar and Champagne made it into print; the American bars of Paris turned it into a signature." },
+      { "year": "1942", "title": "Casablanca", "text": "Ordered in the bar scene of the legendary film, the French 75 became a symbol of elegance on screen, too." }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "London Dry Gin" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "syrup", "name": "Simple Syrup" },
+      { "id": "champ", "name": "Champagne" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Add ice to the shaker",
+      "Give it a short, hard shake",
+      "Strain into a chilled flute",
+      "Top up with 2 shots of Champagne",
+      "Garnish with a long lemon twist"
+    ]
+  },
+  {
+    "slug": "cosmopolitan",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "Manhattan’s pink hour.",
+    "world": "Manhattan penthouse · violet sky · city lights",
+    "intro": "Citrus vodka, Cointreau, lime and cranberry. The iconic pink glass of the ’90s.",
+    "method": "Shaken",
+    "glassName": "Martini Glass",
+    "garnishText": "Flamed orange peel",
+    "tip": "Squeeze the orange peel towards a match flame and its oils caramelize: a brief show of fire, a lingering aroma.",
+    "story": [
+      { "year": "1970s", "title": "The cranberry craze", "text": "The Cape Codder, made with vodka and cranberry juice, caught on across America; the stage was set." },
+      { "year": "1980s", "title": "Miami Beach", "text": "In South Beach, bartender Cheryl Cook created the first version in her search for a chic, pink drink to serve in a martini glass." },
+      { "year": "1988", "title": "The Odeon", "text": "At the Odeon restaurant in Manhattan, Toby Cecchini brought the recipe to its classic form of today with fresh lime, Cointreau and citrus vodka." },
+      { "year": "1998", "title": "Screen icon", "text": "A popular series set in New York made the Cosmopolitan the emblem of a generation; the pink glass took pride of place in bars all over the world." }
+    ],
+    "ingredients": [
+      { "id": "vodka", "name": "Citrus Vodka" },
+      { "id": "cointreau", "name": "Cointreau" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "cran", "name": "Cranberry Juice" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice",
+      "Shake hard",
+      "Double strain into a chilled martini glass",
+      "Squeeze the orange peel over a flame and garnish"
+    ]
+  },
+  {
+    "slug": "espresso-martini",
+    "city": "London",
+    "country": "England",
+    "tagline": "Velvet that wakes the midnight hour.",
+    "world": "’80s Soho club · neon rain · velvet armchairs",
+    "intro": "Vodka, coffee liqueur and fresh espresso, with a thick crema and three coffee beans.",
+    "method": "Hard shake",
+    "glassName": "Coupe",
+    "garnishText": "Three coffee beans: health, wealth and happiness",
+    "tip": "Use the espresso fresh and hot; it is the shock of hot coffee meeting ice that creates the crema.",
+    "story": [
+      { "year": "1983", "title": "Soho Brasserie", "text": "In London, a soon-to-be-famous model asked legendary bartender Dick Bradsell for a drink that would “both wake you up and lift your spirits”. Bradsell reached for the espresso machine beside the bar." },
+      { "year": "1980s", "title": "Vodka Espresso", "text": "The first version was served over ice under the name “Vodka Espresso”. Its thick crema made it stand out at once." },
+      { "year": "1990s", "title": "Into the martini glass", "text": "In the years when the martini glass was in vogue, the drink moved into coupes and martini glasses and took on its present name." },
+      { "year": "2020s", "title": "Rebirth", "text": "With the return of nightlife after the pandemic, the Espresso Martini joined the ranks of the world’s most-ordered cocktails." }
+    ],
+    "ingredients": [
+      { "id": "espresso", "name": "Fresh Espresso" },
+      { "id": "vodka", "name": "Vodka" },
+      { "id": "kahlua", "name": "Coffee Liqueur" },
+      { "id": "syrup", "name": "Simple Syrup" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Fill the shaker to the brim with ice",
+      "Shake with all your might to build the crema",
+      "Double strain into a chilled coupe",
+      "Rest three coffee beans on the crema"
+    ]
+  },
+  {
+    "slug": "negroni",
+    "city": "Florence",
+    "country": "Italy",
+    "tagline": "A count’s stiff request.",
+    "world": "Florentine palace terrace · Duomo view · golden hour",
+    "intro": "Equal parts gin, Campari and sweet vermouth. Bitter, sweet and strong: a symphony in three notes.",
+    "method": "Built & stirred",
+    "glassName": "Rocks",
+    "garnishText": "Orange slice",
+    "tip": "Large ice melts slowly: your Negroni stays as balanced at the last sip as at the first.",
+    "story": [
+      { "year": "1860", "title": "The red bitter", "text": "In Novara, Gaspare Campari created his bright red bitter from herbs and barks. His café in Milan became the heart of aperitivo culture." },
+      { "year": "1860s", "title": "Americano", "text": "The “Milano-Torino”, made with Campari, sweet vermouth and soda, took the name Americano thanks to the affection of American tourists." },
+      { "year": "1919", "title": "Count Negroni", "text": "At Caffè Casoni in Florence, Count Camillo Negroni asked his bartender to strengthen his Americano by replacing the soda with gin. To mark the difference, an orange slice was used instead of lemon." },
+      { "year": "2013", "title": "Negroni Week", "text": "Negroni Week was launched, with thousands of bars around the world taking part every year; the drink had become a celebration." }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "London Dry Gin" },
+      { "id": "campari", "name": "Campari" },
+      { "id": "vermouth", "name": "Sweet Red Vermouth" }
+    ],
+    "steps": [
+      "Place a large block of ice in a rocks glass",
+      "",
+      "",
+      "",
+      "Stir for 20 seconds to chill and dilute",
+      "Garnish with an orange slice"
+    ]
+  },
+  {
+    "slug": "martini",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "A legend as clear as crystal.",
+    "world": "Art Deco rooftop bar · Manhattan night · black & gold",
+    "intro": "Gin and a whisper of dry vermouth. Stirred, never rushed.",
+    "method": "Stirred",
+    "glassName": "Martini Glass",
+    "garnishText": "Green olive on a cocktail pick (or a lemon twist)",
+    "tip": "Chill the glass with iced water and empty it the moment you serve. A Martini does not forgive warmth.",
+    "story": [
+      { "year": "1860s", "title": "Martinez", "text": "Made with gin, sweet vermouth, maraschino and bitters, the Martinez was the Martini’s sweet ancestor. Its name is said to come from the town of Martinez in California." },
+      { "year": "1888", "title": "The name in print", "text": "The name “Martini” appeared for the first time in one of the era’s major bartending manuals; the recipe was slowly growing drier." },
+      { "year": "1911", "title": "Knickerbocker", "text": "At New York’s Knickerbocker Hotel, bartender Martini di Arma di Taggia is said to have perfected today’s Dry Martini with London dry gin and dry vermouth." },
+      { "year": "1960s", "title": "Shaken, not stirred", "text": "The hero of a famous spy novel asked for his Martini “shaken”, and the drink became pop culture’s most stylish cliché. Classicists, however, still stir." }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "London Dry Gin" },
+      { "id": "dry", "name": "Dry Vermouth" }
+    ],
+    "steps": [
+      "Fill the mixing glass with ice",
+      "",
+      "",
+      "Stir quietly for 30 seconds",
+      "Strain into a freezer-chilled martini glass",
+      "Drop the olive on its pick into the glass"
+    ]
+  },
+  {
+    "slug": "old-fashioned",
+    "city": "Louisville",
+    "country": "Kentucky",
+    "tagline": "The very first cocktail itself.",
+    "world": "Private whiskey library · fireplace · mahogany & leather",
+    "intro": "Whiskey, sugar, bitters and water: the first definition of the word “cocktail”, in a glass.",
+    "method": "Muddled & stirred",
+    "glassName": "Crystal Rocks",
+    "garnishText": "Orange peel and a cocktail cherry",
+    "tip": "Express the orange peel over the glass so its oils rain down onto the surface.",
+    "story": [
+      { "year": "1806", "title": "The first definition", "text": "A newspaper published in New York defined the “cocktail” for the first time: a stimulating mixture of spirits, sugar, water and bitters. The Old Fashioned is that very definition." },
+      { "year": "1824", "title": "Angostura", "text": "In the Venezuelan town of Angostura, a German doctor developed the aromatic bitters that remain the soul of this cocktail to this day." },
+      { "year": "1880s", "title": "“The old-fashioned way”", "text": "As cocktails were being dressed up with new liqueurs, regulars asked bartenders to make their whiskey cocktail “the old-fashioned way”. The Pendennis Club in Louisville is remembered as the birthplace of the name." },
+      { "year": "2007", "title": "Renaissance", "text": "A famous series set in the sixties, together with the craft cocktail movement, made the Old Fashioned one of the world’s most-ordered classics once again." }
+    ],
+    "ingredients": [
+      { "id": "sugar", "name": "Sugar Cube", "unit": "cube" },
+      { "id": "bitters", "name": "Angostura Bitters" },
+      { "id": "water", "name": "Water" },
+      { "id": "bourbon", "name": "Bourbon or Rye Whiskey" }
+    ],
+    "steps": [
+      "Drop a sugar cube into the crystal glass",
+      "Add 3 dashes of Angostura bitters on top",
+      "Add a bar spoon of water",
+      "Muddle until the sugar dissolves",
+      "Add a single large ice cube",
+      "",
+      "Stir calmly until chilled",
+      "Express the orange peel and drop in the cherry"
+    ]
+  }
+]

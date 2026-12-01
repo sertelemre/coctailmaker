@@ -1,0 +1,586 @@
+[
+{
+  "slug": "grasshopper", "name": "Grasshopper", "iba": "contemporary", "year": 1918,
+  "city": "New Orleans", "country": "ABD", "coords": [-90.06, 29.96],
+  "spirit": ["likör"], "flavor": ["kremalı", "tatlı", "çikolatalı", "ferah"],
+  "tagline": "Nane yeşili, kadife bir tatlı.",
+  "world": "French Quarter avlusu · dövme demir balkonlar · nane & pembe",
+  "palette": { "a": "#3ddc97", "b": "#c9ffe5", "c": "#ff9ec7", "ink": "#06231a" },
+  "fx": { "sparkle": 0.5, "rays": 0.3 }, "particles": "fireflies",
+  "method": "Çalkala", "glass": "martini", "glassName": "Kokteyl Kadehi", "strength": 2, "route": "night",
+  "intro": "Kakao, nane ve krema, üçü de eşit ölçüde. New Orleans’ta akşam yemeğini tatlıya bağlayan, nane yeşili ipeksi bir kokteyl.",
+  "scenePrompt": "A lush New Orleans French Quarter courtyard at blue-hour dusk: pastel pink and mint-green Creole townhouse walls, ornate black wrought-iron balconies dripping with ferns and bougainvillea, flickering gas lanterns, a tiled fountain, warm jazz-club glow spilling from tall shuttered doors. In the foreground on a marble bistro table: a V-shaped cocktail glass filled with a creamy pale mint-green Grasshopper with a fine silky froth, a single fresh mint leaf floating on top, the glass lightly frosted.",
+  "story": [
+    { "year": "1908", "title": "İlk yeşil katmanlar", "text": "William “Cocktail Bill” Boothby’nin 1908 tarihli kokteyl kitabı, eşit ölçüde nane ve kakao likörüyle katman katman hazırlanan bir “Grasshopper” tarifi verdi. Tarif, San Francisco’daki Palace Hotel’in eski barmeni Harry O’Brien’a atfediliyordu ve henüz içinde krema yoktu.", "imgPrompt": "A 1908 sepia photograph of an opulent San Francisco grand hotel bar: carved dark wood back bar, tall mirrors, potted palms, brass rails, a slender pousse-café glass with two distinct layers of green and clear liqueur on the marble counter, aged paper texture, archival look, no people." },
+    { "year": "1918", "title": "Tujague’s", "text": "New Orleans’ta 1856’dan beri açık olan Tujague’s, bugünkü kremalı Grasshopper’ın evi sayılır. Anlatılana göre restoranın ortaklarından Philibert Guichet, 1918’de New York’taki bir kokteyl yarışmasında bu içkiyle ikincilik kazandı; ancak bu hikâyeyi doğrulayan bir belge yok.", "imgPrompt": "A 1918 sepia photograph of a historic New Orleans French Quarter restaurant bar: long dark wooden bar counter, a tall antique mirror, ceiling fans, tiled floor, a stemmed cocktail glass of pale green creamy drink on the bar, a bartender in a white jacket seen from behind, soft grain, archival texture." },
+    { "year": "1950", "title": "Orta Batı’nın gözdesi", "text": "1950’de Amerikan gazeteleri Grasshopper’ı Milwaukee ve Minneapolis kokteyl salonlarının yeni gözdesi olarak yazdı. Tarif artık bugünkü gibiydi: beyaz kakao likörü, yeşil nane likörü ve krema eşit ölçüde buzla çalkalanıp küçük bir kokteyl kadehine süzülüyordu.", "imgPrompt": "A 1950 Kodachrome-style photograph of a Midwestern American cocktail lounge: curved upholstered booths in teal and coral, chrome bar stools, glowing amber pendant lamps, a tray of mint-green creamy cocktails in V-shaped glasses on a polished bar, guests blurred and seen from behind, warm mid-century color." },
+    { "year": "1950’ler–70’ler", "title": "Tatlı niyetine", "text": "Savaş sonrası Amerika’sında Grasshopper, özellikle Güney eyaletlerinde akşam yemeğinin ardından tatlı yerine içilen içki oldu. Altın çağı votkalı “Flying Grasshopper” gibi türevlerin doğmasına da yol açtı.", "imgPrompt": "A 1960s Kodachrome photograph of an elegant Southern American dinner party sideboard: pastel floral wallpaper, crystal decanters, a silver tray of mint-green creamy cocktails in coupe and V-shaped glasses beside a slice of mint chocolate pie, soft afternoon light through lace curtains, no people." }
+  ],
+  "ingredients": [
+    { "id": "cacao", "name": "Beyaz Kakao Likörü (Crème de Cacao)", "label": "CRÈME DE CACAO", "color": "#f4efe6", "sprite": "sp-b-cacao", "ml": 20, "spritePrompt": "A tall clear glass bottle of clear white crème de cacao liqueur with a stainless steel pourer spout and a plain cream label without letters." },
+    { "id": "menthe", "name": "Yeşil Nane Likörü (Crème de Menthe)", "label": "CRÈME DE MENTHE", "color": "#2fbf5f", "sprite": "sp-b-menthe", "ml": 20, "spritePrompt": "A tall glass bottle of vivid emerald green crème de menthe liqueur with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "cream", "name": "Taze Krema", "label": "KREMA", "color": "#fbf6ea", "sprite": "sp-b-cream", "ml": 20, "spritePrompt": "A small white porcelain cream jug filled with fresh heavy cream." }
+  ],
+  "garnish": ["mint"], "garnishText": "İsteğe bağlı taze nane yaprağı",
+  "vessel": "shaker",
+  "steps": [
+    { "a": "pour", "ing": "cacao", "to": "vessel" },
+    { "a": "pour", "ing": "menthe", "to": "vessel" },
+    { "a": "pour", "ing": "cream", "to": "vessel" },
+    { "a": "ice", "kind": "cubes", "to": "vessel", "text": "Shaker’ı küp buzla doldur" },
+    { "a": "shake", "text": "Birkaç saniye canlıca çalkala, krema hafifçe köpürsün" },
+    { "a": "strain", "text": "Soğutulmuş kokteyl kadehine süz" },
+    { "a": "garnish", "text": "İstersen tek bir nane yaprağı bırak" }
+  ],
+  "final": "#a8e6bd", "foam": "#e6f8ec",
+  "tip": "Kremayı uzun çalkalama: birkaç saniye yeterli, yoksa doku ağırlaşır. Likörler ve krema buzdolabından soğuk gelirse içki çok daha ipeksi olur.",
+  "sources": ["https://iba-world.com/iba-cocktail/grasshopper/", "https://en.wikipedia.org/wiki/Grasshopper_(cocktail)", "https://www.diffordsguide.com/cocktails/recipe/2674/grasshopper", "https://barrypopik.com/blog/grasshopper_cocktail"]
+},
+{
+  "slug": "hanky-panky", "name": "Hanky Panky", "iba": "unforgettables", "year": 1903,
+  "city": "Londra", "country": "İngiltere", "coords": [-0.12, 51.51],
+  "spirit": ["cin", "vermut"], "flavor": ["acı", "otsu", "sert"],
+  "tagline": "Savoy’un efsanevi kadın barmeninden bir sır.",
+  "world": "Edwardian Savoy barı · tiyatro kadifesi · gül & altın",
+  "palette": { "a": "#e0446a", "b": "#ffd9a8", "c": "#6b1f3a", "ink": "#160610" },
+  "fx": { "sparkle": 0.6, "fire": 0.3 }, "particles": "glitter",
+  "method": "Karıştır", "glass": "coupe", "glassName": "Coupe", "strength": 4, "route": "night",
+  "intro": "Cin ve tatlı vermutun klasik ikilisine birkaç damla Fernet. Savoy’un efsanevi baş barmeni Ada Coleman’ın imzasını taşıyan, acı-tatlı bir sahne yıldızı.",
+  "scenePrompt": "An opulent Edwardian London grand hotel bar steeped in theatre glamour: deep rose and plum velvet drapes like a stage curtain, gilded mirrors, crystal chandeliers, gold-leaf mouldings, warm gaslight glow, tall windows showing the misty Thames at dusk. In the foreground on a polished mahogany bar: a crystal coupe filled with a deep mahogany-ruby Hanky Panky, stirred and crystal clear, a wide orange peel resting on the rim, gleaming under soft golden light.",
+  "story": [
+    { "year": "1903", "title": "American Bar", "text": "Ada “Coley” Coleman 1903’te Londra’daki Savoy Oteli’nin American Bar’ında çalışmaya başladı ve yaklaşık çeyrek asır boyunca barın baş barmeni olarak anıldı. Mark Twain’den Galler Prensi’ne, Charlie Chaplin’e kadar pek çok ünlüyü ağırladı.", "imgPrompt": "An early 1900s sepia photograph of an elegant Edwardian London hotel bar: polished mahogany counter, rows of crystal decanters, etched glass, potted palms, a female bartender in a long dark Edwardian dress seen from behind mixing a drink, soft gaslight, aged paper texture." },
+    { "year": "1900’ler", "title": "“Biraz sert bir şey”", "text": "Coley’nin 1925’te bir gazeteye anlattığına göre, fazla çalışmaktan yorulan aktör Sir Charles Hawtrey ondan içinde biraz “yumruk” olan bir içki istedi. Saatlerce deneme yapan Coley’nin karışımını tadan Hawtrey, “Vay canına! İşte gerçek hanky-panky bu!” dedi ve isim öyle kaldı.", "imgPrompt": "An Edwardian-era sepia photograph of a West End theatre dressing room: velvet costumes on a rail, a vanity mirror framed with bulbs, a top hat and gloves on a chair, a single coupe of dark ruby cocktail on the dressing table, a gentleman in a frock coat seen only from behind, archival grain." },
+    { "year": "1926", "title": "Veda", "text": "Savoy, 1925’in sonunda American Bar’ı yenilemek için kapattı ve Coley’nin emekliliğini duyurdu; haber 1926 başında Londra gazetelerinde yer aldı. Barın başına Harry Craddock geçti.", "imgPrompt": "A 1926 sepia photograph of a newly renovated Art Deco London hotel bar: geometric gilded panels, black lacquer, chrome and mirrored columns, empty bar stools in soft morning light, a single coupe glass on the counter, archival texture, no people." },
+    { "year": "1930", "title": "Savoy Cocktail Book", "text": "Harry Craddock’un 1930’da yayımlanan The Savoy Cocktail Book’u Hanky Panky tarifini kayda geçirdi. Kokteyl bu sayede unutulmadı ve bugün hâlâ Savoy’un sembolleri arasında sayılıyor.", "imgPrompt": "A 1930s warm sepia still life of an open vintage cocktail book with Art Deco illustrated pages and no readable text, a silver mixing glass with a bar spoon, a coupe of ruby-brown cocktail and a curl of orange peel on a marble bar top, soft window light." }
+  ],
+  "ingredients": [
+    { "id": "gin", "name": "London Dry Cin", "label": "LONDON DRY", "color": "#eef6fb", "sprite": "sp-b-gin", "ml": 45 },
+    { "id": "vermouth", "name": "Tatlı Kırmızı Vermut", "label": "VERMOUTH ROSSO", "color": "#7a1f1a", "sprite": "sp-b-vermouth-rosso", "ml": 45 },
+    { "id": "fernet", "name": "Fernet", "label": "FERNET", "color": "#2a1a12", "sprite": "sp-b-fernet", "ml": 7.5, "spritePrompt": "A slim dark glass bottle of near-black bitter herbal fernet liqueur with a stainless steel pourer spout and a plain label without letters." }
+  ],
+  "garnish": ["orangePeel"], "garnishText": "Portakal kabuğu",
+  "vessel": "mixing",
+  "steps": [
+    { "a": "ice", "kind": "cubes", "to": "vessel", "text": "Karıştırma bardağını küp buzla doldur" },
+    { "a": "pour", "ing": "gin", "to": "vessel" },
+    { "a": "pour", "ing": "vermouth", "to": "vessel" },
+    { "a": "pour", "ing": "fernet", "to": "vessel" },
+    { "a": "stir", "in": "vessel", "text": "25–30 saniye sakince karıştır" },
+    { "a": "strain", "text": "Soğutulmuş coupe bardağa süz" },
+    { "a": "garnish", "text": "Portakal kabuğunu yüzeyde sıkıp kenara iliştir" }
+  ],
+  "final": "#6e2a1a",
+  "tip": "Fernet’i jiggerla tam ölçülü kullan: yarım çay kaşığı fazlası bile vermutun meyvesini bastırır. Portakal kabuğunun yağları Fernet’in acılığını tatlı bir aromayla yumuşatır.",
+  "sources": ["https://iba-world.com/iba-cocktail/hanky-panky/", "https://en.wikipedia.org/wiki/Hanky_Panky_(cocktail)", "https://en.wikipedia.org/wiki/Ada_Coleman"]
+},
+{
+  "slug": "hemingway-special", "name": "Hemingway Special", "iba": "contemporary", "year": 1932,
+  "city": "Havana", "country": "Küba", "coords": [-82.36, 23.14],
+  "spirit": ["rom"], "flavor": ["ekşi", "ferah", "meyveli"],
+  "tagline": "Şekersiz, çift romlu, Papa usulü.",
+  "world": "Gulf Stream açıkları · ahşap balıkçı teknesi · altın saat",
+  "palette": { "a": "#ff7a59", "b": "#ffe3c2", "c": "#1fb5c9", "ink": "#04202a" },
+  "fx": { "water": 0.9, "rays": 0.7 }, "particles": "motes",
+  "method": "Çalkala", "glass": "coupe", "glassName": "Büyük Coupe", "strength": 4, "route": "day",
+  "intro": "Rom, greyfurt, lime ve maraschino. Hemingway’in “şekersiz, çift rom” isteğinden doğan, keskin ve ferah bir Daiquiri.",
+  "scenePrompt": "The polished teak deck of a 1930s wooden sport-fishing boat on the turquoise Gulf Stream off Havana at golden hour: brass fittings, coiled ropes, tall fishing rods arching against a peach and coral sky, the distant Havana skyline and an old seaside fortress on the horizon, sparkling waves. In the foreground on a teak table: a large frosted coupe filled with a pale blush, cloudy grapefruit and rum daiquiri with no garnish, beads of condensation, a halved pink grapefruit beside it.",
+  "story": [
+    { "year": "1914", "title": "Floridita", "text": "Havana’da 1817’de La Piña de Plata adıyla açılan bar, yaklaşık bir asır sonra El Floridita oldu. Katalan göçmen Constantino Ribalaigua Vert 1914’te burada barmen olarak başladı, 1918’de barın sahibi oldu ve 1930’ların başında buzlu Daiquiri’nin yaratıcısı olarak anıldı.", "imgPrompt": "A 1920s sepia photograph of a classic Havana corner bar: tall colonial arches, slowly turning ceiling fans, a long polished mahogany counter, bartenders in white jackets seen from behind, soft tropical light pouring through open doors, archival grain." },
+    { "year": "1930’lar", "title": "Papa Doble", "text": "Ernest Hemingway, 1932–1939 arasında Havana’daki Ambos Mundos Oteli’nde kalırken Floridita’nın müdavimi oldu. Anlatılana göre barın Daiquiri’sini tadıp onu “şekersiz ve çift romlu” istedi; böylece “Papa Doble” doğdu.", "imgPrompt": "A 1930s sepia photograph of a Havana bar corner: a burly man in a white short-sleeved shirt seen from behind sitting at the end of a long wooden bar, an oversized frosted cocktail glass in front of him, ceiling fans, open street doors filled with bright light, archival texture." },
+    { "year": "Sonraki yıllar", "title": "Greyfurt ve maraschino", "text": "Yıllar sonra, Constante’nin öğrencisi Antonio Meilán Floridita’da tarife maraschino likörü ve greyfurt suyu ekledi. Hemingway’in sağlık nedeniyle kaçındığı şekerin yerini meyve aldı ve içki “Hemingway Special” adıyla dünyaya yayıldı.", "imgPrompt": "A 1950s Kodachrome photograph of a bartender's workstation in a Havana cocktail bar: halved pink grapefruits, limes, a small clear liqueur bottle, a steel shaker and a large coupe of pale blush cocktail on a mahogany bar, warm tropical colors, no people." },
+    { "year": "2003", "title": "Bronz müdavim", "text": "Floridita’nın bar tezgâhının ucunda 2003’ten beri heykeltıraş José Villa Soberón’un yaptığı gerçek boyutlu bronz bir Hemingway heykeli oturuyor. Tezgâhın o köşesi hâlâ onun yeri sayılır.", "imgPrompt": "A modern cinematic photograph of the far end of a historic Havana bar: a life-size bronze statue of a seated man leaning on the counter, seen from behind, warm red and gold interior, a large coupe of pale blush daiquiri beside the bronze elbow, soft tropical light." }
+  ],
+  "ingredients": [
+    { "id": "rum", "name": "Beyaz Rom", "label": "RON BLANCO", "color": "#f4efe2", "sprite": "sp-b-white-rum", "ml": 60 },
+    { "id": "grapefruit", "name": "Taze Greyfurt Suyu", "label": "GREYFURT", "color": "#f6d3bc", "sprite": "sp-b-grapefruit", "ml": 40, "spritePrompt": "A clear glass carafe with a lip, filled with fresh pale pink grapefruit juice." },
+    { "id": "maraschino", "name": "Maraschino Likörü", "label": "MARASCHINO", "color": "#f4f4ee", "sprite": "sp-b-maraschino", "ml": 15, "spritePrompt": "A slender green glass bottle of clear maraschino cherry liqueur with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "lime", "name": "Taze Lime Suyu", "label": "LIME", "color": "#d7f08a", "sprite": "sp-b-lime", "ml": 15 }
+  ],
+  "garnish": [], "garnishText": "",
+  "vessel": "shaker",
+  "steps": [
+    { "a": "pour", "ing": "rum", "to": "vessel" },
+    { "a": "pour", "ing": "grapefruit", "to": "vessel" },
+    { "a": "pour", "ing": "maraschino", "to": "vessel" },
+    { "a": "pour", "ing": "lime", "to": "vessel" },
+    { "a": "ice", "kind": "cubes", "to": "vessel", "text": "Shaker’ı küp buzla doldur" },
+    { "a": "shake", "text": "Sertçe çalkala, yüzeyde ince buz kristalleri oluşsun" },
+    { "a": "strain", "double": true, "text": "Büyük, soğutulmuş coupe bardağa çift süzgeçle süz" }
+  ],
+  "final": "#f3dcc8", "foam": "#fbefe4",
+  "tip": "Greyfurtu taze sık, hazır meyve suyu kullanma: içkinin bütün ferahlığı taze meyveden gelir. Floridita usulü için aynı karışımı kırık buzla blender’da çekip buzlu servis edebilirsin.",
+  "sources": ["https://iba-world.com/iba-cocktail/hemingway-special/", "https://en.wikipedia.org/wiki/Hemingway_Special", "https://en.wikipedia.org/wiki/Floridita", "https://www.diffordsguide.com/cocktails/recipe/954/hemingway-special-daiquiri-papa-doble"]
+},
+{
+  "slug": "horses-neck", "name": "Horse’s Neck", "iba": "contemporary", "year": 1895,
+  "city": "New York", "country": "ABD", "coords": [-73.99, 40.74],
+  "spirit": ["konyak"], "flavor": ["ferah", "baharatlı", "köpüklü"],
+  "tagline": "Bardaktan sarkan uzun limon kurdelesi.",
+  "world": "1950’ler donanma subay salonu · lomboz ışığı · lacivert & pirinç",
+  "palette": { "a": "#e8a33d", "b": "#fff1c9", "c": "#1d3f72", "ink": "#050c1c" },
+  "fx": { "rays": 0.7, "sparkle": 0.3 }, "particles": "bubbles",
+  "method": "İnşa", "glass": "highball", "glassName": "Highball", "strength": 2, "route": "day",
+  "intro": "Konyak, ginger ale ve bardağın kenarından sarkan tek parça bir limon spirali. Alkolsüz doğmuş, sonra donanma subaylarının gözdesi olmuş bir highball.",
+  "scenePrompt": "The elegant officers' wardroom of a 1950s naval ship at sunset: navy blue lacquered walls, gleaming brass portholes framing a glowing orange sea, polished mahogany paneling, crisp white tablecloths, brass lamps and a ship's bell, golden light streaming in. In the foreground on a mahogany table: a tall highball glass of sparkling pale amber Horse's Neck over clear ice cubes, a single long unbroken lemon peel spiral coiling inside the glass and hanging over the rim, fine rising bubbles.",
+  "story": [
+    { "year": "1895", "title": "Alkolsüz başlangıç", "text": "George J. Kappeler’in 1895’te New York’ta yayımlanan Modern American Drinks kitabında Horse’s Neck, uzun bir limon kabuğuyla süslenmiş sade bir ginger ale’di; içinde alkol yoktu. Adını, bardaktan sarkıp at boynunu andıran kabuktan aldığı düşünülür.", "imgPrompt": "An 1890s sepia photograph of a New York hotel bar: marble counter, etched glass, gas lamps, a tall thin glass of pale fizzy ginger ale with a long spiral of lemon peel curling out over the rim, only a bartender's hands visible, aged paper texture." },
+    { "year": "1910’lar", "title": "“Tekmeli” olanı", "text": "1910’larda barmenler karışıma brendi ya da burbon eklemeye başladı. Alkollü versiyonu isteyenler “Horse’s Neck with a kick”, yani “tekmeli” olanı sipariş ediyordu.", "imgPrompt": "A 1910s sepia photograph of an American saloon counter: a bartender seen from behind pouring amber brandy from a cut-glass decanter into a tall glass with a lemon spiral, brass foot rail, tall mirrors, archival grain." },
+    { "year": "1940’lar", "title": "Başkanın içkisi", "text": "Franklin D. Roosevelt’in koruma şefi Michael Reilly’nin 1947’de yayımlanan anılarına göre başkan, uzun süren içkili toplantılarda zaman zaman alkolsüz bir Horse’s Neck isterdi.", "imgPrompt": "A 1940s black and white photograph of a formal Washington reception room: a silver tray carried by a white-gloved steward, tall glasses of fizzy ginger ale with long lemon spirals, guests in evening wear blurred and seen from behind, chandelier light." },
+    { "year": "1960’lar", "title": "“H-N mi, G&T mi?”", "text": "Horse’s Neck 1960’larda Kraliyet Donanması’nın subay salonlarında pembe cinin yerini alıp subayların gözde içkisi oldu. Kokteyl partilerinde garsonlar “H-N mi, G&T mi efendim?” diye sorardı.", "imgPrompt": "A 1960s Kodachrome photograph of a cocktail party on the deck of a grey naval warship at dusk: white awnings, string lights, officers in white uniforms seen from behind, a steward holding a silver tray of tall amber highballs with lemon spirals, harbour lights in the distance." }
+  ],
+  "ingredients": [
+    { "id": "cognac", "name": "Konyak", "label": "COGNAC", "color": "#b8641e", "sprite": "sp-b-cognac", "ml": 40, "spritePrompt": "A rounded clear glass bottle of deep amber cognac with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "gingerale", "name": "Ginger Ale", "label": "GINGER ALE", "color": "#e8c77a", "sprite": "sp-b-ginger-ale", "ml": 120, "fizz": true, "spritePrompt": "A slim clear glass bottle of pale golden ginger ale, opened, with fine bubbles inside and a plain label without letters." },
+    { "id": "bitters", "name": "Angostura Bitter (isteğe bağlı)", "label": "AROMATIC BITTERS", "color": "#7a1f12", "sprite": "sp-b-bitters", "dashes": 1 }
+  ],
+  "garnish": ["lemonTwist"], "garnishText": "Uzun limon kabuğu spirali",
+  "vessel": "glass",
+  "steps": [
+    { "a": "ice", "kind": "cubes", "to": "glass", "text": "Highball bardağını küp buzla doldur" },
+    { "a": "pour", "ing": "cognac", "to": "glass" },
+    { "a": "top", "ing": "gingerale", "to": "glass", "text": "Üzerini soğuk ginger ale ile tamamla" },
+    { "a": "dash", "ing": "bitters", "text": "İstersen bir damla Angostura ekle" },
+    { "a": "stir", "in": "glass", "text": "Gazı kaçırmadan nazikçe karıştır" },
+    { "a": "garnish", "text": "Tek parça limon spiralini bardağa sarıp kenardan sarkıt" }
+  ],
+  "final": "#e2b462",
+  "tip": "Limonu bir kanal bıçağıyla tepeden başlayıp hiç koparmadan dolaşarak soy: tek parça uzun spiral hem görüntünün hem aromanın sırrıdır. Spirali buzdan önce bardağa yerleştirirsen yerinde durur.",
+  "sources": ["https://iba-world.com/iba-cocktail/horses-neck/", "https://en.wikipedia.org/wiki/Horse%27s_Neck", "https://www.gutenberg.org/ebooks/61065"]
+},
+{
+  "slug": "iba-tiki", "name": "IBA Tiki", "iba": "newera", "year": 2022,
+  "city": "Havana", "country": "Küba", "coords": [-82.38, 23.14],
+  "spirit": ["rom"], "flavor": ["tropik", "meyveli", "dumanlı", "baharatlı"],
+  "tagline": "Havana’dan yeni bir tiki klasiği.",
+  "world": "Havana tiki salonu · meşale ışığı · bambu & turkuaz",
+  "palette": { "a": "#ff5e3a", "b": "#ffe066", "c": "#13a89e", "ink": "#1a0a06" },
+  "fx": { "fire": 0.7, "sparkle": 0.3 }, "particles": "petals",
+  "method": "Ez & Çalkala", "glass": "hurricane", "glassName": "Tiki Bardağı", "strength": 3, "route": "day",
+  "intro": "İki Küba romu, amaretto, fındık likörü, çarkıfelek, ananas ve bir dilim zencefil. IBA’nın 2022 Küba şampiyonası onuruna doğan en genç tiki klasiği.",
+  "scenePrompt": "A lush Polynesian-style tiki lounge inside a 1950s modernist Havana hotel at sunset: carved wooden tiki totems, bamboo walls and thatched ceilings, glowing glass-float lanterns, flickering tiki torches, hibiscus and monstera leaves, floor-to-ceiling windows opening onto a turquoise sea and the seafront skyline bathed in coral and gold light. In the foreground on a carved bamboo bar: a tall curvy tiki glass packed with pebbled ice and a glowing golden-orange IBA Tiki, garnished with a dehydrated pineapple slice and a lime wheel.",
+  "story": [
+    { "year": "1958", "title": "Havana Hilton", "text": "Havana Hilton 1958’de açıldığında içinde bir Trader Vic’s tiki barı da vardı. 1959 devriminin ardından otel millîleştirildi ve tiki salonları başka amaçlara dönüştürüldü.", "imgPrompt": "A 1958 Kodachrome photograph of a gleaming modernist hotel tower in Havana against a bright blue sky, palm trees and vintage American cars in the forecourt, saturated mid-century colors, no readable signs." },
+    { "year": "1996", "title": "El Polinesio", "text": "Otel Habana Libre adıyla yoluna devam etti. 1996’da yeni işletmesiyle birlikte otelin El Polinesio restoranı eski tiki atmosferini yeniden canlandırdı.", "imgPrompt": "A 1990s film photograph of a tropical Polynesian restaurant interior in Havana: carved wooden masks, rattan chairs, a thatched bar canopy, warm red and amber lantern light, colorful drinks in tiki glasses on bamboo tables, slight film grain, no people." },
+    { "year": "2022", "title": "Şampiyona için", "text": "Kasım 2022’de Küba, pandemi arasının ardından ilk kez düzenlenen 69. IBA Dünya Kokteyl Şampiyonası’na Varadero’da ev sahipliği yaptı. Kübalı barmen Diosmel Mendoza Medrano, organizatörlerin isteği üzerine IBA yönetim kurulu onuruna bu içkiyi El Polinesio’da yarattı.", "imgPrompt": "A modern cinematic photograph of an international cocktail competition stage at a Caribbean beach resort at night: rows of bartender stations with gleaming shakers, colorful spotlights, palm trees and dark sea beyond, bartenders in white jackets seen from behind, a golden tiki cocktail in the foreground, shallow depth of field." },
+    { "year": "2024", "title": "101’inci klasik", "text": "IBA Tiki, Mart 2024’te IBA’nın resmî kokteyl listesine girdi ve kuruluşun “101 IBA Cocktails” kitabının 101’inci kokteyli oldu. Tarif, şampiyonanın sponsorları olan Küba romlarını ve maraschino’yu adıyla anar.", "imgPrompt": "A modern cinematic still life of a tall tiki glass with pebbled ice and a golden-orange cocktail, a dehydrated pineapple slice and a lime wheel, beside fresh passion fruit, pineapple and ginger root on a dark carved wooden bar, warm torchlight and tropical leaves in soft focus." }
+  ],
+  "ingredients": [
+    { "id": "profundo", "name": "Koyu Küba Romu (Havana Club Profundo)", "label": "RON PROFUNDO", "color": "#5a2a10", "sprite": "sp-b-jamaica", "ml": 30 },
+    { "id": "smoky", "name": "Füme Küba Romu (Havana Club Smoky)", "label": "RON SMOKY", "color": "#8a4a1a", "sprite": "sp-b-smoky-rum", "ml": 30, "spritePrompt": "A squat dark glass bottle of smoky deep amber aged rum with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "amaretto", "name": "Amaretto Likörü", "label": "AMARETTO", "color": "#b5651d", "sprite": "sp-b-amaretto", "ml": 15, "spritePrompt": "A square amber glass bottle of golden-brown amaretto almond liqueur with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "hazelnut", "name": "Fındık Likörü (Frangelico)", "label": "HAZELNUT", "color": "#c08a3e", "sprite": "sp-b-hazelnut", "ml": 5, "spritePrompt": "A tall amber glass bottle of golden hazelnut liqueur with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "maraschino", "name": "Maraschino Likörü", "label": "MARASCHINO", "color": "#f4f4ee", "sprite": "sp-b-maraschino", "dashes": 5, "spritePrompt": "A slender green glass bottle of clear maraschino cherry liqueur with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "passion", "name": "Çarkıfelek Püresi", "label": "PASSION FRUIT", "color": "#f2a31b", "sprite": "sp-b-passion", "ml": 30, "spritePrompt": "A clear glass carafe with a lip, filled with thick golden-orange passion fruit purée with dark seeds." },
+    { "id": "pineapple", "name": "Taze Ananas Suyu", "label": "ANANAS", "color": "#f7d35c", "sprite": "sp-b-pineapple", "ml": 90 },
+    { "id": "lime", "name": "Taze Lime Suyu", "label": "LIME", "color": "#d7f08a", "sprite": "sp-b-lime", "ml": 30 },
+    { "id": "ginger", "name": "Taze Zencefil", "label": "ZENCEFİL", "color": "#f1dca6", "kind": "solid", "count": 1, "unit": "ince dilim" }
+  ],
+  "garnish": ["pineapple", "limeWheel"], "garnishText": "Kurutulmuş ananas dilimi ve narenciye",
+  "vessel": "shaker",
+  "steps": [
+    { "a": "muddle", "text": "Shaker’ın dibinde ince bir zencefil dilimini hafifçe ez" },
+    { "a": "pour", "ing": "profundo", "to": "vessel" },
+    { "a": "pour", "ing": "smoky", "to": "vessel" },
+    { "a": "pour", "ing": "amaretto", "to": "vessel" },
+    { "a": "pour", "ing": "hazelnut", "to": "vessel" },
+    { "a": "dash", "ing": "maraschino", "text": "5 damla maraschino ekle" },
+    { "a": "pour", "ing": "passion", "to": "vessel" },
+    { "a": "pour", "ing": "pineapple", "to": "vessel" },
+    { "a": "pour", "ing": "lime", "to": "vessel" },
+    { "a": "ice", "kind": "cubes", "to": "vessel", "text": "Shaker’ı küp buzla doldur" },
+    { "a": "shake", "hard": true, "text": "Bol buzla sertçe çalkala" },
+    { "a": "ice", "kind": "crushed", "to": "glass", "text": "Tiki bardağını kırık buzla doldur" },
+    { "a": "strain", "double": true, "text": "Zencefil lifleri geçmesin diye çift süzgeçle süz" },
+    { "a": "garnish", "text": "Kurutulmuş ananas dilimi ve lime çarkıyla süsle" }
+  ],
+  "final": "#f0a83a", "foam": "#f8d79a",
+  "tip": "Zencefilden yalnızca ince bir dilim kullan ve hafifçe ez: amaç ağızda sıcak bir iz bırakmak, içkiyi yakmak değil. Çift süzgeç, zencefil liflerini ve buz kırıntılarını bardaktan uzak tutar.",
+  "sources": ["https://iba-world.com/iba-cocktail/iba-tiki/", "https://en.wikipedia.org/wiki/IBA_Tiki", "https://www.mondobalneare.com/iba-tiki-il-nuovo-cocktail-cubano-e-la-moda-dellestate-2026/"]
+},
+{
+  "slug": "illegal", "name": "Illegal", "iba": "newera", "year": 1998,
+  "city": "Cison di Valmarino", "country": "İtalya", "coords": [12.14, 45.97],
+  "spirit": ["mezcal", "rom"], "flavor": ["dumanlı", "ekşi", "baharatlı"],
+  "tagline": "Dumanlı, keskin ve biraz yasak.",
+  "world": "Ortaçağ şato mahzeni · mum ışığı · duman & terrakota",
+  "palette": { "a": "#ff8a3d", "b": "#ffe2b8", "c": "#3f8f6b", "ink": "#140b07" },
+  "fx": { "fire": 0.6, "heat": 0.3 }, "particles": "embers",
+  "method": "Sert Çalkala", "glass": "coupe", "glassName": "Coupe", "strength": 4, "route": "night",
+  "intro": "Espadín mezcal, overproof Jamaika romu ve falernum, lime ile keskinleşiyor. Dumanlı, baharatlı ve adını “yasak” lezzetinden alan bir yeni çağ klasiği.",
+  "scenePrompt": "A candlelit medieval castle vault in the green hills of northern Italy turned into a secret speakeasy: rough stone arches, wrought-iron candelabras, a smoky amber haze, terracotta jars, copper bar tools, potted blue agave plants, old oak barrels and a hidden door ajar onto a moonlit vineyard. In the foreground on a weathered oak barrel top: a chilled crystal coupe filled with a pale straw-green, slightly hazy Illegal cocktail with a delicate thin foam, beside a rustic terracotta mug and a wisp of smoke.",
+  "story": [
+    { "year": "Yüzyıllardır", "title": "Oaxaca’nın dumanı", "text": "Mezcal, agave kalplerinin toprak çukurlarda közlenmesiyle yapılır ve Oaxaca’da bu zanaat kuşaklardır sürer. En yaygın agave türü olan espadín, Illegal’ın dumanlı karakterini verir.", "imgPrompt": "A 19th century style oil painting of a rustic Oaxacan mezcal distillery in a valley: agave hearts roasting in an earthen pit with rising smoke, a stone milling wheel pulled by a horse, clay stills, blue agave fields and mountains at dusk, warm earthy colors, small distant figures." },
+    { "year": "1990’ların sonu", "title": "Şatodaki bar", "text": "İtalyan kaynaklarına göre Illegal’ı 1990’ların sonunda, Veneto’daki Castel Brando şato-otelinde barmen Samuele Ambrosi yarattı. Anlatılana göre içkinin ilk tekilalı hâlini tadan Amerikalı bir misafir “Bu kadar iyiyse yasak olmalı!” dedi.", "imgPrompt": "A late 1990s film photograph of a hotel bar inside a restored medieval castle in the Italian hills: stone walls, vaulted ceiling, warm candlelight, a polished wooden bar with softly glowing bottles, a bartender seen from behind shaking a cocktail, slight grain." },
+    { "year": "Sonraki yıllar", "title": "Tekiladan mezcale", "text": "Ambrosi tarifi daha sonra Oderzo’da geliştirdi ve tekilanın yerine mezcal koydu. İsmin aynı adı taşıyan bir mezcal markasıyla bağı da sıkça anılır; içkinin kesin kökeni hâlâ tartışmalıdır.", "imgPrompt": "A 2000s photograph of a small Italian town cocktail bar at night: warm wood, backlit shelves of smoky glass bottles without readable labels, agave plants in pots, a coupe of pale hazy cocktail on the counter, cinematic shallow depth of field." },
+    { "year": "2020", "title": "IBA listesinde", "text": "Illegal 2020’de IBA’nın “New Era” listesine girdi. IBA tarifi isteğe bağlı birkaç damla yumurta akı önerir ve içkinin soğutulmuş kokteyl kadehinde ya da geleneksel bir toprak kupada buzla servis edilebileceğini söyler.", "imgPrompt": "A modern cinematic photograph of a pale hazy mezcal cocktail in a chilled coupe next to a rustic terracotta mug filled with ice, lime halves, an agave leaf and wisps of smoke on dark volcanic stone, warm amber backlight." }
+  ],
+  "ingredients": [
+    { "id": "mezcal", "name": "Espadín Mezcal", "label": "MEZCAL ESPADÍN", "color": "#f3f1e8", "sprite": "sp-b-mezcal", "ml": 30, "spritePrompt": "A short clear glass bottle of crystal-clear mezcal with a stainless steel pourer spout and a plain kraft paper label without letters." },
+    { "id": "rum", "name": "Jamaika Overproof Beyaz Rom", "label": "OVERPROOF", "color": "#f4efe2", "sprite": "sp-b-white-rum", "ml": 15 },
+    { "id": "falernum", "name": "Falernum", "label": "FALERNUM", "color": "#f0dca0", "sprite": "sp-b-falernum", "ml": 15, "spritePrompt": "A small clear glass bottle of pale golden falernum spiced syrup with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "maraschino", "name": "Maraschino Likörü (1 bar kaşığı)", "label": "MARASCHINO", "color": "#f4f4ee", "sprite": "sp-b-maraschino", "ml": 5, "spritePrompt": "A slender green glass bottle of clear maraschino cherry liqueur with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "lime", "name": "Taze Lime Suyu", "label": "LIME", "color": "#d7f08a", "sprite": "sp-b-lime", "ml": 22.5 },
+    { "id": "syrup", "name": "Şeker Şurubu", "label": "ŞURUP 1:1", "color": "#f8f3ea", "sprite": "sp-b-syrup", "ml": 15 },
+    { "id": "egg", "name": "Yumurta Akı (isteğe bağlı, birkaç damla)", "label": "EGG WHITE", "color": "#f7f3e8", "sprite": "sp-b-eggwhite", "dashes": 3, "spritePrompt": "A small clear glass ramekin filled with fresh egg white." }
+  ],
+  "garnish": [], "garnishText": "",
+  "vessel": "shaker",
+  "steps": [
+    { "a": "pour", "ing": "mezcal", "to": "vessel" },
+    { "a": "pour", "ing": "rum", "to": "vessel" },
+    { "a": "pour", "ing": "falernum", "to": "vessel" },
+    { "a": "dash", "ing": "maraschino", "text": "Bir bar kaşığı maraschino ekle" },
+    { "a": "pour", "ing": "lime", "to": "vessel" },
+    { "a": "pour", "ing": "syrup", "to": "vessel" },
+    { "a": "dash", "ing": "egg", "text": "İstersen birkaç damla yumurta akı ekle" },
+    { "a": "ice", "kind": "cubes", "to": "vessel", "text": "Shaker’ı küp buzla doldur" },
+    { "a": "shake", "hard": true, "text": "Çok sert ve uzun çalkala" },
+    { "a": "strain", "double": true, "text": "Soğutulmuş coupe bardağa çift süzgeçle süz" }
+  ],
+  "final": "#e6e3bf", "foam": "#f6f2df",
+  "tip": "Overproof romu az ama etkili kullan: ölçüyü artırma, yalnızca mezcal dumanının arkasında bir meyve parıltısı bırakmalı. Yumurta akı eklersen daha uzun çalkala ki ince, ipeksi bir köpük otursun.",
+  "sources": ["https://iba-world.com/iba-cocktail/illegal/", "https://en.wikipedia.org/wiki/Illegal_(cocktail)", "https://mixologyitalia.com/cocktail/alla-scoperta-dellillegal-origini-ricetta-e-firma-di-samuele-ambrosi/"]
+},
+{
+  "slug": "irish-coffee", "name": "Irish Coffee", "iba": "contemporary", "year": 1943,
+  "city": "Foynes", "country": "İrlanda", "coords": [-9.11, 52.61],
+  "spirit": ["İrlanda viskisi"], "flavor": ["kahveli", "sıcak", "kremalı"],
+  "tagline": "Fırtınalı bir gecede sıcak bir karşılama.",
+  "world": "1940’lar uçan tekne terminali · yağmurlu gece · şömine & zümrüt",
+  "palette": { "a": "#2fbf71", "b": "#f5e6c8", "c": "#8a5a2b", "ink": "#0b0705" },
+  "fx": { "rain": 0.9, "fire": 0.5 }, "particles": "rain",
+  "method": "İnşa & Yüzdür", "glass": "irish", "glassName": "İrlanda Kahvesi Kadehi", "strength": 3, "route": "night",
+  "intro": "Sıcak kahve, İrlanda viskisi, bir kaşık şeker ve üstünde yüzen soğuk krema. Soğuk bir gecede üşüyen yolcuları ısıtmak için doğdu.",
+  "scenePrompt": "A cozy 1940s Irish flying-boat terminal lounge on a stormy winter night: rain streaming down tall windows overlooking a dark river estuary with the silhouette of a moored seaplane and glimmering harbour lights, a crackling peat fireplace, emerald green leather armchairs, warm brass lamps and oak paneling. In the foreground on a polished oak table: a stemmed Irish coffee glass of dark coffee crowned with a thick, perfectly separated layer of ivory cream, gentle steam rising.",
+  "story": [
+    { "year": "1943", "title": "Foynes’ta bir kış gecesi", "text": "Şef Joe Sheridan 1943’te İrlanda’nın batısındaki Foynes uçan tekne terminalinde çalışmaya başladı. Anlatılana göre kötü hava yüzünden geri dönen üşümüş yolculara kahveyi viskiyle ikram etti; “Bu Brezilya kahvesi mi?” diye soranlara “Hayır, bu İrlanda kahvesi” dedi.", "imgPrompt": "A 1940s black and white photograph of a large flying boat seaplane moored on a grey river estuary in western Ireland at dusk, wind and rain, a small terminal building with warm lit windows, a launch boat approaching, archival grain." },
+    { "year": "1945", "title": "Shannon", "text": "Foynes Ekim 1945’te kapanınca Sheridan mutfak ekibiyle birlikte yeni Shannon Havalimanı’na geçti. Irish Coffee burada yolculara sunulan geleneksel karşılama içkisi oldu.", "imgPrompt": "A late 1940s sepia photograph of an Irish airport restaurant counter: a chef in white uniform seen from behind preparing stemmed glasses of coffee topped with cream, propeller airliners visible through large windows, warm lamplight, archival texture." },
+    { "year": "1952", "title": "San Francisco", "text": "Shannon’dan geçen San Francisco Chronicle yazarı Stanton Delaplane içkiyi Buena Vista Cafe’nin sahibi Jack Koeppler’e anlattı. Kremayı yüzdürmekte zorlanan bar, 10 Kasım 1952’de Irish Coffee servis etmeye başladı; aynı yıl Sheridan da Koeppler’in iş teklifiyle San Francisco’ya göç etti.", "imgPrompt": "A 1950s Kodachrome photograph of a lively San Francisco corner cafe bar by the bay: a row of stemmed Irish coffee glasses lined up on a long wooden bar, a cable car passing outside the windows, fog over the water, bartenders seen from behind, warm colors." },
+    { "year": "1962", "title": "Miras", "text": "Joe Sheridan 1962’de öldü ve San Francisco’nun hemen dışındaki Oakland’da toprağa verildi. Buena Vista bugün hâlâ Irish Coffee’nin dünyadaki en ünlü adreslerinden biri.", "imgPrompt": "A modern cinematic photograph of a single Irish coffee in a stemmed glass on a weathered wooden bar beside a rain-streaked window, foggy bay and soft city lights outside, thick ivory cream layer, warm amber light." }
+  ],
+  "ingredients": [
+    { "id": "whiskey", "name": "İrlanda Viskisi", "label": "IRISH WHISKEY", "color": "#c98a2e", "sprite": "sp-b-bourbon", "ml": 50 },
+    { "id": "coffee", "name": "Sıcak Sade Kahve", "label": "KAHVE", "color": "#2b1a10", "sprite": "sp-b-coffee", "ml": 120, "spritePrompt": "A glass coffee pot of hot black coffee." },
+    { "id": "cream", "name": "Soğuk Taze Krema", "label": "KREMA", "color": "#fbf6ea", "sprite": "sp-b-cream", "ml": 50, "spritePrompt": "A small white porcelain cream jug filled with fresh heavy cream." },
+    { "id": "sugar", "name": "Şeker", "label": "ŞEKER", "color": "#ffffff", "kind": "solid", "count": 1, "unit": "çay kaşığı" }
+  ],
+  "garnish": [], "garnishText": "",
+  "vessel": "glass",
+  "steps": [
+    { "a": "top", "ing": "coffee", "to": "glass", "text": "Önceden ısıtılmış kadehe sıcak kahveyi doldur" },
+    { "a": "drop", "ing": "sugar", "item": "sugar", "text": "Bir çay kaşığı şeker ekle" },
+    { "a": "pour", "ing": "whiskey", "to": "glass" },
+    { "a": "stir", "in": "glass", "text": "Şeker tamamen eriyene kadar karıştır" },
+    { "a": "float", "ing": "cream", "text": "Soğuk kremayı kaşığın sırtından yavaşça yüzdür" }
+  ],
+  "final": "#3a2314", "foam": "#f3e7cf",
+  "tip": "Kremayı kapalı bir kapta birkaç saniye çalkalayarak hafifçe koyulaştır: akışkan ama yoğun krema kahvenin üstünde kusursuz durur. İçerken karıştırma, sıcak kahveyi soğuk kremanın arasından yudumla.",
+  "sources": ["https://iba-world.com/iba-cocktail/irish-coffee/", "https://en.wikipedia.org/wiki/Irish_coffee", "https://flyingboatmuseum.com/irish-coffee-centre/more-about-chef-joe-sheridan/"]
+},
+{
+  "slug": "john-collins", "name": "John Collins", "iba": "unforgettables", "year": 1814,
+  "city": "Londra", "country": "İngiltere", "coords": [-0.14, 51.51],
+  "spirit": ["cin"], "flavor": ["ekşi", "ferah", "köpüklü"],
+  "tagline": "Mayfair’den yükselen ferah bir punch.",
+  "world": "Regency dönemi Mayfair · kahve salonu · bahar sabahı",
+  "palette": { "a": "#f2c94c", "b": "#fffbe0", "c": "#2e7d5b", "ink": "#0c1a14" },
+  "fx": { "rays": 0.8 }, "particles": "motes",
+  "method": "İnşa", "glass": "highball", "glassName": "Collins / Highball", "strength": 2, "route": "day",
+  "intro": "Cin, limon, şeker ve soda. Londra’nın efsanevi bir baş garsonunun adını taşıyan, bütün Collins ailesinin atası ferah bir highball.",
+  "scenePrompt": "A refined Regency-era London coffee room in Mayfair on a bright spring morning: tall sash windows pouring sunlight, sage green walls, white plaster mouldings, horse-racing paintings in gilt frames, a crackling fireplace, polished wooden tables with silver punch bowls and fresh lemons. In the foreground on a white marble table: a tall Collins glass of pale, sparkling John Collins over clear ice with rising bubbles, a lemon wheel and a bright red maraschino cherry.",
+  "story": [
+    { "year": "1800’lerin başı", "title": "Limmer’s", "text": "Mayfair’de, Conduit Street’teki Limmer’s Old House at yarışı meraklılarının buluşma yeriydi ve 1814’te gin punch’ıyla ünlenmişti. Kahve salonunu en az 1807’den beri John Collins adlı bir baş garson yönetiyordu.", "imgPrompt": "An early 19th century watercolor of a Regency London street corner in Mayfair: Georgian brick townhouses, a hotel entrance with lanterns, horse-drawn carriages and gentlemen in top hats seen from afar, soft pastel colors, aged paper." },
+    { "year": "1840’lar", "title": "Bir şiirin kahramanı", "text": "Oyun yazarı Richard Brinsley Sheridan’ın iki torununa atfedilen bir şiir, John Collins’i Limmer’s’ın meşhur gin punch’ını yapan baş garson olarak ölümsüzleştirdi; şiirin bir versiyonu 1842’de basıldı. İçkinin adının ondan geldiği kabul edilir, ancak bu bir rivayettir.", "imgPrompt": "An 1840s hand-colored engraving-style illustration of a Regency hotel coffee room: a waiter in a tailcoat seen from behind ladling punch from a large silver bowl, sporting gentlemen at wooden tables, racing prints on the walls, candlelight, no readable text." },
+    { "year": "1874", "title": "John’dan Tom’a", "text": "İçki Atlantik’i geçti; 1874’te New York’ta yayılan “Tom Collins’i gördün mü?” şakası adı popülerleştirdi. 1882’de Harry Johnson’ın barmen el kitabı, John Collins’i Hollanda cini, Tom Collins’i Old Tom cini ile ayırıyordu.", "imgPrompt": "An 1870s sepia photograph of a bustling New York saloon: a long mahogany bar, tall glasses with lemon and ice, a soda siphon, gas lamps and mirrors, patrons in bowler hats seen from behind, archival texture." },
+    { "year": "1891", "title": "Kimin içkisi?", "text": "1891’de İngiliz doktor Sir Morell Mackenzie içkinin İngiliz olduğunu ve John Collins tarafından yaratıldığını yazdı; mizah dergisi Punch ise onun eski şarkıyı yanlış aktardığını söyledi. Tartışma hiçbir zaman tam kapanmadı.", "imgPrompt": "An 1890s sepia photograph of a Victorian London gentlemen's club reading room: leather armchairs, stacks of periodicals, a tall glass of sparkling gin and lemon with ice on a side table, gaslight, a man reading a journal seen from behind, archival grain." }
+  ],
+  "ingredients": [
+    { "id": "gin", "name": "Cin", "label": "GIN", "color": "#eef6fb", "sprite": "sp-b-gin", "ml": 45 },
+    { "id": "lemon", "name": "Taze Limon Suyu", "label": "LİMON", "color": "#fff2a0", "sprite": "sp-b-lemon", "ml": 30 },
+    { "id": "syrup", "name": "Şeker Şurubu", "label": "ŞURUP 1:1", "color": "#f8f3ea", "sprite": "sp-b-syrup", "ml": 15 },
+    { "id": "soda", "name": "Soda", "label": "SODA", "color": "#e8f8ff", "sprite": "sp-b-soda", "ml": 60, "fizz": true }
+  ],
+  "garnish": ["lemonWheel", "cherry"], "garnishText": "Limon dilimi ve maraschino kirazı",
+  "vessel": "glass",
+  "steps": [
+    { "a": "ice", "kind": "cubes", "to": "glass", "text": "Highball bardağını küp buzla doldur" },
+    { "a": "pour", "ing": "gin", "to": "glass" },
+    { "a": "pour", "ing": "lemon", "to": "glass" },
+    { "a": "pour", "ing": "syrup", "to": "glass" },
+    { "a": "top", "ing": "soda", "to": "glass", "text": "Üzerini soğuk sodayla tamamla" },
+    { "a": "stir", "in": "glass", "text": "Bir iki tur nazikçe karıştır" },
+    { "a": "garnish", "text": "Limon dilimi ve kirazı yerleştir" }
+  ],
+  "final": "#f3f1d8",
+  "tip": "Sodayı en son ve buzun üzerinden dök, sonra yalnızca bir iki kez karıştır: Collins’in ruhu kabarcıklarıdır. Old Tom cin kullanırsan içki Tom Collins olur.",
+  "sources": ["https://iba-world.com/iba-cocktail/john-collins/", "https://en.wikipedia.org/wiki/Tom_Collins", "https://bar-vademecum.eu/from-gin-punch-to-collins-part-7-john-collins-and-his-punch/"]
+},
+{
+  "slug": "jungle-bird", "name": "Jungle Bird", "iba": "newera", "year": 1973,
+  "city": "Kuala Lumpur", "country": "Malezya", "coords": [101.70, 3.15],
+  "spirit": ["rom", "aperatif"], "flavor": ["tropik", "acı", "meyveli"],
+  "tagline": "Kuala Lumpur’dan acı-tatlı bir tropik selam.",
+  "world": "1970’ler Kuala Lumpur oteli · kuş bahçesi · zümrüt & flamingo",
+  "palette": { "a": "#ff3d6e", "b": "#ffe08a", "c": "#1f9e5a", "ink": "#06180f" },
+  "fx": { "rays": 0.6, "heat": 0.3 }, "particles": "fireflies",
+  "method": "Çalkala", "glass": "rocks", "glassName": "Rocks", "strength": 3, "route": "day",
+  "intro": "Koyu rom, Campari, ananas ve lime. Tropik bir tiki içkisine İtalyan acılığı katan, Malezya doğumlu bir klasik.",
+  "scenePrompt": "A glamorous 1970s hotel bar in Kuala Lumpur overlooking a lush tropical aviary at golden hour: a wall of glass opening onto a jungle garden of orchids and palms filled with colorful flying tropical birds, rattan peacock chairs, emerald green and flamingo pink upholstery, brass and teak details, warm humid haze. In the foreground on a teak bar: a heavy rocks glass over ice filled with a deep ruby-orange Jungle Bird with a light frothy top, garnished with a fresh pineapple wedge.",
+  "story": [
+    { "year": "1973", "title": "Aviary Bar", "text": "Kuala Lumpur Hilton 6 Temmuz 1973’te açıldığında içecek müdürü Jeffrey Ong misafirler için bir karşılama içkisi hazırladı. İçki adını Aviary Bar’dan görünen renkli tropik kuşlardan aldı ve kuş biçimli seramik bir kapta servis edildi.", "imgPrompt": "A 1973 Kodachrome photograph of a modern hotel bar in Kuala Lumpur with a glass wall facing a tropical bird aviary: colorful birds among palms and orchids, rattan furniture, orange and green 1970s decor, a ceramic bird-shaped drinking vessel on the bar, warm saturated colors, no people." },
+    { "year": "1989", "title": "Bir kitapta", "text": "Tarif ilk kez John J. Poister’in 1989’da yayımlanan The New American Bartender’s Guide kitabında basıldı. Orada yalnızca “koyu rom” deniyordu.", "imgPrompt": "A late 1980s photograph of a thick open bartender's guide on a bar top, pages with illustrated cocktail glasses and no readable text, a ruby-orange drink in a rocks glass, a pineapple and limes beside it, soft flash photography look." },
+    { "year": "2002", "title": "Tiki dedektifi", "text": "Tiki tarihçisi Jeff “Beachbum” Berry tarifi Poister’in kitabında buldu ve 2002 tarihli Intoxica! kitabında “koyu Jamaika romu” belirterek yeniden yayımladı.", "imgPrompt": "A 2000s photograph of a tiki collector's study: shelves of vintage tiki mugs, Polynesian carvings, old books with blank spines, bamboo furniture, a ruby-orange cocktail on a rattan table, warm lamp light, no people." },
+    { "year": "2010", "title": "Blackstrap dokunuşu", "text": "New York’taki Painkiller barında Giuseppe González blackstrap rom kullandı ve ananas suyunu azalttı. Bugün standart kabul edilen ve IBA’nın da benimsediği tarif bu modern versiyondur.", "imgPrompt": "A modern cinematic photograph of a dim New York tiki bar: bamboo walls, glowing pufferfish lamps, a bartender seen from behind pouring dark rum, a rocks glass of deep ruby Jungle Bird with a pineapple wedge in the foreground, moody warm light." }
+  ],
+  "ingredients": [
+    { "id": "rum", "name": "Blackstrap Rom", "label": "BLACKSTRAP", "color": "#2e140a", "sprite": "sp-b-jamaica", "ml": 45 },
+    { "id": "campari", "name": "Campari", "label": "BITTER", "color": "#d0122c", "sprite": "sp-b-campari", "ml": 22.5 },
+    { "id": "pineapple", "name": "Ananas Suyu", "label": "ANANAS", "color": "#f7d35c", "sprite": "sp-b-pineapple", "ml": 45 },
+    { "id": "lime", "name": "Taze Lime Suyu", "label": "LIME", "color": "#d7f08a", "sprite": "sp-b-lime", "ml": 15 },
+    { "id": "demerara", "name": "Demerara Şeker Şurubu", "label": "DEMERARA", "color": "#9a5a1e", "sprite": "sp-b-demerara", "ml": 15, "spritePrompt": "A small clear glass bottle of rich amber-brown demerara sugar syrup with a stainless steel pourer spout and a plain label without letters." }
+  ],
+  "garnish": ["pineapple"], "garnishText": "Ananas dilimi",
+  "vessel": "shaker",
+  "steps": [
+    { "a": "pour", "ing": "rum", "to": "vessel" },
+    { "a": "pour", "ing": "campari", "to": "vessel" },
+    { "a": "pour", "ing": "pineapple", "to": "vessel" },
+    { "a": "pour", "ing": "lime", "to": "vessel" },
+    { "a": "pour", "ing": "demerara", "to": "vessel" },
+    { "a": "ice", "kind": "cubes", "to": "vessel", "text": "Shaker’ı küp buzla doldur" },
+    { "a": "shake", "text": "Sertçe çalkala, ananas ince bir köpük yapsın" },
+    { "a": "ice", "kind": "cubes", "to": "glass", "text": "Rocks bardağını küp buzla doldur" },
+    { "a": "strain", "text": "Buzun üzerine süz" },
+    { "a": "garnish", "text": "Ananas dilimini kenara yerleştir" }
+  ],
+  "final": "#b5442e", "foam": "#e8a37f",
+  "tip": "Blackstrap romun melas derinliği Campari’nin acılığını yumuşatır; bulamazsan koyu Jamaika romu kullan. Ananası taze sıkarsan üstteki köpük çok daha kalıcı olur.",
+  "sources": ["https://iba-world.com/iba-cocktail/jungle-bird/", "https://en.wikipedia.org/wiki/Jungle_Bird", "https://www.diffordsguide.com/cocktails/recipe/1082/jungle-bird"]
+},
+{
+  "slug": "kir", "name": "Kir", "iba": "contemporary", "year": 1945,
+  "city": "Dijon", "country": "Fransa", "coords": [5.04, 47.32],
+  "spirit": ["şarap", "likör"], "flavor": ["meyveli", "ferah"],
+  "tagline": "Bir belediye başkanının adını taşıyan aperatif.",
+  "world": "Burgonya çatıları · Dijon terası · frenk üzümü & altın",
+  "palette": { "a": "#b0306a", "b": "#ffe6ef", "c": "#e3b23c", "ink": "#1c0812" },
+  "fx": { "rays": 0.9 }, "particles": "petals",
+  "method": "İnşa", "glass": "wine", "glassName": "Şarap Kadehi", "strength": 1, "route": "day",
+  "intro": "Kuru beyaz şarap ve bir parmak frenk üzümü likörü. Dijon belediye başkanının resepsiyonlarından dünyaya yayılan zarif bir Burgonya aperatifi.",
+  "scenePrompt": "A sunlit terrace in historic Dijon, Burgundy, on a late summer afternoon: steep roofs covered in colorful glazed geometric tiles of gold, green, burgundy and black, half-timbered houses, a gothic church spire, rolling vineyards on distant hills, a wrought-iron table with white linen and clusters of fresh blackcurrants. In the foreground: a large stemmed wine glass of pale rosy-pink Kir, crystal clear and chilled, catching the golden light, with no garnish.",
+  "story": [
+    { "year": "1841", "title": "Cassis", "text": "Frenk üzümü likörü crème de cassis’in ticari üretimi 1841’de başladı ve likör kısa sürede bölge kafelerinin gözdesi oldu. Burgonya’da beyaz şaraba biraz cassis eklenerek yapılan bu içkiye “blanc-cassis” deniyordu.", "imgPrompt": "A 19th century oil painting of a Burgundy liqueur workshop: copper vats, baskets of dark blackcurrants, glass bottles of deep purple liqueur, wooden barrels, workers in aprons seen from behind, warm window light, rich painterly texture." },
+    { "year": "1940’lar", "title": "Direnişçi rahip", "text": "Katolik rahip Félix Kir, İkinci Dünya Savaşı sırasında Longvic’teki bir kamptan 5.000 savaş esirinin kaçmasına yardım etti. Tutuklanıp ölüme mahkûm edildi, ancak din adamı olduğu için serbest bırakıldı.", "imgPrompt": "A 1940s black and white photograph of a quiet Burgundy village street at dusk in wartime: stone houses with closed shutters, a church bell tower, a lone figure in a long dark cassock walking away from the camera, wet cobblestones, archival grain." },
+    { "year": "1945", "title": "Başkanın kadehi", "text": "Kir 1945’te Dijon belediye başkanı seçildi ve 1968’deki ölümüne dek görevde kaldı. Kardeş şehir geleneğinin öncülerinden olan başkan, gelen heyetlere hep blanc-cassis ikram etti; içki zamanla onun adıyla anılır oldu.", "imgPrompt": "A 1950s Kodachrome photograph of an elegant French town hall reception salon: gilded mirrors, tall windows, crystal chandeliers, white tablecloths with rows of stemmed glasses of pale pink wine aperitif, guests in suits seen from behind, soft afternoon light." },
+    { "year": "1951", "title": "İsim hakkı", "text": "Kir, 20 Kasım 1951 tarihli bir mektupla adını Dijonlu cassis üreticisi Lejay-Lagoute’a kullandırdı ve “Kir” markası Mart 1952’de tescil edildi. Başkan daha sonra bu hakkı rakip üreticilere de tanıdı; şampanyayla yapılan kardeşi ise Kir Royal adını aldı.", "imgPrompt": "A 1950s soft color still life on a Burgundy café table: a bottle of deep purple blackcurrant liqueur with a plain label without letters, a bottle of white wine, two wine glasses of rosy pink aperitif and a flute of sparkling pink wine, fresh blackcurrants, glazed-tile rooftops blurred in the background." }
+  ],
+  "ingredients": [
+    { "id": "wine", "name": "Kuru Beyaz Şarap", "label": "VIN BLANC", "color": "#f1e7a8", "sprite": "sp-b-white-wine", "ml": 90, "spritePrompt": "A tall slender green glass bottle of pale golden dry white wine, opened, with a plain cream label without letters." },
+    { "id": "cassis", "name": "Crème de Cassis (Frenk Üzümü Likörü)", "label": "CRÈME DE CASSIS", "color": "#4a0e2e", "sprite": "sp-b-cassis", "ml": 10, "spritePrompt": "A round glass bottle of deep purple-black crème de cassis blackcurrant liqueur with a stainless steel pourer spout and a plain label without letters." }
+  ],
+  "garnish": [], "garnishText": "",
+  "vessel": "glass",
+  "steps": [
+    { "a": "pour", "ing": "cassis", "to": "glass", "text": "Crème de cassis’i soğutulmuş kadehe dök" },
+    { "a": "top", "ing": "wine", "to": "glass", "text": "Üzerini çok soğuk kuru beyaz şarapla tamamla" }
+  ],
+  "final": "#dc8ea3",
+  "tip": "Klasik Dijon usulü için Bourgogne Aligoté seç: şarabın canlı asiditesi likörün tatlılığını dengeler. Şarap da likör de iyice soğuk olmalı; Kir’e buz eklenmez.",
+  "sources": ["https://iba-world.com/iba-cocktail/kir/", "https://en.wikipedia.org/wiki/Kir_(cocktail)", "https://en.wikipedia.org/wiki/F%C3%A9lix_Kir"]
+},
+{
+  "slug": "last-word", "name": "Last Word", "iba": "unforgettables", "year": 1916,
+  "city": "Detroit", "country": "ABD", "coords": [-83.05, 42.34],
+  "spirit": ["cin", "likör"], "flavor": ["otsu", "ekşi", "tatlı"],
+  "tagline": "Eşit ölçülerde, son söz.",
+  "world": "1916 Detroit kulübü · Rönesans sarayı · chartreuse & altın",
+  "palette": { "a": "#a8d630", "b": "#efffc2", "c": "#c9a24a", "ink": "#0b1204" },
+  "fx": { "sparkle": 0.7, "rays": 0.4 }, "particles": "glitter",
+  "method": "Çalkala", "glass": "coupe", "glassName": "Coupe", "strength": 4, "route": "night",
+  "intro": "Cin, yeşil Chartreuse, maraschino ve lime, dördü de eşit ölçüde. Yasak öncesi Detroit’ten gelip neredeyse bir asır sonra yeniden doğan otsu bir klasik.",
+  "scenePrompt": "A grand 1910s Detroit gentlemen's athletic club lounge in Italian Renaissance palazzo style: coffered gilded ceilings, marble columns, chartreuse-green velvet armchairs, walnut paneling, a carved stone fireplace, crystal chandeliers and tall arched windows glowing at dusk with early motorcars outside. In the foreground on a marble bar: a chilled crystal coupe filled with a pale luminous chartreuse-green Last Word, slightly cloudy with a fine froth, no garnish.",
+  "story": [
+    { "year": "1916", "title": "Detroit Athletic Club", "text": "Detroit Athletic Club arşivleri, Last Word’ün 1916’da kulübün menüsünde 35 sentle en pahalı kokteyl olduğunu gösteriyor. Mucidi bilinmiyor; içki Yasak döneminin hemen öncesinde doğdu.", "imgPrompt": "A 1916 sepia photograph of a grand athletic club bar in Detroit: Italian Renaissance style interior with a coffered ceiling, marble columns, a long polished bar, bartenders in white jackets seen from behind, a coupe of pale green cocktail on the counter, archival texture." },
+    { "year": "1951", "title": "Bottoms Up", "text": "Ted Saucier’nin 1951 tarihli kitabı Bottoms Up, içkiyi Detroit Athletic Club’a bağladı. Kitaba göre onu 1910’ların sonunda New York’a taşıyan, Detroit’te de sahneye çıkmış vodvil sanatçısı Frank Fogarty’ydi.", "imgPrompt": "A 1951 Kodachrome-style still life of a mid-century cocktail book lying open on a lacquered bar with illustrated pages and no readable text, a chrome cocktail shaker and a coupe of pale green drink, soft warm light, vintage color grading." },
+    { "year": "2003", "title": "Seattle’da yeniden doğuş", "text": "İkinci Dünya Savaşı’ndan sonra unutulan Last Word’ü, Seattle’daki Zig Zag Café’nin barmeni Murray Stenson 2003’te Bottoms Up’ta buldu ve menüye koydu. İçki önce yerel bir kült oldu, ardından bütün ülkeye yayıldı.", "imgPrompt": "A 2000s cinematic photograph of a cozy Seattle cocktail bar on a rainy night: brick walls, a tall back bar of softly glowing bottles, rain on the windows, a bartender's hands shaking a cocktail, a coupe of pale chartreuse drink in the foreground, shallow depth of field." },
+    { "year": "2000’ler", "title": "Eşit ölçünün mirası", "text": "Kokteyl rönesansında Last Word, eşit ölçülü dört malzemeyle kurduğu kusursuz dengesiyle barmenlerin favorisi oldu ve Paper Plane gibi yeni klasiklere ilham verdi.", "imgPrompt": "A modern cinematic photograph of four small crystal measures of clear gin, green herbal liqueur, clear cherry liqueur and lime juice arranged in a row beside a coupe of pale luminous green cocktail on a dark marble bar, golden rim light." }
+  ],
+  "ingredients": [
+    { "id": "gin", "name": "Cin", "label": "GIN", "color": "#eef6fb", "sprite": "sp-b-gin", "ml": 22.5 },
+    { "id": "chartreuse", "name": "Yeşil Chartreuse", "label": "CHARTREUSE", "color": "#b5d334", "sprite": "sp-b-chartreuse", "ml": 22.5, "spritePrompt": "A squat glass bottle of vivid yellow-green herbal liqueur with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "maraschino", "name": "Maraschino Likörü", "label": "MARASCHINO", "color": "#f4f4ee", "sprite": "sp-b-maraschino", "ml": 22.5, "spritePrompt": "A slender green glass bottle of clear maraschino cherry liqueur with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "lime", "name": "Taze Lime Suyu", "label": "LIME", "color": "#d7f08a", "sprite": "sp-b-lime", "ml": 22.5 }
+  ],
+  "garnish": [], "garnishText": "",
+  "vessel": "shaker",
+  "steps": [
+    { "a": "pour", "ing": "gin", "to": "vessel" },
+    { "a": "pour", "ing": "chartreuse", "to": "vessel" },
+    { "a": "pour", "ing": "maraschino", "to": "vessel" },
+    { "a": "pour", "ing": "lime", "to": "vessel" },
+    { "a": "ice", "kind": "cubes", "to": "vessel", "text": "Shaker’ı küp buzla doldur" },
+    { "a": "shake", "text": "12–15 saniye sertçe çalkala" },
+    { "a": "strain", "double": true, "text": "Soğutulmuş coupe bardağa çift süzgeçle süz" }
+  ],
+  "final": "#d3e29a", "foam": "#eef4cf",
+  "tip": "Dört malzeme eşit olduğu için en küçük ölçü hatası hemen hissedilir: jigger’ı tam doldur ve lime’ı mutlaka taze sık. Buz gibi bir coupe, Chartreuse’ün otsu aromalarını daha net açar.",
+  "sources": ["https://iba-world.com/iba-cocktail/last-word/", "https://en.wikipedia.org/wiki/Last_Word_(cocktail)"]
+},
+{
+  "slug": "lemon-drop-martini", "name": "Lemon Drop Martini", "iba": "contemporary", "year": 1970,
+  "city": "San Francisco", "country": "ABD", "coords": [-122.42, 37.80],
+  "spirit": ["votka"], "flavor": ["ekşi", "tatlı", "ferah"],
+  "tagline": "Bir limon şekerinin kadehteki hâli.",
+  "world": "1970’ler San Francisco fern bar · Tiffany lambaları · limon sarısı",
+  "palette": { "a": "#ffd23f", "b": "#fff8d1", "c": "#3aa676", "ink": "#14120a" },
+  "fx": { "sparkle": 0.5, "rays": 0.4 }, "particles": "bokeh",
+  "method": "Çalkala", "glass": "martini", "glassName": "Martini Kadehi", "strength": 3, "route": "night",
+  "intro": "Votka, triple sec ve taze limon. Adını limonlu şekerlemeden alan, San Francisco’nun “fern bar” çağından kalma parlak bir ekşi.",
+  "scenePrompt": "A lively 1970s San Francisco fern bar at twilight: lush hanging Boston ferns and potted palms, glowing stained-glass lamps in amber and green, Victorian bay windows looking out on hilly streets and twinkling city lights, brass rails, oak and antique bric-a-brac. In the foreground on a polished oak bar: a frosted martini glass filled with a pale lemon-yellow Lemon Drop with a fine shaken froth, crisp and glowing, a few fresh lemons beside it.",
+  "story": [
+    { "year": "1969", "title": "Henry Africa’s", "text": "Norman Jay Hobday 1969’da San Francisco’nun Russian Hill semtinde Henry Africa’s’ı açtı. Sarkan eğrelti otları, renkli cam lambalar ve antikalarla süslü bar, “fern bar” denen akımın öncülerinden sayılır.", "imgPrompt": "A 1969 Kodachrome photograph of a Victorian corner building on a hilly San Francisco street housing a bar: bay windows filled with hanging ferns, warm amber stained-glass lamps glowing inside, a cable car street at dusk, saturated vintage colors, no readable signs." },
+    { "year": "1970’ler", "title": "Şekerden kokteyle", "text": "Lemon Drop 1970’lerde Hobday tarafından Henry Africa’s’ta yaratıldı ve büyük olasılıkla adını limonlu şekerlemeden aldı. Kısa sürede San Francisco’nun pek çok barına yayıldı.", "imgPrompt": "A 1970s Kodachrome photograph of a fern bar interior: hanging ferns, stained-glass lamps, brass rails, a row of martini glasses with pale yellow cocktails on an oak bar, guests in 1970s fashion blurred and seen from behind, warm grainy film." },
+    { "year": "1990’lar", "title": "Shot bardağında", "text": "1990’ların başında Lemon Drop çoğu zaman bir “shooter” olarak, shot bardağında içiliyordu.", "imgPrompt": "A 1990s flash photograph of a crowded bar counter at night: a row of small shot glasses of pale yellow lemon drinks with sugared rims and lemon wedges, warm light, a blurred party crowd seen from behind, slight film grain." },
+    { "year": "2006", "title": "Ekranda", "text": "Oprah Winfrey ve Rachael Ray’in 2006’da The Oprah Winfrey Show’da hazırladığı Lemon Drop’un popülerliği yeniden arttı. IBA bugün onu “Lemon Drop Martini” adıyla listeliyor.", "imgPrompt": "A modern cinematic photograph of a pale lemon-yellow cocktail in a frosted martini glass on a bright studio kitchen counter, fresh lemons and a steel shaker, soft studio lights, no people, no screens or text." }
+  ],
+  "ingredients": [
+    { "id": "vodka", "name": "Votka", "label": "VODKA", "color": "#f2f6f8", "sprite": "sp-b-vodka", "ml": 30 },
+    { "id": "triple", "name": "Triple Sec", "label": "TRIPLE SEC", "color": "#f6f1e0", "sprite": "sp-b-triple", "ml": 20 },
+    { "id": "lemon", "name": "Taze Limon Suyu", "label": "LİMON", "color": "#fff2a0", "sprite": "sp-b-lemon", "ml": 15 }
+  ],
+  "garnish": [], "garnishText": "",
+  "vessel": "shaker",
+  "steps": [
+    { "a": "pour", "ing": "vodka", "to": "vessel" },
+    { "a": "pour", "ing": "triple", "to": "vessel" },
+    { "a": "pour", "ing": "lemon", "to": "vessel" },
+    { "a": "ice", "kind": "cubes", "to": "vessel", "text": "Shaker’ı küp buzla doldur" },
+    { "a": "shake", "text": "Sertçe çalkala" },
+    { "a": "strain", "double": true, "text": "Soğutulmuş martini kadehine çift süzgeçle süz" }
+  ],
+  "final": "#f5eeb0", "foam": "#fbf7dc",
+  "tip": "IBA tarifinde garnitür yok, ama pek çok barda kadehin kenarı ince toz şekerle kaplanır. Kenarı bir limon dilimiyle ıslatıp şekeri yalnızca dış yüzeye sür ki içkiye dökülmesin.",
+  "sources": ["https://iba-world.com/iba-cocktail/lemon-drop-martini/", "https://en.wikipedia.org/wiki/Lemon_drop_(cocktail)"]
+},
+{
+  "slug": "long-island-iced-tea", "name": "Long Island Iced Tea", "iba": "contemporary", "year": 1972,
+  "city": "Long Island", "country": "ABD", "coords": [-73.29, 40.64],
+  "spirit": ["votka", "tekila", "rom", "cin"], "flavor": ["sert", "ekşi", "ferah"],
+  "tagline": "Çay yok, ama kimse fark etmez.",
+  "world": "1970’ler Long Island plajı · kumullar & tahta iskele · gün batımı",
+  "palette": { "a": "#ff8c42", "b": "#ffe8c7", "c": "#2bb3e0", "ink": "#08161f" },
+  "fx": { "water": 0.8, "rays": 0.8 }, "particles": "bubbles",
+  "method": "İnşa", "glass": "highball", "glassName": "Highball", "strength": 4, "route": "day",
+  "intro": "Beş beyaz içki, limon, şurup ve bir parmak kola. İçinde tek damla çay olmadan buzlu çaya benzeyen, 1970’lerin en cüretkâr highball’u.",
+  "scenePrompt": "A breezy 1970s Long Island beach inn at sunset: a weathered shingled building with a wraparound deck, sand dunes with beach grass, a wooden boardwalk, striped umbrellas, sailboats on the Atlantic, a sky glowing in tangerine, pink and turquoise. In the foreground on a weathered wooden deck railing: a tall highball glass full of ice with an amber, iced-tea-colored Long Island Iced Tea, beads of condensation, a lemon wheel on the rim.",
+  "story": [
+    { "year": "1920’ler", "title": "Tennessee iddiası", "text": "Rakip bir hikâyeye göre içkinin ilk hâli Yasak döneminde, Tennessee’nin Kingsport şehrindeki Long Island adlı bir yerleşimde “Old Man Bishop” lakaplı biri tarafından yapıldı. Bu versiyonda viski ve akçaağaç şurubu vardı; anlatı belgelenmiş değil.", "imgPrompt": "A 1920s sepia photograph of a rural Tennessee riverside settlement during Prohibition: a wooden cabin with a porch, glass jars on a plank table, a wooded river island, hazy summer light, a distant figure seen from behind, aged texture." },
+    { "year": "1972", "title": "Oak Beach Inn", "text": "Barmen Robert “Rosebud” Butt, içkiyi 1972’de Long Island’daki Oak Beach Inn’de, triple sec kullanmanın zorunlu olduğu bir yarışma için yarattığını anlatır. Sonuç, içinde çay olmamasına rağmen rengi ve tadıyla buzlu çayı andırıyordu.", "imgPrompt": "A 1972 Kodachrome photograph of a lively beachside bar on Long Island: wood-paneled interior, macramé and nautical decor, a bartender seen from behind lining up bottles of clear spirits, tall highballs of amber iced-tea-colored drinks with lemon on the bar, warm saturated film colors." },
+    { "year": "1980’ler", "title": "Dünyaya yayılış", "text": "Butt’ın anlatımına göre içki 1970’lerin ortasında Long Island’daki bütün barlarda servis ediliyordu ve 1980’lerde dünyaca tanınır oldu. Bugün IBA onu “Contemporary Classics” arasında sayıyor.", "imgPrompt": "A 1980s flash photograph of a crowded beach-town bar at night: pastel colors, ceiling fans, tall highball glasses of amber drinks with lemon wheels lined up on the counter, a blurred crowd seen from behind, nostalgic film grain." }
+  ],
+  "ingredients": [
+    { "id": "vodka", "name": "Votka", "label": "VODKA", "color": "#f2f6f8", "sprite": "sp-b-vodka", "ml": 15 },
+    { "id": "tequila", "name": "Tekila", "label": "TEQUILA", "color": "#f2efe4", "sprite": "sp-b-tequila", "ml": 15 },
+    { "id": "rum", "name": "Beyaz Rom", "label": "RON BLANCO", "color": "#f4efe2", "sprite": "sp-b-white-rum", "ml": 15 },
+    { "id": "gin", "name": "Cin", "label": "GIN", "color": "#eef6fb", "sprite": "sp-b-gin", "ml": 15 },
+    { "id": "cointreau", "name": "Cointreau", "label": "TRIPLE SEC", "color": "#f6f1e0", "sprite": "sp-b-triple", "ml": 15 },
+    { "id": "lemon", "name": "Limon Suyu", "label": "LİMON", "color": "#fff2a0", "sprite": "sp-b-lemon", "ml": 25 },
+    { "id": "syrup", "name": "Şeker Şurubu", "label": "ŞURUP 1:1", "color": "#f8f3ea", "sprite": "sp-b-syrup", "ml": 30 },
+    { "id": "cola", "name": "Kola (üstünü tamamla)", "label": "COLA", "color": "#3a1a0c", "sprite": "sp-b-cola", "ml": 40, "fizz": true, "spritePrompt": "A slim clear glass bottle of dark cola, opened, with fine bubbles inside and a plain label without letters." }
+  ],
+  "garnish": ["lemonWheel"], "garnishText": "Limon dilimi (isteğe bağlı)",
+  "vessel": "glass",
+  "steps": [
+    { "a": "ice", "kind": "cubes", "to": "glass", "text": "Highball bardağını ağzına kadar küp buzla doldur" },
+    { "a": "pour", "ing": "vodka", "to": "glass" },
+    { "a": "pour", "ing": "tequila", "to": "glass" },
+    { "a": "pour", "ing": "rum", "to": "glass" },
+    { "a": "pour", "ing": "gin", "to": "glass" },
+    { "a": "pour", "ing": "cointreau", "to": "glass" },
+    { "a": "pour", "ing": "lemon", "to": "glass" },
+    { "a": "pour", "ing": "syrup", "to": "glass" },
+    { "a": "top", "ing": "cola", "to": "glass", "text": "Üzerini bir parmak kolayla tamamla" },
+    { "a": "stir", "in": "glass", "text": "Nazikçe karıştır" },
+    { "a": "garnish", "text": "İstersen limon dilimiyle süsle" }
+  ],
+  "final": "#b06e36",
+  "tip": "Beş içkinin her biri yalnızca 15 ml: ölçüyü kaçırırsan denge hemen bozulur. Kolayı sadece renk ve hafif bir kabarcık için ekle; fazlası limonun tazeliğini bastırır.",
+  "sources": ["https://iba-world.com/iba-cocktail/long-island-iced-tea/", "https://en.wikipedia.org/wiki/Long_Island_iced_tea", "https://www.danspapers.com/2022/07/hamptons-inventing-long-island-iced-tea"]
+},
+{
+  "slug": "manhattan", "name": "Manhattan", "iba": "unforgettables", "year": 1882,
+  "city": "New York", "country": "ABD", "coords": [-74.00, 40.72],
+  "spirit": ["çavdar viskisi", "vermut"], "flavor": ["sert", "baharatlı", "tatlı"],
+  "tagline": "Bir şehrin adını taşıyan kadife klasik.",
+  "world": "1880’ler Broadway salonu · gaz lambaları · bordo & altın",
+  "palette": { "a": "#c0392b", "b": "#ffd7a0", "c": "#d4a24c", "ink": "#140504" },
+  "fx": { "fire": 0.5, "sparkle": 0.4 }, "particles": "embers",
+  "method": "Karıştır", "glass": "martini", "glassName": "Kokteyl Kadehi", "strength": 5, "route": "night",
+  "intro": "Çavdar viskisi, tatlı vermut ve bir damla Angostura. Karıştırılarak hazırlanan, kirazla taçlanan New York’un en asil kokteyli.",
+  "scenePrompt": "A lavish Gilded Age New York saloon on Broadway on a snowy winter night in the 1880s: a carved rosewood bar, gas-lit crystal chandeliers, deep burgundy velvet and gold-leaf mirrors, a crackling fireplace, frosted windows with horse-drawn carriages and falling snow outside. In the foreground on the polished bar: a stemmed cocktail glass filled with a glowing deep amber-red Manhattan, crystal clear, with a dark red cocktail cherry resting at the bottom.",
+  "story": [
+    { "year": "1874", "title": "Manhattan Club efsanesi", "text": "En bilinen hikâyeye göre içki 1874’te New York’taki Manhattan Club’da, Samuel J. Tilden onuruna Jennie Jerome’un (Winston Churchill’in annesi) düzenlediği bir davette doğdu. Ancak Jennie o sırada İngiltere’deydi; oğlu Winston 30 Kasım 1874’te orada doğmuştu. Hikâye bir efsane.", "imgPrompt": "An 1870s sepia photograph of a grand New York gentlemen's club banquet hall: a long table with white linen, silver candelabras, crystal glasses of amber cocktails, gas chandeliers, guests in tailcoats seen from behind, aged paper texture." },
+    { "year": "1874–1881", "title": "George Black’in barı", "text": "Tarihçi David Wondrich’in bulgularına göre George Black, 1874’ten 1881’deki ölümüne dek Broadway’de “Manhattan Inn” adlı bir bar işletti. 1923’te yayımlanan bir barmen anısında “Manhattan’ı Black adında biri icat etti” denmesi, bugün en akla yatkın köken olarak görülüyor.", "imgPrompt": "An 1880s sepia photograph of a busy lower Broadway street in New York: cast-iron building facades, horse-drawn omnibuses, gas lamps, a small saloon entrance with frosted glass doors, pedestrians in bowler hats seen from afar, archival grain, no readable signs." },
+    { "year": "1882", "title": "İlk kayıt", "text": "Bilinen ilk yazılı söz 5 Eylül 1882’de bir gazetenin New York sütununda geçti: viski, vermut ve bitterden oluşan karışımın yeni moda olduğu ve “Manhattan”, “Turf Club” ya da “Jockey Club” kokteyli diye anıldığı yazıyordu.", "imgPrompt": "An 1880s sepia still life of a folded vintage newspaper with columns of tiny illegible print, a pair of reading glasses, and a stemmed glass of amber-red cocktail with a cherry on a dark wooden bar, warm gaslight glow." },
+    { "year": "1884", "title": "Kitaplara giriş", "text": "İlk tam tarifler 1884’te, başta O.H. Byron’ın The Modern Bartenders’ Guide’ı olmak üzere birkaç barmen kitabında yayımlandı. Yasak yıllarında Kanada viskisiyle ayakta kalan Manhattan, bugün IBA tarifinde çavdar viskisiyle hazırlanıyor.", "imgPrompt": "A modern cinematic photograph of a Manhattan cocktail in a stemmed glass on a dark walnut bar beside a cut-crystal mixing glass and bar spoon, a cherry glowing at the bottom, the twinkling New York night skyline softly blurred through a tall window." }
+  ],
+  "ingredients": [
+    { "id": "rye", "name": "Çavdar Viskisi (Rye)", "label": "RYE WHISKEY", "color": "#b8651c", "sprite": "sp-b-bourbon", "ml": 50 },
+    { "id": "vermouth", "name": "Tatlı Kırmızı Vermut", "label": "VERMOUTH ROSSO", "color": "#7a1f1a", "sprite": "sp-b-vermouth-rosso", "ml": 20 },
+    { "id": "bitters", "name": "Angostura Bitter", "label": "AROMATIC BITTERS", "color": "#7a1f12", "sprite": "sp-b-bitters", "dashes": 1 }
+  ],
+  "garnish": ["cherry"], "garnishText": "Kokteyl kirazı",
+  "vessel": "mixing",
+  "steps": [
+    { "a": "ice", "kind": "cubes", "to": "vessel", "text": "Karıştırma bardağını küp buzla doldur" },
+    { "a": "pour", "ing": "rye", "to": "vessel" },
+    { "a": "pour", "ing": "vermouth", "to": "vessel" },
+    { "a": "dash", "ing": "bitters", "text": "Bir damla Angostura ekle" },
+    { "a": "stir", "in": "vessel", "text": "30 saniye sakince karıştır" },
+    { "a": "strain", "text": "Soğutulmuş kokteyl kadehine süz" },
+    { "a": "garnish", "text": "Kirazı kadehin dibine bırak" }
+  ],
+  "final": "#9a3a16",
+  "tip": "Vermut açıldıktan sonra şarap gibi yaşlanır: şişeyi buzdolabında sakla ve birkaç hafta içinde tüket. Taze vermut, Manhattan’ın kadifesidir.",
+  "sources": ["https://iba-world.com/iba-cocktail/manhattan/", "https://en.wikipedia.org/wiki/Manhattan_(cocktail)", "https://www.diffordsguide.com/g/1221/manhattan-cocktail/history"]
+},
+{
+  "slug": "martinez", "name": "Martinez", "iba": "unforgettables", "year": 1884,
+  "city": "Martinez", "country": "ABD", "coords": [-122.13, 38.02],
+  "spirit": ["cin", "vermut"], "flavor": ["tatlı", "otsu", "sert"],
+  "tagline": "Martini’nin tatlı ve gizemli atası.",
+  "world": "Altına Hücum Kaliforniyası · Carquinez Boğazı · gün batımı",
+  "palette": { "a": "#e0703a", "b": "#ffe3b3", "c": "#7a2e4f", "ink": "#120a10" },
+  "fx": { "water": 0.7, "rays": 0.8 }, "particles": "bokeh",
+  "method": "Karıştır", "glass": "coupe", "glassName": "Coupe", "strength": 4, "route": "night",
+  "intro": "Eşit ölçüde cin ve tatlı vermut, bir bar kaşığı maraschino ve portakal bitteri. Martini’nin atası sayılan, yakut renkli bir 19. yüzyıl klasiği.",
+  "scenePrompt": "A Gold Rush–era California waterfront hotel saloon on the Carquinez Strait at sunset: a wide wooden veranda with carved railings, a paddle-wheel ferry steaming across glowing golden water, dry golden hills beyond, oil lamps being lit, rich ruby velvet curtains, a polished redwood bar with brass fittings. In the foreground on the redwood bar: a crystal coupe of deep ruby-amber Martinez, stirred and crystal clear, a wide lemon peel resting on the rim.",
+  "story": [
+    { "year": "1860’lar", "title": "San Francisco efsanesi", "text": "Bir anlatıya göre ünlü barmen Jerry Thomas, San Francisco’daki Occidental Hotel’de Martinez kasabasına giden bir yolcu için bu içkiyi hazırladı. Tarihçiler bu hikâyeyi zayıf buluyor.", "imgPrompt": "An 1860s sepia photograph in albumen print style of a grand San Francisco hotel bar: tall mirrors, ornate gilded woodwork, a bartender in a waistcoat seen from behind pouring a flaming stream between two silver mugs, gas lamps, aged tones." },
+    { "year": "1874", "title": "Kasabanın iddiası", "text": "Martinez’deki bir plakete göre 1874’te barmen Julio Richelieu, avucunda altın külçeleriyle gelip özel bir şey isteyen bir madenciye ilk “Martinez Special”ı hazırladı. Plaketteki hikâye de belgeye değil, yerel efsaneye dayanıyor.", "imgPrompt": "An 1870s sepia photograph of a small California gold-country saloon: a rough wooden bar, oil lamps, a gold miner in a wide-brimmed hat seen from behind placing gold nuggets on the counter, bottles on simple shelves, dusty light, aged texture." },
+    { "year": "1884", "title": "İlk yazılı iz", "text": "Martinez adı ilk kez 1884’te O.H. Byron’ın The Modern Bartenders’ Guide’ında basıldı. Kitap tarifi kısaca “Manhattan gibi, yalnızca viski yerine cin” diye tarif ediyordu.", "imgPrompt": "An 1880s sepia still life of an old leather-bound bartender's guide lying open on a marble bar with illegible print, a stemmed glass of ruby-amber cocktail, a lemon and a small bitters bottle, warm gaslight glow, archival texture." },
+    { "year": "1887", "title": "Martini’ye giden yol", "text": "Jerry Thomas’ın ölümünden sonra 1887’de yayımlanan kitabı tam tarifi verdi: Old Tom cin, vermut, maraschino ve Boker’s bitter. Zamanla daha kuru cin ve vermutla sadeleşen Martinez, Martini’nin doğrudan atası kabul edilir.", "imgPrompt": "A late 1880s hand-tinted photograph of a Victorian cocktail bar counter with a row of stemmed glasses shifting from deep ruby-amber to pale crystal clear, a mixing glass with a long spoon, lemons and small bottles, elegant soft lighting." }
+  ],
+  "ingredients": [
+    { "id": "gin", "name": "London Dry Cin", "label": "LONDON DRY", "color": "#eef6fb", "sprite": "sp-b-gin", "ml": 45 },
+    { "id": "vermouth", "name": "Tatlı Kırmızı Vermut", "label": "VERMOUTH ROSSO", "color": "#7a1f1a", "sprite": "sp-b-vermouth-rosso", "ml": 45 },
+    { "id": "maraschino", "name": "Maraschino Likörü (1 bar kaşığı)", "label": "MARASCHINO", "color": "#f4f4ee", "sprite": "sp-b-maraschino", "ml": 5, "spritePrompt": "A slender green glass bottle of clear maraschino cherry liqueur with a stainless steel pourer spout and a plain label without letters." },
+    { "id": "orangebitters", "name": "Portakal Bitteri", "label": "ORANGE BITTERS", "color": "#d9772b", "sprite": "sp-b-orange-bitters", "dashes": 2, "spritePrompt": "A small bitters bottle filled with orange-amber liquid, wrapped in a plain paper label without letters, with a dasher top." }
+  ],
+  "garnish": ["lemonPeel"], "garnishText": "Limon kabuğu",
+  "vessel": "mixing",
+  "steps": [
+    { "a": "ice", "kind": "cubes", "to": "vessel", "text": "Karıştırma bardağını küp buzla doldur" },
+    { "a": "pour", "ing": "gin", "to": "vessel" },
+    { "a": "pour", "ing": "vermouth", "to": "vessel" },
+    { "a": "dash", "ing": "maraschino", "text": "Bir bar kaşığı maraschino ekle" },
+    { "a": "dash", "ing": "orangebitters", "text": "İki damla portakal bitteri ekle" },
+    { "a": "stir", "in": "vessel", "text": "30 saniye sakince karıştır" },
+    { "a": "strain", "text": "Soğutulmuş coupe bardağa süz" },
+    { "a": "garnish", "text": "Limon kabuğunu yüzeyde sıkıp kenara iliştir" }
+  ],
+  "final": "#8a3a20",
+  "tip": "Daha tarihî bir Martinez için London Dry yerine hafifçe tatlı Old Tom cin dene. Limon kabuğunu kadehin üzerinde sıkmak vermutun ağırlığını hafifletir.",
+  "sources": ["https://iba-world.com/iba-cocktail/martinez/", "https://en.wikipedia.org/wiki/Martinez_(cocktail)", "https://www.readtheplaque.com/plaque/birthplace-of-the-martini"]
+}
+]

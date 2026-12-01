@@ -1,0 +1,10 @@
+node_modules
+dist
+.wrangler
+.DS_Store
+# Codex ham çıktıları (büyük); web'e hazır halleri public/img altında
+raw/
+tools/.venv
+tools/queue.log
+tools/queue.out
+tools/QUEUE_STOP

@@ -1,0 +1,856 @@
+[
+ {
+  "slug": "casino",
+  "city": "New York",
+  "country": "USA",
+  "tagline": "A cherry gleam on green baize.",
+  "world": "1910s Broadway · green-baize gaming room · crystal chandeliers",
+  "intro": "The soft sweetness of Old Tom gin, the cherry-and-almond note of maraschino, the sharp sparkle of lemon. The Aviation’s simpler, bolder cousin, without the violet.",
+  "method": "Shaken",
+  "glassName": "Rocks",
+  "garnishText": "Lemon peel and maraschino cherry",
+  "tip": "If you can’t find Old Tom, use London Dry gin and add 5 ml of sugar syrup; Old Tom’s gentle sweetness balances the maraschino and the lemon.",
+  "story": [
+   {
+    "year": "1909",
+    "title": "First trace in a pocket guide",
+    "text": "The oldest known Casino recipe appears in the third edition of Jacob A. Didier’s 1909 bartender’s pocket guide, “The Reminder”. Old Tom gin, maraschino, orange bitters and lemon: the formula has barely changed since."
+   },
+   {
+    "year": "1916",
+    "title": "Times Square",
+    "text": "Hugo R. Ensslin, head bartender at the Hotel Wallick in Times Square, included an almost identical recipe in his 1916 book “Recipes for Mixed Drinks”. In this book, which also gives the first printed recipe for the Aviation, the Casino reads like a more lemony cousin without the violet liqueur."
+   },
+   {
+    "year": "1920",
+    "title": "The last book before Prohibition",
+    "text": "Ensslin’s book is remembered as the last major cocktail book printed in America before Prohibition. When the bars closed in 1920, many bartenders crossed the Atlantic; that year Harry Craddock, too, was on his way to London and the Savoy."
+   },
+   {
+    "year": "1930",
+    "title": "The pages of the Savoy",
+    "text": "In The Savoy Cocktail Book, published in London in 1930, Harry Craddock repeated Ensslin’s Casino almost word for word. Silenced in New York, the classic found a new stage in Art Deco London."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "Old Tom Gin"
+   },
+   {
+    "id": "maraschino",
+    "name": "Maraschino Liqueur"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   },
+   {
+    "id": "obitters",
+    "name": "Orange Bitters"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Add two dashes of orange bitters to the shaker",
+   "Fill the shaker with ice cubes",
+   "Shake well for 10–12 seconds",
+   "Put fresh ice in a chilled rocks glass",
+   "Strain into the iced rocks glass",
+   "Express the oils from the lemon peel; garnish with the peel and a maraschino cherry"
+  ]
+ },
+ {
+  "slug": "champagne-cocktail",
+  "city": "New York",
+  "country": "USA",
+  "tagline": "Golden bubbles rising from a sugar cube.",
+  "world": "Gilded Age New York · gold-leaf ballroom · rosy evening light",
+  "intro": "A sugar cube soaked in Angostura, a sip of cognac and ice-cold champagne. The column of bubbles rising from the bottom of the glass is the 19th century’s most elegant ritual of celebration.",
+  "method": "Built",
+  "glassName": "Champagne Flute",
+  "garnishText": "Orange peel and maraschino cherry",
+  "tip": "Pour the champagne down the inside wall of the glass, not onto the sugar cube; the cube dissolves slowly and the column of bubbles lasts to the very last sip.",
+  "story": [
+   {
+    "year": "1855",
+    "title": "A glass in Panama",
+    "text": "The earliest known written trace of the champagne cocktail is in Robert Tomes’s account of the Panama Railroad, published in New York in 1855. That the drink, made with bitters, sugar and champagne over crushed ice, is mentioned as a familiar luxury suggests the cocktail is older still."
+   },
+   {
+    "year": "1862",
+    "title": "The Professor’s book",
+    "text": "“Professor” Jerry Thomas included this recipe in 1862 in “How to Mix Drinks, or The Bon Vivant’s Companion”, considered the first cocktail book. Its first version had no cognac: only sugar, bitters, lemon peel and champagne."
+   },
+   {
+    "year": "1899",
+    "title": "A competition winner",
+    "text": "It is said that bartender John Dougherty won a cocktail competition in New York with the “Business Brace”, a drink very similar to the champagne cocktail. Difford’s Guide dates this to 1899, some sources to 1889; the news made the papers and added to the drink’s fame."
+   },
+   {
+    "year": "1937",
+    "title": "Cognac takes the stage",
+    "text": "Cognac, part of the IBA recipe today, was long absent from the drink. According to Difford’s Guide, the first known trace of cognac is the note “a dash of brandy, optional” in the Café Royal Cocktail Book, printed in London in 1937."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "champagne",
+    "name": "Chilled Champagne"
+   },
+   {
+    "id": "cognac",
+    "name": "Cognac"
+   },
+   {
+    "id": "bitters",
+    "name": "Angostura Bitters"
+   },
+   {
+    "id": "orangeliq",
+    "name": "Grand Marnier (optional)"
+   },
+   {
+    "id": "sugar",
+    "name": "Sugar Cube",
+    "unit": "cube"
+   }
+  ],
+  "steps": [
+   "Drop the sugar cube into the bottom of the flute",
+   "Shake two dashes of Angostura onto the sugar",
+   "",
+   "If you like, add a few drops of Grand Marnier",
+   "Slowly fill with cold champagne, pouring down the inside wall of the glass",
+   "Express the oils from the orange peel; garnish with the peel and a cherry"
+  ]
+ },
+ {
+  "slug": "chartreuse-swizzle",
+  "city": "San Francisco",
+  "country": "USA",
+  "tagline": "A green breeze from an Alpine monastery to the Pacific.",
+  "world": "San Francisco rooftop lounge · sunset above the fog · emerald and coral",
+  "intro": "The 130-herb mystery of green Chartreuse meets pineapple, lime and spiced falernum. Tiki in spirit yet Alpine in origin, one of the most refreshing classics of the new era.",
+  "method": "Swizzled",
+  "glassName": "Highball",
+  "garnishText": "Mint leaves and grated nutmeg",
+  "tip": "Spin the swizzle stick between your palms as if starting a fire; once the outside of the glass frosts over, the drink is ready. Grate the nutmeg at the last moment so its aroma arrives with the mint before the first sip.",
+  "story": [
+   {
+    "year": "1605",
+    "title": "The marshal’s manuscript",
+    "text": "As the story goes, in 1605 Marshal François Annibal d’Estrées gave the Carthusian monks of Vauvert, near Paris, a mysterious manuscript for an “elixir of long life”. It took until 1764 for the recipe to be deciphered and finalised as the Élixir Végétal at the Grande Chartreuse monastery in the Alps."
+   },
+   {
+    "year": "1840",
+    "title": "The green liqueur",
+    "text": "The monks worked on a gentler, more drinkable version of the elixir, and today’s green Chartreuse appeared in 1840. Made with some 130 plants and bottled at 55 per cent alcohol, the liqueur’s recipe is still guarded as a secret known only to a few monks."
+   },
+   {
+    "year": "2003",
+    "title": "The winning recipe",
+    "text": "San Francisco bartender Marco Dionysos, who had been entering the Chartreuse competition since 1999, won it in 2003 with this recipe; the prize was a mountain bike. Sources date the drink’s birth to 2002–2003; it first went on the menu at Harry Denton’s Starlight Room, where he worked."
+   },
+   {
+    "year": "2008",
+    "title": "From the Clock Bar to the world",
+    "text": "In 2008, as bar chef at Michael Mina’s Clock Bar, Dionysos served Mina a Chartreuse Swizzle on opening night instead of the iced vodka he had asked for, and won the chef over. The drink spread around the world with Mina’s restaurants and joined the IBA official list in 2024."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "chartreuse",
+    "name": "Green Chartreuse"
+   },
+   {
+    "id": "pineapple",
+    "name": "Fresh Pineapple Juice"
+   },
+   {
+    "id": "lime",
+    "name": "Fresh Lime Juice"
+   },
+   {
+    "id": "falernum",
+    "name": "Falernum"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "",
+   "Fill the glass with pebble ice",
+   "Spin the swizzle stick rapidly between your palms; swizzle until the outside of the glass frosts over",
+   "Top the glass with a heap of pebble ice",
+   "Add the mint leaves and grate fresh nutmeg over the top"
+  ]
+ },
+ {
+  "slug": "clover-club",
+  "city": "Philadelphia",
+  "country": "USA",
+  "tagline": "Edwardian elegance in a pink foam.",
+  "world": "1900s Philadelphia · Edwardian hotel salon · raspberry pink and ivory",
+  "intro": "Gin, raspberry syrup, lemon and a touch of egg white. The classic that left a club of Philadelphia journalists to become the chicest pink cocktail of the pre-Prohibition years.",
+  "method": "Shaken",
+  "glassName": "Coupe",
+  "garnishText": "Fresh raspberries",
+  "tip": "For a more velvety foam, first give it a short dry shake without ice, then shake with ice. Make the raspberry syrup yourself by steeping fresh fruit in sugar and the colour will be far more vivid.",
+  "story": [
+   {
+    "year": "1882",
+    "title": "The clover club",
+    "text": "The Clover Club went on record in 1882 in Philadelphia as a gentlemen’s club founded by journalists, lawyers and businessmen. Its members met regularly for long dinners at the Bellevue (later the Bellevue-Stratford) hotel."
+   },
+   {
+    "year": "1910",
+    "title": "Into the books",
+    "text": "Recipes very close to today’s began appearing in print from 1908, while the name “Clover Club Cocktail” appeared in 1910 in Raymond E. Sullivan’s “The Barkeeper’s Manual”. Pink and frothy, the drink was among the most fashionable cocktails of pre-Prohibition America."
+   },
+   {
+    "year": "1931",
+    "title": "Short-lived fame",
+    "text": "In 1931 Albert Stevens Crockett wrote of the drink’s “wide but short-lived” popularity. Raw egg white and a fussy preparation saw it fall from favour; in 1939 a book described it as “a dreadful concoction”."
+   },
+   {
+    "year": "2008",
+    "title": "Rebirth in Brooklyn",
+    "text": "In June 2008 Julie Reiner opened the Clover Club bar, named after this cocktail, on Smith Street in Brooklyn. In 2009 the bar was named the world’s best new cocktail lounge at Tales of the Cocktail, and the forgotten classic became a star once more."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "Gin"
+   },
+   {
+    "id": "raspberry",
+    "name": "Raspberry Syrup"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   },
+   {
+    "id": "egg",
+    "name": "Egg White (a few drops)"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Add a few drops of egg white",
+   "Fill the shaker with ice cubes",
+   "Shake hard until a foam forms",
+   "Double strain into a chilled coupe",
+   "Garnish with fresh raspberries"
+  ]
+ },
+ {
+  "slug": "corpse-reviver-2",
+  "city": "London",
+  "country": "England",
+  "tagline": "An elegant morning tonic to raise the dead.",
+  "world": "1930s London hotel · Art Deco bar overlooking the Thames · morning light",
+  "intro": "Equal parts gin, Cointreau, Lillet Blanc and lemon, with a drop of absinthe. The Savoy’s “morning after” prescription, today one of the brightest sours for any hour of the day.",
+  "method": "Shaken",
+  "glassName": "Coupe",
+  "garnishText": "Orange peel",
+  "tip": "Rather than adding the absinthe straight to the mix, you can rinse the glass with absinthe and discard the excess; the shadow of anise stays elegant. If you miss the quinine bite of Kina Lillet, try Cocchi Americano in place of Lillet.",
+  "story": [
+   {
+    "year": "1861",
+    "title": "Back from the grave",
+    "text": "The name “corpse reviver” first appears for a mixed drink in 1861, in the humour magazine Punch; the 1871 Gentleman’s Table Guide gives a recipe with brandy, maraschino and bitters. These “revivers” were a family of drinks taken the morning after a heavy night."
+   },
+   {
+    "year": "1930",
+    "title": "The Savoy’s prescription",
+    "text": "In The Savoy Cocktail Book, published in 1930, Harry Craddock gave #1 and #2 side by side. The note he added beneath #2 is famous: drink four of them in quick succession, and the corpse would die all over again."
+   },
+   {
+    "year": "2004",
+    "title": "The doctor’s medicine",
+    "text": "The quinine-laced Kina Lillet of the original recipe gradually gave way to the softer Lillet Blanc, and the cocktail drifted towards oblivion. Ted “Dr. Cocktail” Haigh’s 2004 book “Vintage Spirits and Forgotten Cocktails” is considered decisive in the return of #2 to modern bars."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "Gin"
+   },
+   {
+    "id": "cointreau",
+    "name": "Cointreau"
+   },
+   {
+    "id": "lillet",
+    "name": "Lillet Blanc"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   },
+   {
+    "id": "absinthe",
+    "name": "Absinthe"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "",
+   "Add a dash of absinthe",
+   "Fill the shaker with ice cubes",
+   "Shake well for 10–12 seconds",
+   "Double strain into a chilled coupe",
+   "Express the oils from the orange peel and set the peel on the rim"
+  ]
+ },
+ {
+  "slug": "cuba-libre",
+  "city": "Havana",
+  "country": "Cuba",
+  "tagline": "A sparkling glass raised to independence.",
+  "world": "1900s Havana · pastel arcaded café terrace · golden hour",
+  "intro": "White rum, cola and a squeeze of lime. That small touch of lime is what turns an ordinary rum and cola into a Cuba Libre: it cuts the sweetness and carries the drink to the Caribbean.",
+  "method": "Built",
+  "glassName": "Highball",
+  "garnishText": "Lime wedge",
+  "tip": "After squeezing the lime wedge, drop it into the glass, peel and all: the oils in the peel cut the cola’s sweetness and give the drink its true Cuban character.",
+  "story": [
+   {
+    "year": "1898",
+    "title": "Free Cuba",
+    "text": "“¡Cuba Libre!” (Free Cuba) was the slogan of the struggle for independence from Spain. After the Spanish–American War of 1898, American soldiers and new habits arrived on the island; in those years there was also a drink of the same name made with water and brown sugar."
+   },
+   {
+    "year": "1900",
+    "title": "A toast, a slogan",
+    "text": "Legend has it that in the summer of 1900, at a bar in Havana, Americans from the US Army Signal Corps mixed rum and cola with lime and raised their glasses to “¡Por Cuba Libre!”. The story is told with caution, since it rests on a 1965 sworn statement by Fausto Rodríguez, Bacardi’s advertising executive."
+   },
+   {
+    "year": "1945",
+    "title": "A calypso hit",
+    "text": "In 1943 the calypso “Rum and Coca-Cola” by Trinidad’s Lord Invader turned the drink into a song; in 1945 the Andrews Sisters’ version became a huge hit in America. The copyright case over the song was eventually won by Lord Invader and the rights holders of composer Lionel Belasco."
+   },
+   {
+    "year": "1960",
+    "title": "One drink, two shores",
+    "text": "After the 1959 revolution Bacardi left Cuba; the US embargo that began in 1960 all but erased Cuban rum from America and cola from Cuba. Even so, the drink kept its name on both shores and remained one of the world’s best-loved long drinks."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "rum",
+    "name": "White Rum"
+   },
+   {
+    "id": "cola",
+    "name": "Cola"
+   },
+   {
+    "id": "lime",
+    "name": "Fresh Lime Juice"
+   }
+  ],
+  "steps": [
+   "Fill a highball glass with ice cubes",
+   "",
+   "",
+   "Slowly top up with cola over the ice",
+   "Stir gently once without losing the fizz",
+   "Set the lime wedge on the rim of the glass"
+  ]
+ },
+ {
+  "slug": "dark-n-stormy",
+  "city": "Hamilton",
+  "country": "Bermuda",
+  "tagline": "A storm about to break over the Bermuda sky.",
+  "world": "Bermuda harbour · turquoise sea before the storm · pastel houses",
+  "intro": "Ginger beer in an iced glass, with dark Bermuda rum drifting slowly over the top. This dark cloud breaking inside the glass is the island’s unofficial national drink.",
+  "method": "Built & floated",
+  "glassName": "Highball",
+  "garnishText": "Lime wedge or wheel",
+  "tip": "Pour the rum last, over the back of a spoon, and don’t stir: the first sip brings the caramel note of the dark rum, followed by the sharp freshness of the ginger. The storm breaks in the glass all on its own.",
+  "story": [
+   {
+    "year": "1806",
+    "title": "A ship blown off course",
+    "text": "According to family lore, James Gosling, from a London family of wine merchants, set sail for America in 1806; when his ship lingered for 91 days in becalmed seas, it took refuge in the harbour of St. George’s in Bermuda. The family opened a shop on the island, and in 1824 the business moved to Hamilton."
+   },
+   {
+    "year": "1920",
+    "title": "The black seal",
+    "text": "It is said that after the First World War the Goslings filled champagne bottles collected from the British officers’ mess with their dark rum and sealed them with black wax; hence the name “Black Seal”. According to the company, the drink was also born just after the war, when this rum met the Royal Navy officers’ ginger beer."
+   },
+   {
+    "year": "1920s",
+    "title": "A sailor’s remark",
+    "text": "Legend has it that on seeing the drink, a sailor likened its colour to that of a cloud only a fool or a dead man would sail under. The name was born of that remark; though the story cannot be verified, it remains the island’s favourite tale."
+   },
+   {
+    "year": "1991",
+    "title": "A trademarked storm",
+    "text": "In 1991 Gosling Brothers registered the name “Dark ’n Stormy” as a trademark in the USA. That is why the official recipe insists on Goslings rum; the IBA also gives its recipe with this rum."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "rum",
+    "name": "Goslings Rum"
+   },
+   {
+    "id": "gingerbeer",
+    "name": "Ginger Beer"
+   }
+  ],
+  "steps": [
+   "Fill a highball glass with ice cubes",
+   "Pour the ginger beer over the ice",
+   "Slowly pour the rum over the back of a bar spoon to form a dark cloud on top",
+   "Garnish with a lime wedge"
+  ]
+ },
+ {
+  "slug": "dons-special-daiquiri",
+  "city": "Hollywood",
+  "country": "USA",
+  "tagline": "A tropical secret beneath a bamboo roof.",
+  "world": "1930s Hollywood tiki bar · artificial rain on a tin roof · bamboo and coral lights",
+  "intro": "Two rums, passion fruit and honey syrup, a dash of lime. The “special” recipe in which Donn Beach, the father of tiki, translated the Daiquiri into his own tropical language, frothing with crushed ice.",
+  "method": "Blended",
+  "glassName": "Stemmed Copa Glass",
+  "garnishText": "Half a passion fruit",
+  "tip": "Run the blender for just a few seconds; the aim is not a smooth frozen dessert but a frothy, cold mix. Make the honey syrup yourself with one part honey to one part warm water.",
+  "story": [
+   {
+    "year": "1933",
+    "title": "Don’s Beachcomber",
+    "text": "In 1933, the year Prohibition ended, Ernest Raymond Gantt opened a small bar called “Don’s Beachcomber” at 1722 N. McCadden Place in Hollywood; he would later legally change his name to Donn Beach. With its bamboo, fishing nets and exotic rum blends, the bar is considered the birthplace of tiki culture."
+   },
+   {
+    "year": "1934",
+    "title": "Mona Daiquiri",
+    "text": "One of the bar’s first takes on the Daiquiri was the Mona Daiquiri, made with a 30-year-old Jamaican rum; passion fruit and honey syrup were already in the recipe. This drink is considered the known ancestor of Don’s Special."
+   },
+   {
+    "year": "1946",
+    "title": "A two-rum blend",
+    "text": "When the Mona rum disappeared from the market in the mid-1940s, Donn replaced it by blending gold Jamaican rum with a light rum. The two-rum backbone of today’s recipe was born of this forced change."
+   },
+   {
+    "year": "1970s",
+    "title": "The special recipe",
+    "text": "According to records published by tiki historian Jeff “Beachbum” Berry, the Don’s Special Daiquiri known today is the 1970s update of the 1930s Mona Daiquiri. Brought back to light through Berry’s books, the recipe joined the IBA’s New Era list."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "goldrum",
+    "name": "Gold Jamaican Rum"
+   },
+   {
+    "id": "cubanrum",
+    "name": "Cuban Rum"
+   },
+   {
+    "id": "passion",
+    "name": "Passion Fruit Syrup"
+   },
+   {
+    "id": "lime",
+    "name": "Fresh Lime Juice"
+   },
+   {
+    "id": "honey",
+    "name": "Honey Syrup"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "Add a handful of crushed ice",
+   "Blend for just a few seconds, until frothy",
+   "Pour from the blender into the stemmed copa glass",
+   "Top the glass with a heap of crushed ice",
+   "Garnish with half a passion fruit"
+  ]
+ },
+ {
+  "slug": "fernandito",
+  "city": "Córdoba",
+  "country": "Argentina",
+  "tagline": "The bittersweet anthem of Córdoba nights.",
+  "world": "Summer night in Córdoba · colonial domes and string lights · purple and amber",
+  "intro": "The dark, menthol bitterness of Fernet and plenty of foaming cola. A digestif brought over by Italian immigrants became, in Argentina, a nation’s favourite drink.",
+  "method": "Built",
+  "glassName": "Double Old Fashioned",
+  "garnishText": "No garnish",
+  "tip": "Pour the cola slowly over the ice with the glass tilted at 45 degrees; Argentines like the foam to sit right at the rim. The popular “70/30” ratio means roughly three parts fernet to seven parts cola.",
+  "story": [
+   {
+    "year": "1845",
+    "title": "A bitter from Milan",
+    "text": "Fernet-Branca was first produced in Milan in 1845 by Bernardino Branca, as a potent digestif made with dozens of herbs and spices. With the great wave of emigration in the late 19th and early 20th centuries, Italians carried this bitter drink to Argentina."
+   },
+   {
+    "year": "1941",
+    "title": "A factory in Buenos Aires",
+    "text": "In 1941 Fratelli Branca opened its first and only production plant outside Italy, in the Parque Patricios district of Buenos Aires. Fernet was well on its way to becoming Argentina’s own drink."
+   },
+   {
+    "year": "1980s",
+    "title": "The drink of student nights",
+    "text": "The cocktail’s birth is uncertain: some speak of a version made with soda in the 1950s, others of Oscar “el Negro” Becerra, a drummer and bartender from Cruz del Eje, in the 1970s. What is certain is that it spread among university students in Córdoba in the 1980s, with the return to democracy."
+   },
+   {
+    "year": "2020",
+    "title": "Officially Fernandito",
+    "text": "Joint advertising campaigns in the 1990s spread the drink nationwide; today more than three-quarters of the fernet drunk in the world is consumed in Argentina. In 2020 the IBA added it to its list under the name “Fernandito”: the first Argentine drink to be counted an official cocktail."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "fernet",
+    "name": "Fernet Branca"
+   },
+   {
+    "id": "cola",
+    "name": "Cola"
+   }
+  ],
+  "steps": [
+   "Fill a double old fashioned glass with ice cubes",
+   "",
+   "Slowly top up with cola, tilting the glass; let the foam rise on its own",
+   "Stir gently once"
+  ]
+ },
+ {
+  "slug": "french-connection",
+  "city": "New York",
+  "country": "USA",
+  "tagline": "Cognac and almond: a two-line secret.",
+  "world": "1970s New York · velvet lounge and smoky mirrors · neon and amber",
+  "intro": "Equal parts cognac and amaretto over ice. Named after 1970s cinema, a nightcap with a strong character despite its almond smoothness.",
+  "method": "Built",
+  "glassName": "Old Fashioned",
+  "garnishText": "No garnish",
+  "tip": "Use large, clear ice cubes; slow-melting ice keeps the cognac’s fruity notes from getting lost in the amaretto’s sweetness. Take the first sip a minute after stirring.",
+  "story": [
+   {
+    "year": "1525",
+    "title": "The Saronno legend",
+    "text": "Amaretto’s origins rest on a legend: in 1525 in Saronno, an innkeeper who sat as a model for the painter Bernardino Luini, then at work on frescoes, is said to have given him a liqueur she made from apricot kernels and brandy. It is not documented, but it is one of Italy’s sweetest stories."
+   },
+   {
+    "year": "1971",
+    "title": "A name from the movies",
+    "text": "The cocktail takes its name from William Friedkin’s 1971 film “The French Connection”, which tells of a smuggling ring stretching from Marseille to New York and won the Oscar for Best Picture. Who first mixed French cognac with Italian amaretto, and where, went unrecorded."
+   },
+   {
+    "year": "1970s",
+    "title": "A family affair",
+    "text": "Simple duos pairing amaretto with a single spirit were bar favourites in the 1970s: the Godfather with Scotch whisky, the Godmother with vodka and the French Connection with cognac. The IBA placed the cognac member of this family among its Contemporary Classics."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "cognac",
+    "name": "Cognac"
+   },
+   {
+    "id": "amaretto",
+    "name": "Amaretto"
+   }
+  ],
+  "steps": [
+   "Fill an old fashioned glass with ice cubes",
+   "",
+   "",
+   "Stir gently with a bar spoon"
+  ]
+ },
+ {
+  "slug": "french-martini",
+  "city": "New York",
+  "country": "USA",
+  "tagline": "Raspberry velvet from nineties SoHo.",
+  "world": "1990s SoHo · Parisian-style brasserie · red leather and antique mirrors",
+  "intro": "Vodka, French raspberry liqueur and pineapple; shaken hard, it wears a silky foam on top. There is martini in its name but no vermouth: the chicest example of the nineties V-glass craze.",
+  "method": "Hard shake",
+  "glassName": "Martini Glass",
+  "garnishText": "Lemon peel oils",
+  "tip": "Use freshly pressed pineapple juice and shake very hard: the fine, velvety foam on top of the drink comes not from egg white but from the pineapple itself.",
+  "story": [
+   {
+    "year": "1980s",
+    "title": "The V-glass era",
+    "text": "The French Martini’s roots reach back to late-1980s New York, when almost any drink served in a V-shaped glass was called a “martini”. It takes its name not from vermouth but from the French raspberry-blackberry liqueur and its glass."
+   },
+   {
+    "year": "1996",
+    "title": "Pravda and Balthazar",
+    "text": "According to Difford’s Guide, Dale DeGroff put the drink on the menu at Pravda, Keith McNally’s vodka bar, in 1996. The same year it also joined the menu at Balthazar, McNally’s SoHo brasserie, and soon became the toast of the city."
+   },
+   {
+    "year": "1997",
+    "title": "Crossing to London",
+    "text": "In November 1997 London’s legendary bartender Dick Bradsell made Simon Difford his first French Martini at Quo Vadis. Listed among the Met Bar’s “fresh fruit martinis”, the drink became a star in London too; today it sits in the IBA’s New Era category."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "vodka",
+    "name": "Vodka"
+   },
+   {
+    "id": "raspliq",
+    "name": "Raspberry Liqueur"
+   },
+   {
+    "id": "pineapple",
+    "name": "Fresh Pineapple Juice"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake very hard so the pineapple foams",
+   "Double strain into a chilled martini glass",
+   "Express the oils from the lemon peel over the drink"
+  ]
+ },
+ {
+  "slug": "garibaldi",
+  "city": "Milan",
+  "country": "Italy",
+  "tagline": "Two colours that united Italy.",
+  "world": "Milan aperitivo hour · the Galleria’s glass dome · red and orange light",
+  "intro": "Campari and freshly squeezed orange juice. Named after the hero of Italian unification, the aperitivo that brings the bitterness of the north and the sun of the south together in one glass.",
+  "method": "Built",
+  "glassName": "Highball",
+  "garnishText": "Orange slice",
+  "tip": "Squeeze the oranges just before serving and whizz the juice in a blender for a few seconds: aerated juice gives the famous fluffy texture of Dante’s Garibaldi.",
+  "story": [
+   {
+    "year": "1860",
+    "title": "The Expedition of the Thousand",
+    "text": "In 1860 Giuseppe Garibaldi and his red-shirted volunteers landed in Sicily, launching a decisive campaign in the unification of Italy. That same year, in Novara, Gaspare Campari created the red bitter that would bear his name."
+   },
+   {
+    "year": "1867",
+    "title": "A café in the Galleria",
+    "text": "When the Galleria Vittorio Emanuele II opened in September 1867, Gaspare Campari moved his café into this new glass-domed arcade. And so the red bitter settled at the very heart of Milan’s aperitivo ritual."
+   },
+   {
+    "year": "1960",
+    "title": "Two colours united",
+    "text": "This pairing of Campari and orange juice became popular as the “Garibaldi” around the 1960s. As the story goes, Milan’s red bitter stands for the north and the red shirts, Sicilian oranges for the south; it first joined the IBA list in 1986."
+   },
+   {
+    "year": "2015",
+    "title": "The fluffy Garibaldi",
+    "text": "When Dante in New York reopened in October 2015, it put Naren Young’s Garibaldi on the menu: the orange juice was aerated in a high-speed juicer until fluffy as a cloud. This take made the classic famous again, and in 2024 the IBA brought it back into its Contemporary Classics."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "campari",
+    "name": "Campari"
+   },
+   {
+    "id": "orange",
+    "name": "Freshly Squeezed Orange Juice"
+   }
+  ],
+  "steps": [
+   "Fill a highball glass with ice cubes",
+   "",
+   "",
+   "Stir gently once with a bar spoon",
+   "Fix the orange slice on the rim of the glass"
+  ]
+ },
+ {
+  "slug": "gin-basil-smash",
+  "city": "Hamburg",
+  "country": "Germany",
+  "tagline": "A summer evening, a handful of basil.",
+  "world": "Hamburg evening · emerald bar facing City Hall · rain on the glass",
+  "intro": "Gin, lemon, sugar and a handful of fresh basil, all shaken hard together. An emerald-green modern classic, born during a shift in Hamburg, that spread around the world within a few years.",
+  "method": "Hard shake",
+  "glassName": "Cocktail Glass",
+  "garnishText": "No garnish",
+  "tip": "Lightly press the leaves with the lemon in the shaker before shaking and the colour will be more vivid; but don’t pound them, or they turn bitter. A double strain keeps leaf fragments out of the glass.",
+  "story": [
+   {
+    "year": "2007",
+    "title": "Le Lion",
+    "text": "In 2007 bartender Jörg Meyer opened the small, stylish Le Lion • Bar de Paris a few steps from Hamburg City Hall. The bar soon became one of the most talked-about cocktail addresses in Europe."
+   },
+   {
+    "year": "2008",
+    "title": "First, the “Gin Pesto”",
+    "text": "On 10 July 2008, taking Dale DeGroff’s Whiskey Smash as his starting point, Meyer experimented with basil; when the result with bourbon proved mediocre, he switched to gin. The drink was first sold as the “Gin Pesto”, then took its present name."
+   },
+   {
+    "year": "2010s",
+    "title": "Green goes global",
+    "text": "Meyer shared the recipe on his own blog; through bartenders and social media, the drink soon spread around the world. Le Lion is reported to sell hundreds of Gin Basil Smashes a week, and today the cocktail sits in the IBA’s New Era category."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "Gin"
+   },
+   {
+    "id": "lemon",
+    "name": "Freshly Squeezed Lemon Juice"
+   },
+   {
+    "id": "syrup",
+    "name": "Sugar Syrup"
+   },
+   {
+    "id": "basil",
+    "name": "Fresh Italian Basil",
+    "unit": "leaves"
+   }
+  ],
+  "steps": [
+   "Drop ten basil leaves into the shaker",
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake very hard until the basil releases its colour",
+   "Double strain into a chilled cocktail glass"
+  ]
+ },
+ {
+  "slug": "gin-fizz",
+  "city": "New York",
+  "country": "USA",
+  "tagline": "Lemony bubbles bursting in the morning sun.",
+  "world": "1890s New York · white marble bar · morning sun and ferns",
+  "intro": "Gin, lemon and sugar are shaken, then finished with a squirt of soda in a tall, slim glass without ice. The Collins’s iceless, quicker and livelier cousin.",
+  "method": "Shaken & topped",
+  "glassName": "Tall Slim Tumbler",
+  "garnishText": "Lemon slice, optional lemon peel",
+  "tip": "With no ice in the glass, everything must be cold: rest the glass in the freezer and add the soda ice-cold. A fizz is short-lived; drink it before the bubbles die down.",
+  "story": [
+   {
+    "year": "1876",
+    "title": "The first “fizzes”",
+    "text": "The word “fizz” first appeared in print in 1876, in the new edition of Jerry Thomas’s Bar-Tender’s Guide, with four recipes; the Gin Fizz was among them. The formula was simple: sugar, lemon, gin and sparkling water."
+   },
+   {
+    "year": "1888",
+    "title": "The New Orleans fizz",
+    "text": "In 1888 Henry C. Ramos created the “New Orleans Fizz”, enriched with cream and egg white, at the Imperial Cabinet Saloon in New Orleans; today it is known as the Ramos Gin Fizz. It is said that before Prohibition, more than twenty bartenders at a time did nothing but shake fizzes at his bar."
+   },
+   {
+    "year": "1900",
+    "title": "The golden age of the fizz",
+    "text": "From the 1900s to the 1940s, fizzes were among America’s best-loved drinks, often taken before noon as a pick-me-up. Variations multiplied in this period: the Silver Fizz with egg white, the Golden with the yolk, the Royal with the whole egg."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "Gin"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   },
+   {
+    "id": "syrup",
+    "name": "Sugar Syrup"
+   },
+   {
+    "id": "soda",
+    "name": "Soda Water (a squirt)"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake hard with the ice",
+   "Strain into a tall, slim tumbler without ice",
+   "Top with a squirt of cold soda water",
+   "Garnish with a lemon slice and, if you like, a lemon peel"
+  ]
+ },
+ {
+  "slug": "grand-margarita",
+  "city": "Los Angeles",
+  "country": "USA",
+  "tagline": "Mexican spirit, the grandeur of French orange.",
+  "world": "1980s Southern California · hacienda terrace · sunset orange",
+  "intro": "100% agave tequila, cognac-based Grand Marnier and lime, in a salt-rimmed rocks glass. A rounder, richer and “grander” take on the classic Margarita.",
+  "method": "Hard shake",
+  "glassName": "Rocks",
+  "garnishText": "Lime slice",
+  "tip": "Apply the salt only to the outside rim of the glass; salt that falls into the drink upsets the balance. Leave half the rim unsalted and every sip becomes your guest’s choice.",
+  "story": [
+   {
+    "year": "1880",
+    "title": "Cognac and bitter orange",
+    "text": "In 1880 the Marnier-Lapostolle family created Grand Marnier by blending French cognac with bitter orange essence. César Ritz is said to have suggested the name; in the Belle Époque the liqueur was served at hotels such as the Ritz and the Savoy."
+   },
+   {
+    "year": "1940s",
+    "title": "The birth of the Margarita",
+    "text": "The Margarita’s origin is still disputed: there are many claims, from Tijuana, Ensenada, Ciudad Juárez and Acapulco; the strongest points to Tommy’s Place in Juárez in 1942. The trio of tequila, orange liqueur and lime reached the pages of Esquire in 1953 and became a star in America."
+   },
+   {
+    "year": "1980s",
+    "title": "A “grand” touch",
+    "text": "This luxury Margarita, made with Grand Marnier instead of triple sec, is also known in America as the “Cadillac Margarita”, and it rose to fame in the 1980s through the Mexican restaurants of Southern California. Who made it first is unknown; Grand Marnier’s growing exports to the USA in the 1970s had paved the way."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "tequila",
+    "name": "Tequila (100% Agave)"
+   },
+   {
+    "id": "orangeliq",
+    "name": "Grand Marnier"
+   },
+   {
+    "id": "lime",
+    "name": "Fresh Lime Juice"
+   }
+  ],
+  "steps": [
+   "Rim the rocks glass with good-quality sea salt",
+   "",
+   "",
+   "",
+   "Put ice cubes in the glass",
+   "Fill the shaker with ice cubes",
+   "Shake hard for 10 seconds",
+   "Strain into the iced rocks glass",
+   "Garnish with a lime slice"
+  ]
+ }
+]

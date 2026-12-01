@@ -1,0 +1,747 @@
+[
+  {
+    "slug": "spicy-fifty",
+    "city": "London",
+    "country": "England",
+    "tagline": "A spark hidden in the vanilla.",
+    "world": "2000s St James’s private club · red velvet · casino glitter",
+    "intro": "The soft harmony of vanilla vodka, elderflower, honey and lime is broken by the fire of fresh red chili. Salvatore Calabrese’s signature cocktail, which swiftly became a modern classic in London.",
+    "method": "Shaken",
+    "glassName": "Martini Glass",
+    "garnishText": "Fresh red chili",
+    "tip": "Slice the chili thinly and remove the seeds; the length of the shake sets the intensity of the heat. Double straining keeps the seeds out of the glass.",
+    "story": [
+      {
+        "year": "2004",
+        "title": "A spark from Brighton",
+        "text": "In June 2004, at a bartending competition in London, the young Brighton bartender Myles Cunliffe placed third with MyZo, a cocktail of vanilla vodka, elderflower and chili; his prize was presented by Salvatore Calabrese. Difford’s Guide notes that this drink may have unconsciously inspired the Spicy Fifty, born a few months later."
+      },
+      {
+        "year": "2005",
+        "title": "Fifty’s first menu",
+        "text": "Calabrese created the Spicy Fifty for the bar of Fifty, a private members’ club and casino that opened in St James’s in February 2005; the drink was on the club’s very first menu. By his own account, the inspiration came from chef Jean-Georges Vongerichten’s chili-laced dishes at the restaurant in the same building."
+      },
+      {
+        "year": "2015",
+        "title": "A modern classic",
+        "text": "In his 2015 book Classic Cocktails, Calabrese named the Spicy Fifty one of his best-selling and most famous drinks. In 2020 the cocktail entered the IBA’s New Era list, joining the world’s official recipes."
+      }
+    ],
+    "ingredients": [
+      { "id": "vodka", "name": "Vanilla Vodka" },
+      { "id": "elder", "name": "Elderflower Cordial" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "honey", "name": "Honey Syrup" },
+      { "id": "chili", "name": "Red Chili", "unit": "thin slices" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Add two thin slices of chili and fill the shaker with ice cubes",
+      "Shake hard for 12 seconds",
+      "Double strain into a chilled martini glass",
+      "Set a fresh red chili on the rim"
+    ]
+  },
+  {
+    "slug": "stinger",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "Velvet cognac, a cool sting of mint.",
+    "world": "Gilded Age New York mansion · jade silk walls · after-dinner drawing room",
+    "intro": "Just two ingredients: cognac and white crème de menthe. The after-dinner drink of New York society: smooth, cool and deceptively strong.",
+    "method": "Stirred",
+    "glassName": "Martini Glass",
+    "garnishText": "Fresh mint leaf (optional)",
+    "tip": "Always use clear (white) crème de menthe; the green kind spoils the drink’s clarity. The better the cognac, the silkier the Stinger.",
+    "story": [
+      {
+        "year": "1890s",
+        "title": "Born in New York",
+        "text": "Cocktail historians believe the Stinger emerged in New York around the 1890s. It has been suggested that “The Judge,” a recipe of brandy, crème de menthe and syrup in William Schmidt’s 1892 book The Flowing Bowl, may be its ancestor."
+      },
+      {
+        "year": "1910s",
+        "title": "Society’s drink",
+        "text": "The Stinger soon won fame as a “society drink” in New York’s wealthy circles, served at first as an after-dinner digestif. According to city legend, the millionaire Reginald Vanderbilt invented it, or at least mixed it with his own hands every evening."
+      },
+      {
+        "year": "1956",
+        "title": "On the page and the screen",
+        "text": "In Ian Fleming’s 1956 novel Diamonds Are Forever, James Bond and Tiffany Case drink Stingers; that same year it was in the characters’ hands in the film High Society. Many Hollywood films from the 1940s to the 1970s used it as a shorthand for sophistication."
+      },
+      {
+        "year": "Today",
+        "title": "Oblivion and return",
+        "text": "Falling out of favor from the late 1970s, the Stinger had become a drink few people knew by the early 21st century. Today it has reclaimed its place on the IBA’s “Unforgettables” list as the quiet but self-assured after-dinner drink of classic cocktail bars."
+      }
+    ],
+    "ingredients": [
+      { "id": "cognac", "name": "Cognac" },
+      { "id": "menthe", "name": "White Crème de Menthe" }
+    ],
+    "steps": [
+      "",
+      "",
+      "Fill the mixing glass with ice cubes",
+      "Stir with a bar spoon for 20 seconds",
+      "Strain into a chilled martini glass",
+      "If you like, garnish with a single mint leaf"
+    ]
+  },
+  {
+    "slug": "suffering-bastard",
+    "city": "Cairo",
+    "country": "Egypt",
+    "tagline": "A wartime remedy for hungover officers.",
+    "world": "1942 Cairo hotel · Moorish arches · desert heat",
+    "intro": "A refreshing “buck” in which cognac and gin meet lime, Angostura and ginger beer. Born in Second World War Cairo, a savior for hungover officers.",
+    "method": "Shaken & topped",
+    "glassName": "Collins",
+    "garnishText": "Mint sprig, optional orange slice",
+    "tip": "Pour the ginger beer last, slowly down the side of the ice, and don’t stir; its fizz is the life of the drink. The spicier the ginger beer you choose, the livelier the drink.",
+    "story": [
+      {
+        "year": "1942",
+        "title": "Shepheard’s Hotel",
+        "text": "During the Second World War, Shepheard’s Hotel in Cairo was the unofficial club of British officers and a meeting place for war correspondents. The hotel’s bartender, Joe Scialom, created this drink in 1942, as fighting on the North African front intensified."
+      },
+      {
+        "year": "1940s",
+        "title": "A hangover cure",
+        "text": "As the story goes, Scialom was searching for a hangover “cure” for soldiers who complained about the poor local liquor. According to historian Jeff Berry, the drink was called the “Suffering Bar Steward” in polite company; the bourbon version became the “Dying Bastard,” and the one with bourbon and rum the “Dead Bastard.”"
+      },
+      {
+        "year": "1952",
+        "title": "Fire and new harbors",
+        "text": "Shepheard’s Hotel was destroyed in the Cairo fire of January 1952. Scialom, forced to leave Egypt, went on with his career in Puerto Rico, Havana and New York; when he died in 2004, newspapers remembered him as “the creator of the Suffering Bastard.”"
+      },
+      {
+        "year": "1968",
+        "title": "The tiki mug",
+        "text": "Absent from Trader Vic’s 1947 bartender’s guide, the Suffering Bastard turned up as a rum-based tiki drink in later editions and in the 1968 Pacific Island Cookbook. Tiki bars began serving it in a ceramic mug shaped like a hungover man holding his head in his hands."
+      }
+    ],
+    "ingredients": [
+      { "id": "cognac", "name": "Cognac (or Brandy)" },
+      { "id": "gin", "name": "London Dry Gin" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "bitters", "name": "Angostura Bitters" },
+      { "id": "ginger", "name": "Ginger Beer" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Add two dashes of Angostura",
+      "Fill the shaker with ice cubes",
+      "Shake hard for 10 seconds",
+      "Without straining, pour everything, ice and all, into the Collins glass",
+      "Top up with cold ginger beer",
+      "Garnish with a mint sprig and an orange slice"
+    ]
+  },
+  {
+    "slug": "tequila-sunrise",
+    "city": "Sausalito",
+    "country": "USA",
+    "tagline": "Sunrise over the bay, in a glass.",
+    "world": "1970s Sausalito pier · sunrise over the bay · wood and macramé",
+    "intro": "Tequila, fresh orange juice and grenadine sinking to the bottom. A sunrise in colors left unstirred; an emblem of the rock ’n’ roll years of the 1970s.",
+    "method": "Built",
+    "glassName": "Highball",
+    "garnishText": "Half an orange slice or orange peel",
+    "tip": "Pour the grenadine slowly down the side of the glass or over the back of a bar spoon; the heavy syrup sinks on its own and draws the gradient. The orange juice must be freshly squeezed: carton juice dulls both the color and the flavor.",
+    "story": [
+      {
+        "year": "1930s",
+        "title": "The first sun, in Arizona",
+        "text": "The first Tequila Sunrise is said to have been made by Gene Sulit at the Arizona Biltmore Hotel in Phoenix in the 1930s or 1940s. This first version consisted of tequila, crème de cassis, lime and soda, and was very different from today’s recipe."
+      },
+      {
+        "year": "1970s",
+        "title": "A new recipe at the Trident",
+        "text": "In the early 1970s, Bobby Lozoff and Billy Rice, young bartenders at the Trident restaurant in Sausalito, rewrote the recipe with tequila, orange juice and grenadine. According to Lozoff, the Trident was at the time the biggest seller of tequila in the USA."
+      },
+      {
+        "year": "1972",
+        "title": "The Rolling Stones tour",
+        "text": "At a party at the Trident in 1972, Mick Jagger tasted the drink and loved it; throughout the tour, the Rolling Stones crew ordered Tequila Sunrises all over the country. In his memoir, Keith Richards notes that the tour’s nickname featured the drink’s name."
+      },
+      {
+        "year": "1973",
+        "title": "From label to song",
+        "text": "According to Lozoff, in 1973 Jose Cuervo printed the recipe on its bottles, introducing the drink to all of America. That same year, the Eagles recorded a song called “Tequila Sunrise” for their album Desperado."
+      }
+    ],
+    "ingredients": [
+      { "id": "tequila", "name": "Tequila" },
+      { "id": "orange", "name": "Fresh Orange Juice" },
+      { "id": "grenadine", "name": "Grenadine Syrup" }
+    ],
+    "steps": [
+      "Fill the highball glass with ice cubes",
+      "",
+      "",
+      "Add the grenadine slowly and let it sink to draw the sunrise; don’t stir",
+      "Garnish with half an orange slice"
+    ]
+  },
+  {
+    "slug": "three-dots-and-a-dash",
+    "city": "Los Angeles",
+    "country": "USA",
+    "tagline": "A victory written in Morse code.",
+    "world": "1940s Hollywood tiki lounge · bamboo and thatch · the sound of rain on the roof",
+    "intro": "Martinique rhum agricole, aged rum, honey, falernum and allspice liqueur. A Don the Beachcomber classic named after the letter “V” in Morse code: in other words, victory.",
+    "method": "Blended",
+    "glassName": "Stemmed Copo (Tulip)",
+    "garnishText": "Three cocktail cherries and a rectangular piece of pineapple",
+    "tip": "Run the blender for just a few seconds: the aim is not to melt the ice but to aerate and chill the drink. Make the honey syrup 1:1 with warm water so it doesn’t seize in the cold.",
+    "story": [
+      {
+        "year": "1930s",
+        "title": "A beachcomber in Hollywood",
+        "text": "Donn Beach, born Ernest Raymond Beaumont Gantt, opened a small bar on McCadden Place in Hollywood as Prohibition came to an end. Filled with bamboo, fishing nets and exotic rum concoctions, it is considered the birthplace of tiki culture."
+      },
+      {
+        "year": "1940s",
+        "title": "“V” for victory",
+        "text": "Born at Don the Beachcomber during the Second World War, the drink takes its name from the three dots and a dash that form the letter “V” in Morse code; “V” was the wartime symbol of victory. In the garnish, the three cherries stand for the dots and the long piece of pineapple for the dash."
+      },
+      {
+        "year": "2007",
+        "title": "Beachbum Berry’s discovery",
+        "text": "Because Donn Beach kept his recipes secret, the drink was all but forgotten for decades. Tiki historian Jeff “Beachbum” Berry brought the recipe back to light in his book Sippin’ Safari, published in 2007."
+      },
+      {
+        "year": "2013",
+        "title": "A bar in Chicago",
+        "text": "Opened in Chicago in 2013 and named after this drink, the Three Dots and a Dash bar became one of the icons of the tiki renaissance. Today the cocktail appears on the IBA’s New Era list."
+      }
+    ],
+    "ingredients": [
+      { "id": "agricole", "name": "Martinique Rhum Agricole" },
+      { "id": "aged", "name": "Aged Blended Rum" },
+      { "id": "falernum", "name": "Falernum" },
+      { "id": "allspice", "name": "Allspice Liqueur" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "orange", "name": "Fresh Orange Juice" },
+      { "id": "honey", "name": "Honey Syrup" },
+      { "id": "bitters", "name": "Angostura Bitters" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Add two dashes of Angostura",
+      "Add about 350 grams of crushed ice to the blender",
+      "Flash blend for just a few seconds",
+      "Pour into the stemmed copo glass",
+      "Top up the glass with fresh crushed ice",
+      "Garnish with the three cherries and the pineapple piece threaded on a cocktail pick"
+    ]
+  },
+  {
+    "slug": "tipperary",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "The emerald reward at the end of a long way.",
+    "world": "1916 Times Square hotel bar · emerald stained glass · theater lights",
+    "intro": "Irish whiskey, sweet vermouth and green Chartreuse. An herbal, velvety relative of the Manhattan, thought to take its name from one of the best-loved songs of the First World War.",
+    "method": "Stirred",
+    "glassName": "Martini Glass",
+    "garnishText": "Orange slice",
+    "tip": "Chartreuse is a very powerful herbal liqueur; measure it with a jigger, not by eye. Stirred long enough, the Tipperary turns the bite of its alcohol to velvet.",
+    "story": [
+      {
+        "year": "1914",
+        "title": "A long way",
+        "text": "“It’s a Long Way to Tipperary” was a music-hall song written in 1912; when the First World War broke out, it became a marching song for British soldiers and spread around the world. It is generally accepted that the cocktail’s name comes from this song."
+      },
+      {
+        "year": "1916",
+        "title": "Hugo Ensslin’s book",
+        "text": "The recipe was first published, as equal parts Irish whiskey, sweet vermouth and Chartreuse, in the 1916 book Recipes for Mixed Drinks by Hugo Ensslin, head bartender at New York’s Hotel Wallick. According to one account, Ensslin created the drink on the spot for a customer who walked into the bar singing the song."
+      },
+      {
+        "year": "1930",
+        "title": "“No. 1” at the Savoy",
+        "text": "Harry Craddock republished the equal-parts recipe as “Tipperary Cocktail No. 1” in his 1930 The Savoy Cocktail Book. The drink thus also took its place across the Atlantic, at London’s most famous hotel bar."
+      },
+      {
+        "year": "Today",
+        "title": "More weight on the whiskey",
+        "text": "Modern bartenders have increased the whiskey’s share to balance Chartreuse’s powerful herbal character. The recipe on the IBA’s New Era list is likewise based on this whiskey-forward interpretation."
+      }
+    ],
+    "ingredients": [
+      { "id": "whiskey", "name": "Irish Whiskey" },
+      { "id": "vermouth", "name": "Sweet Red Vermouth" },
+      { "id": "chartreuse", "name": "Green Chartreuse" },
+      { "id": "bitters", "name": "Angostura Bitters" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Add two dashes of Angostura",
+      "Fill the mixing glass with ice cubes",
+      "Stir calmly and steadily for 30 seconds",
+      "Strain into a chilled martini glass",
+      "Garnish with an orange slice"
+    ]
+  },
+  {
+    "slug": "tommys-margarita",
+    "city": "San Francisco",
+    "country": "USA",
+    "tagline": "A Margarita written in agave’s own honey.",
+    "world": "1990s San Francisco Mexican restaurant · papel picado · a wall of tequila",
+    "intro": "No orange liqueur: only 100% agave tequila, fresh lime and agave syrup. A simple revolution that puts the tequila itself center stage, spreading from San Francisco to the world.",
+    "method": "Shaken",
+    "glassName": "Rocks (Old Fashioned)",
+    "garnishText": "Lime slice",
+    "tip": "Agave syrup is dense; shake hard and long so it dissolves completely. No salt rim needed: the stage belongs to the tequila.",
+    "story": [
+      {
+        "year": "1965",
+        "title": "A family restaurant",
+        "text": "Tomás and Elmy Bermejo opened Tommy’s Mexican Restaurant in San Francisco in 1965. Over time this modest family restaurant became one of the most respected addresses for 100% agave tequila in the USA."
+      },
+      {
+        "year": "1990",
+        "title": "Julio’s idea",
+        "text": "Around 1990, the family’s son Julio Bermejo replaced the orange liqueur in the classic Margarita with agave syrup, at the time expensive and little known. His aim was to bring forward not the citrus but the agave character of the tequila."
+      },
+      {
+        "year": "2003",
+        "title": "Tequila ambassador",
+        "text": "In 2003 Bermejo was named Tequila Ambassador to the USA by the Mexican tequila industry and the Governor of Jalisco. The tequila tasting club he founded at the restaurant grew to thousands of members, while Tommy’s Margarita became a standard in bars around the world."
+      }
+    ],
+    "ingredients": [
+      { "id": "tequila", "name": "100% Agave Tequila" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "agave", "name": "Agave Syrup" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard for 12 seconds",
+      "Fill the rocks glass with fresh ice cubes",
+      "Strain into the iced rocks glass",
+      "Garnish with a lime slice"
+    ]
+  },
+  {
+    "slug": "trinidad-sour",
+    "city": "Brooklyn",
+    "country": "USA",
+    "tagline": "A bold night when the bitters take the lead.",
+    "world": "2009 Brooklyn parlor bar · Victorian velvet · firelight",
+    "intro": "Angostura, usually used by the dash, takes the lead role this time at 45 ml, surprisingly balanced by almond syrup, lemon and rye whiskey. A modern classic that turns the rules upside down.",
+    "method": "Shaken",
+    "glassName": "Coupe",
+    "garnishText": "No garnish",
+    "tip": "Don’t rush when measuring the Angostura in a jigger; filling 45 ml from the small bottle takes patience. A quality orgeat wraps the bitters’ sharpness in almond softness.",
+    "story": [
+      {
+        "year": "1824",
+        "title": "In the town of Angostura",
+        "text": "In 1824, the German-born doctor Johann Gottlieb Benjamin Siegert developed his aromatic bitters in the Venezuelan town of Angostura (today’s Ciudad Bolívar). Production moved to Trinidad in 1875, and the bitters are still made in Port of Spain today; the cocktail takes its name from there."
+      },
+      {
+        "year": "2009",
+        "title": "An experiment at the Clover Club",
+        "text": "In 2009, while working at the Clover Club in Brooklyn, bartender Giuseppe González created this sour, which uses Angostura as its base, for a competition. His inspiration is generally accepted to be the Trinidad Especial by Italian bartender Valentino Bolognese; González rebuilt it with rye whiskey and lemon."
+      },
+      {
+        "year": "2010s",
+        "title": "From bartender to bartender",
+        "text": "The drink, which failed even to make the competition’s top ten, spread as bartenders recommended it to one another and to their guests. Today, on the IBA’s New Era list, it stands for the idea that “bitters can be a base spirit too.”"
+      }
+    ],
+    "ingredients": [
+      { "id": "bitters", "name": "Angostura Bitters" },
+      { "id": "orgeat", "name": "Orgeat (Almond Syrup)" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "rye", "name": "Rye Whiskey" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard; the Angostura forms a pink, silky foam",
+      "Double strain into a chilled coupe"
+    ]
+  },
+  {
+    "slug": "tuxedo",
+    "city": "Tuxedo Park",
+    "country": "USA",
+    "tagline": "A martini in a tuxedo.",
+    "world": "1890s Tuxedo Park club · black-and-white ballroom · autumn lake",
+    "intro": "Old Tom gin and dry vermouth, layered with maraschino, absinthe and orange bitters. The Martini’s more aromatic, more ornate elder brother, named after one of New York’s most exclusive clubs.",
+    "method": "Stirred",
+    "glassName": "Martini Glass",
+    "garnishText": "Cocktail cherry and lemon peel",
+    "tip": "Be stingy with the absinthe: even a quarter bar spoon perfumes the whole glass. After expressing the lemon peel’s oils over the glass, set the peel beside the cherry.",
+    "story": [
+      {
+        "year": "1886",
+        "title": "The Tuxedo Club",
+        "text": "The Tuxedo Club opened on May 30, 1886, in Tuxedo Park, the exclusive enclave north of New York built by the tobacco magnate Pierre Lorillard IV. The cocktail is generally accepted to have been born at this club between the late 1880s and the 1890s."
+      },
+      {
+        "year": "1880s",
+        "title": "The legend of the tuxedo",
+        "text": "As the story goes, one of the club’s members arrived in a tailless evening jacket made by the Prince of Wales’s tailor; the other members copied him, and in America the jacket took the name “tuxedo.” Though the details of the story are disputed, the cocktail and the dinner jacket share the same name and the same elegance."
+      },
+      {
+        "year": "1900",
+        "title": "The first printed recipe",
+        "text": "The first known recipe for the Tuxedo appeared in Harry Johnson’s 1900 Bartenders’ Manual: equal parts Old Tom gin and French (dry) vermouth, with a few dashes of maraschino, absinthe and orange bitters. The IBA’s current recipe is very close to this original."
+      },
+      {
+        "year": "1930",
+        "title": "“No. 2” at the Savoy",
+        "text": "Harry Craddock gave two Tuxedos in his 1930 The Savoy Cocktail Book; the one with maraschino and absinthe was made with dry gin and named “No. 2.” Through the Savoy’s influence, that number clung to the original recipe for a long time."
+      }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "Old Tom Gin" },
+      { "id": "vermouth", "name": "Dry Vermouth" },
+      { "id": "maraschino", "name": "Maraschino Liqueur" },
+      { "id": "absinthe", "name": "Absinthe" },
+      { "id": "obitters", "name": "Orange Bitters" }
+    ],
+    "steps": [
+      "",
+      "",
+      "Add half a bar spoon of maraschino",
+      "Add a quarter bar spoon of absinthe",
+      "Add three dashes of orange bitters",
+      "Fill the mixing glass with ice cubes",
+      "Stir with a bar spoon for 25 seconds",
+      "Strain into a chilled martini glass",
+      "Garnish with a cherry and lemon peel"
+    ]
+  },
+  {
+    "slug": "ve-n-to",
+    "city": "Treviso",
+    "country": "Italy",
+    "tagline": "A grappa wind blowing from the mountains to the lake.",
+    "world": "Lake Garda lemon houses · Dolomite peaks · a chamomile morning",
+    "intro": "Young, smooth grappa, fresh lemon, chamomile honey and chamomile liqueur. Its name unites Veneto and Trentino, and it was the first grappa cocktail to make the IBA list.",
+    "method": "Hard shake",
+    "glassName": "Small Tumbler",
+    "garnishText": "Lemon peel and white grapes",
+    "tip": "Make the honey mix not with water but with brewed chamomile tea (1:1); it opens up the grappa’s floral side. Choose a young, smooth grappa that has not been aged in wood.",
+    "story": [
+      {
+        "year": "Tradition",
+        "title": "The spirit of the pomace",
+        "text": "Grappa is made by distilling the grape pomace (vinacce) left over from winemaking, and Veneto and Trentino are the heart of this tradition. According to its creators, the cocktail’s starting point was the habit of grandmothers and grandfathers of sweetening grappa with honey and local herbs."
+      },
+      {
+        "year": "Late 2010s",
+        "title": "Two bartenders, one wind",
+        "text": "Samuele Ambrosi, founder of Cloakroom Cocktail Lab in Treviso, and Leonardo Veronesi of Riva del Garda developed this recipe as part of Grappa Revolution, a project aimed at championing grappa. The name is formed from the initials of Veneto and Trentino, while “vento” is Italian for wind."
+      },
+      {
+        "year": "2020",
+        "title": "The IBA’s first grappa",
+        "text": "Ve.N.To entered the New Era category of the official IBA cocktail list published in 2020, becoming the first grappa-based cocktail on the list. According to its creators, the aim was to show grappa’s versatility rather than a single right way to drink it."
+      }
+    ],
+    "ingredients": [
+      { "id": "grappa", "name": "Young, Smooth White Grappa" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "honey", "name": "Chamomile Honey Mix" },
+      { "id": "chamomile", "name": "Chamomile Liqueur (Cordial)" },
+      { "id": "egg", "name": "Egg White (optional)" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "If you like, add a few drops of egg white",
+      "Fill the shaker with ice cubes",
+      "Shake vigorously for 15 seconds",
+      "Fill the small tumbler with fresh ice cubes",
+      "Strain into the iced tumbler",
+      "Garnish with lemon peel and a small cluster of white grapes"
+    ]
+  },
+  {
+    "slug": "vesper",
+    "city": "London",
+    "country": "England",
+    "tagline": "A secret shaken at the violet hour.",
+    "world": "1950s seaside casino · baccarat table · the violet hour",
+    "intro": "Gin, vodka and a touch of Lillet Blanc, shaken ice-cold and served with a thin strip of lemon peel. The legendary martini, named after a woman, that Ian Fleming had James Bond order in his first novel.",
+    "method": "Shaken",
+    "glassName": "Coupe (Deep Champagne Glass)",
+    "garnishText": "A thin, wide strip of lemon peel",
+    "tip": "Shake it as Fleming wanted, but use a fine strainer to catch the ice shards. Lillet is a wine-based aperitif; keep it in the fridge once opened.",
+    "story": [
+      {
+        "year": "1952",
+        "title": "A novel at Goldeneye",
+        "text": "Ian Fleming wrote Casino Royale, the first James Bond novel, in early 1952 at Goldeneye, his home in Jamaica. The book was published in London on April 13, 1953, and the Vesper made its first appearance in its pages."
+      },
+      {
+        "year": "1953",
+        "title": "Bond’s recipe",
+        "text": "In the novel, Bond asks for three measures of gin, one of vodka and half a measure of Kina Lillet, shaken until ice-cold, in a deep champagne goblet, with a large, thin slice of lemon peel. He names the drink after the agent Vesper Lynd; to Bond, the name is perfect for the “violet hour” when the drink is to be enjoyed."
+      },
+      {
+        "year": "1986",
+        "title": "Farewell to Kina Lillet",
+        "text": "In a 1958 letter, Fleming admitted that when he later tasted the drink, he did not much care for it. The quinine-laced Kina Lillet that Bond called for was discontinued in 1986; today the softer Lillet Blanc takes its place, though some bartenders prefer Cocchi Americano to capture the bitterness."
+      },
+      {
+        "year": "2006",
+        "title": "Back on the silver screen",
+        "text": "In the 2006 film Casino Royale, Daniel Craig’s Bond recited the recipe to the bartender item by item, just as in the novel. Half a century on, the Vesper thus met a new generation."
+      }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "London Dry Gin" },
+      { "id": "vodka", "name": "Vodka" },
+      { "id": "lillet", "name": "Lillet Blanc" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard until ice-cold",
+      "Double strain into a chilled coupe",
+      "Express the lemon peel’s oils over the drink and drop the peel into the glass"
+    ]
+  },
+  {
+    "slug": "vieux-carre",
+    "city": "New Orleans",
+    "country": "USA",
+    "tagline": "The soul of the French Quarter in a single glass.",
+    "world": "1930s New Orleans hotel · wrought-iron balconies · gas lamps",
+    "intro": "Rye whiskey, cognac, sweet vermouth, Bénédictine and Peychaud’s bitters. A deep, spiced and elegant evening cocktail named after the French Quarter of New Orleans.",
+    "method": "Stirred",
+    "glassName": "Coupe",
+    "garnishText": "Orange peel and maraschino cherry",
+    "tip": "Don’t skip the Peychaud’s: its anise and cherry notes are the bridge between the whiskey and the cognac. The drink should be ice-cold but not watery; don’t hesitate to taste as you stir.",
+    "story": [
+      {
+        "year": "1886",
+        "title": "The Monteleone family",
+        "text": "In 1886 the Sicilian shoemaker Antonio Monteleone bought a hotel on Royal Street in the French Quarter. The Hotel Monteleone has remained in the same family ever since."
+      },
+      {
+        "year": "1937",
+        "title": "Walter Bergeron’s pride",
+        "text": "In Famous New Orleans Drinks and How to Mix ’Em, published in 1937, Stanley Clisby Arthur presented the Vieux Carré as a cocktail that Walter Bergeron, head bartender of the Hotel Monteleone, prepared with special pride. The name means “old square” in French and is what the city’s historic French Quarter is called."
+      },
+      {
+        "year": "1949",
+        "title": "The revolving bar",
+        "text": "In 1949 the hotel opened its famous Carousel Bar, which turns slowly like a merry-go-round. Although the cocktail predates the bar, over time it became synonymous with it and came to be known as “the revolving cocktail.”"
+      },
+      {
+        "year": "Today",
+        "title": "Rediscovery",
+        "text": "For many years a local New Orleans secret, the Vieux Carré returned to menus around the world with the classic cocktail renaissance of the 21st century. Today it appears on the IBA’s “Unforgettables” list."
+      }
+    ],
+    "ingredients": [
+      { "id": "rye", "name": "Rye Whiskey" },
+      { "id": "cognac", "name": "Cognac" },
+      { "id": "vermouth", "name": "Sweet Red Vermouth" },
+      { "id": "benedictine", "name": "Bénédictine" },
+      { "id": "peychaud", "name": "Peychaud’s Bitters" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Add a bar spoon of Bénédictine",
+      "Add two dashes of Peychaud’s bitters",
+      "Fill the mixing glass with ice cubes",
+      "Stir calmly and steadily for 30 seconds",
+      "Strain into a chilled coupe",
+      "Garnish with orange peel and a maraschino cherry"
+    ]
+  },
+  {
+    "slug": "whiskey-sour",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "The golden ratio of the sour.",
+    "world": "1860s Broadway hotel · stained-glass ceiling · pyramids of lemons",
+    "intro": "Bourbon, fresh lemon and sugar, with an optional few drops of egg white for a silky foam. The best-known and best-loved member of the sour family.",
+    "method": "Shaken",
+    "glassName": "Rocks (Old Fashioned)",
+    "garnishText": "Half an orange slice and a maraschino cherry",
+    "tip": "Squeeze the lemon just before serving; lemon juice left standing turns bitter. If you use egg white, shake for about 15 seconds so the foam thickens.",
+    "story": [
+      {
+        "year": "1700s",
+        "title": "A sailors’ legacy",
+        "text": "The origins of sour drinks are traced to the punches of rum, lemon and sugar made by sailors who carried citrus against scurvy on long voyages. The sour is considered a stronger, single-serving descendant of this punch tradition."
+      },
+      {
+        "year": "1862",
+        "title": "Jerry Thomas’s book",
+        "text": "How to Mix Drinks, published in New York in 1862 by Jerry Thomas, regarded as the father of American bartending, contains the first known printed recipes of the sour family. That same year, the name “whiskey sour” had also begun to appear in New York State newspapers."
+      },
+      {
+        "year": "1872",
+        "title": "The Iquique legend",
+        "text": "According to a legend told in Chile and Peru, a man named Elliott Stubb made the first “whisky sour” with local Pica lemons in the port city of Iquique in 1872. The story rests on a 1962 article and is undocumented."
+      },
+      {
+        "year": "Today",
+        "title": "The frothy version",
+        "text": "The version made with egg white is also called the Boston Sour; today the IBA leaves a few drops of egg white optional. Its cousin, topped with a float of red wine, goes by the name New York Sour."
+      }
+    ],
+    "ingredients": [
+      { "id": "bourbon", "name": "Bourbon Whiskey" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "syrup", "name": "Simple Syrup" },
+      { "id": "egg", "name": "Egg White (optional)" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "If you like, add a few drops of egg white",
+      "Fill the shaker with ice cubes",
+      "If using egg white, shake a little harder and longer",
+      "Fill the rocks glass with fresh ice cubes",
+      "Strain into the iced rocks glass",
+      "Garnish with half an orange slice and a cherry"
+    ]
+  },
+  {
+    "slug": "white-lady",
+    "city": "London",
+    "country": "England",
+    "tagline": "White elegance in silver light.",
+    "world": "1920s London nightclub · white and silver Art Deco · pearl shimmer",
+    "intro": "Gin, orange liqueur and fresh lemon: the Sidecar’s moonlight-pale sister, made with gin. A classic that has traveled back and forth between London and Paris, with rivals vying to claim it.",
+    "method": "Shaken",
+    "glassName": "Coupe",
+    "garnishText": "No garnish",
+    "tip": "The quality of the orange liqueur is everything; a sugary, cheap triple sec makes the White Lady dull. Chill the coupe beforehand with ice water; this drink only shines when ice-cold.",
+    "story": [
+      {
+        "year": "1919",
+        "title": "Mint at Ciro’s",
+        "text": "Harry MacElhone created the first White Lady at Ciro’s Club in London in 1919; this version, however, had no gin and was made with crème de menthe, triple sec and lemon. The recipe appeared in MacElhone’s ABC of Mixing Cocktails, published in the early 1920s."
+      },
+      {
+        "year": "1929",
+        "title": "Gin in Paris",
+        "text": "MacElhone is said to have arrived at today’s recipe in 1929 at Harry’s New York Bar in Paris, replacing the crème de menthe with gin. Still, the true creator of the gin White Lady is disputed; Difford’s Guide reports that the drink may have been born at the Grosvenor House hotel in London in the late 1920s."
+      },
+      {
+        "year": "1930",
+        "title": "The Savoy Cocktail Book",
+        "text": "Harry Craddock’s 1930 The Savoy Cocktail Book cemented the drink’s fame by publishing the recipe with gin, Cointreau and lemon. To this day the Savoy considers the White Lady a creation of its own bar."
+      },
+      {
+        "year": "1930s",
+        "title": "Laurel and Hardy’s choice",
+        "text": "According to Joe Gilmore, the Savoy’s former head bartender, the comedy duo Laurel and Hardy were devoted fans of this drink. In later years, versions frothed with egg white also became common; the IBA, however, stays true to the simple three-ingredient recipe."
+      }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "London Dry Gin" },
+      { "id": "triple", "name": "Triple Sec" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard for 12 seconds",
+      "Double strain into a chilled coupe"
+    ]
+  },
+  {
+    "slug": "zombie",
+    "city": "Los Angeles",
+    "country": "USA",
+    "tagline": "A tropical spell: no more than two.",
+    "world": "1930s Hollywood tiki jungle · torches · purple volcanic mist",
+    "intro": "Three different rums, lime, falernum, a grapefruit-cinnamon mix, grenadine and a few drops of anise. Donn Beach’s legendary, mysterious and dangerously drinkable tiki masterpiece.",
+    "method": "Blended",
+    "glassName": "Tall Tumbler",
+    "garnishText": "Fresh mint leaves",
+    "tip": "Run the blender in just a few short pulses; the Zombie’s texture depends on the ice not melting completely. The two-per-person rule is no joke: there are 120 ml of rum in the glass.",
+    "story": [
+      {
+        "year": "1934",
+        "title": "A business-meeting legend",
+        "text": "Donn Beach created the Zombie in late 1934 at Don the Beachcomber in Hollywood. Legend has it that he made the drink for a hungover customer before an important business meeting; the man later complained that he had wandered through his entire trip like a “zombie.”"
+      },
+      {
+        "year": "1930s",
+        "title": "Two per person",
+        "text": "The drink was so strong that Don the Beachcomber restaurants served each guest no more than two Zombies. Beach is reported to have said that any more could turn a person into one of the “living dead.”"
+      },
+      {
+        "year": "1939",
+        "title": "The World’s Fair",
+        "text": "At the 1939 New York World’s Fair, Monte Proser’s Hurricane Bar served a copy of the Zombie, making the drink famous on the East Coast, and tried to claim it as its own. Because Beach hid his recipes behind coded ingredient names, countless different Zombies were in circulation."
+      },
+      {
+        "year": "2007",
+        "title": "The code is cracked",
+        "text": "Tiki historian Jeff “Beachbum” Berry found the 1934 recipe in a 1937 notebook belonging to Dick Santiago, a Beachcomber waiter, cracked the coded ingredients and published it in 2007 in his book Sippin’ Safari. The recipe’s “Donn’s Mix” is a blend of grapefruit juice and cinnamon syrup."
+      }
+    ],
+    "ingredients": [
+      { "id": "jamaica", "name": "Dark Jamaican Rum" },
+      { "id": "gold", "name": "Gold Puerto Rican Rum" },
+      { "id": "demerara", "name": "Demerara Rum" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "falernum", "name": "Falernum" },
+      { "id": "donns", "name": "Donn’s Mix (Grapefruit & Cinnamon)" },
+      { "id": "grenadine", "name": "Grenadine Syrup" },
+      { "id": "bitters", "name": "Angostura Bitters" },
+      { "id": "pernod", "name": "Pernod (Anise Liqueur)" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Add a teaspoon of grenadine",
+      "Add a dash of Angostura",
+      "Add six drops of Pernod",
+      "Add about 170 grams of crushed ice to the blender",
+      "Blend in short pulses for a few seconds",
+      "Pour into the tall tumbler",
+      "Garnish generously with mint leaves"
+    ]
+  }
+]

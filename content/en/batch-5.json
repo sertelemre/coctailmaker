@@ -1,0 +1,749 @@
+[
+  {
+    "slug": "planters-punch",
+    "city": "Kingston",
+    "country": "Jamaica",
+    "tagline": "Jamaica’s rhyme, written in sunshine.",
+    "world": "1920s Kingston wharf · plantation veranda · turquoise Caribbean light",
+    "intro": "Jamaican rum, lime and fresh sugarcane juice: the Caribbean punch tradition at its purest and sunniest. Built directly in the glass, without hurry.",
+    "method": "Built",
+    "glassName": "Small Tumbler",
+    "garnishText": "Orange zest",
+    "tip": "Sugarcane juice oxidizes quickly; use juice pressed within the last few hours. Adjust the dilution by taste: the punch’s “fourth measure” is water.",
+    "story": [
+      {
+        "year": "1878",
+        "title": "A rhyme from London",
+        "text": "The first known printed version of the recipe appeared in September 1878 in Fun, a humor magazine published in London: a little poem that counts out, by measure, the sour, the sweet, the “strong” of Jamaican rum and the “weak” of water. Who invented the drink is unknown, but the measure is the voice of the punch tradition of Jamaica’s plantations."
+      },
+      {
+        "year": "1879",
+        "title": "Kingston wharf",
+        "text": "Founded in Kingston the following year, Fred L. Myers & Son became one of the houses that carried Jamaican rum to the world, and all but made the Planters Punch its own signature. It spread the measure “one of sour, two of sweet, three of strong, four of weak” on its bottles; some sources name Myers as the inventor, but the recipe was known before him."
+      },
+      {
+        "year": "1961",
+        "title": "The IBA’s first list",
+        "text": "It appeared under the name “Planters” on the first official cocktail list announced by the International Bartenders Association in 1961. Today it is preserved among The Unforgettables in its pure, original form with sugarcane juice."
+      }
+    ],
+    "ingredients": [
+      { "id": "rum", "name": "Jamaican Rum" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "cane", "name": "Sugarcane Juice" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Fill the glass with ice cubes for dilution",
+      "Stir until chilled and lightly diluted",
+      "Express the orange zest’s oils over the drink and drop it into the glass"
+    ]
+  },
+  {
+    "slug": "porn-star-martini",
+    "city": "London",
+    "country": "England",
+    "tagline": "Passion fruit, vanilla and a sip of champagne.",
+    "world": "2000s Knightsbridge lounge · pink velvet · champagne sparkle",
+    "intro": "A velvety, tropical “martini” of vanilla vodka, passion fruit liqueur and purée, served with a small glass of champagne on the side. The most beloved modern classic to come out of 2000s London.",
+    "method": "Shaken",
+    "glassName": "Large Cocktail Glass",
+    "garnishText": "Half a passion fruit and a pinch of sugar; a shot of champagne on the side",
+    "tip": "Double straining is a must to catch the passion fruit seeds and fibers. The fine, silky foam on the surface is the signature of a good shake.",
+    "story": [
+      {
+        "year": "2002",
+        "title": "Townhouse",
+        "text": "Douglas Ankrah, owner of LAB Bar in Soho, created this drink in 2002 at Townhouse, his second bar, in Knightsbridge. By his own account, the inspiration came from a club he visited in Cape Town, South Africa."
+      },
+      {
+        "year": "2000s",
+        "title": "From Maverick to today’s name",
+        "text": "Ankrah first called the drink the “Maverick Martini,” a nod to that club, before choosing its daring present name. He said the name was not a sexual reference; he simply imagined the kind of drink a flamboyant star would order."
+      },
+      {
+        "year": "2018",
+        "title": "Britain’s favorite",
+        "text": "With the cheer of passion fruit and its ritual of champagne on the side, it made its way from bars into homes. In November 2018 it was named the most ordered cocktail in the United Kingdom."
+      },
+      {
+        "year": "2024",
+        "title": "The IBA’s new era",
+        "text": "After Ankrah’s death in 2021, the IBA added the Porn Star Martini to its official New Era list in 2024. The recipe stayed true to its essence: vanilla, passion fruit and cold champagne on the side."
+      }
+    ],
+    "ingredients": [
+      { "id": "vodka", "name": "Vanilla Vodka" },
+      { "id": "passoa", "name": "Passion Fruit Liqueur" },
+      { "id": "puree", "name": "Passion Fruit Purée" },
+      { "id": "vsugar", "name": "Vanilla Sugar", "unit": "bar spoons" },
+      { "id": "champ", "name": "Champagne (on the side)" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Add 2 bar spoons of vanilla sugar to the shaker",
+      "Fill the shaker with ice cubes",
+      "Shake hard until the purée and sugar are fully blended",
+      "Double strain into a chilled large cocktail glass",
+      "Pour 50 ml of cold champagne into a separate shot glass and serve it on the side",
+      "Float half a passion fruit on top and sprinkle it with a pinch of sugar"
+    ]
+  },
+  {
+    "slug": "porto-flip",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "Port turned to velvet by the fireside.",
+    "world": "1880s New York winter parlor · fireside glow · burgundy velvet and brass",
+    "intro": "Tawny port, a finger of brandy and egg yolk: a silky dessert cocktail crowned with nutmeg, born of the hot “flip” of the old taverns.",
+    "method": "Shaken",
+    "glassName": "Coupe",
+    "garnishText": "Freshly grated nutmeg",
+    "tip": "Dry shake the egg yolk for a few seconds before adding ice and the texture turns more velvety. Grate the nutmeg from a whole nut just before serving.",
+    "story": [
+      {
+        "year": "1695",
+        "title": "The tavern’s hot drink",
+        "text": "The Oxford English Dictionary dates the first known use of the word “flip” to 1695: a drink of beer, rum and sugar heated with a red-hot iron, associated with sailors. In English and American taverns, an iron rod heated in the fire was plunged into the mug, and the mixture foamed as it warmed."
+      },
+      {
+        "year": "1756",
+        "title": "The wine of the Douro",
+        "text": "In Portugal, the Marquês de Pombal had the boundaries of the Douro Valley’s port vineyards defined in 1756; the region is counted among the oldest demarcated wine regions in the world. Tawny port, turning amber as it ages in cask, was the very wine that would settle at the heart of the flip."
+      },
+      {
+        "year": "1862",
+        "title": "The bartender’s handbook",
+        "text": "How to Mix Drinks, published by Jerry Thomas in New York in 1862 and the first known bartender’s guide, recorded flips in detailed recipes. According to Thomas, the secret was to beat the egg thoroughly and smooth the mixture by pouring it back and forth between two vessels."
+      },
+      {
+        "year": "1887",
+        "title": "A “coffee” without coffee",
+        "text": "The expanded edition printed in 1887, after Thomas’s death, included a “Coffee Cocktail” made with port, brandy, egg and sugar; the book admitted that it contained no coffee and took its name only from its appearance. Today’s Porto Flip carries on this cold and elegant legacy."
+      }
+    ],
+    "ingredients": [
+      { "id": "brandy", "name": "Brandy" },
+      { "id": "port", "name": "Red Tawny Port" },
+      { "id": "yolk", "name": "Egg Yolk" }
+    ],
+    "steps": [
+      "",
+      "",
+      "Add 10 ml of fresh egg yolk to the shaker",
+      "Fill the shaker with ice cubes",
+      "Shake hard until the egg yolk is fully blended",
+      "Strain into a chilled coupe",
+      "Grate fresh nutmeg over the top"
+    ]
+  },
+  {
+    "slug": "rabo-de-galo",
+    "city": "São Paulo",
+    "country": "Brazil",
+    "tagline": "Rooster’s tail: the cocktail, in Portuguese.",
+    "world": "1950s São Paulo boteco · modernist tiles · tropical sunset",
+    "intro": "Cachaça, sweet vermouth and artichoke-based Cynar: a bittersweet, deep and surprisingly elegant aperitif born in the neighborhood bars of Brazil.",
+    "method": "Built",
+    "glassName": "Rocks",
+    "garnishText": "Orange peel (twist)",
+    "tip": "Choose a barrel-rested cachaça; it balances the bitterness of the vermouth and the Cynar best. Keep the stir short so the drink chills without watering down.",
+    "story": [
+      {
+        "year": "1950s",
+        "title": "A Portuguese name for the cocktail",
+        "text": "“Rabo de galo” means “rooster’s tail” in Portuguese: a word-for-word translation of the English “cocktail.” This playful name lends weight to accounts that the drink was born of a marketing idea."
+      },
+      {
+        "year": "1955",
+        "title": "Vermouth in São Paulo",
+        "text": "According to the most common account, when the Italian vermouth producer Cinzano began production in São Paulo, it encouraged Brazilians to mix local cachaça with imported vermouth; the drink spread through the city’s bars in the mid-1950s. Sources, however, date the factory’s founding variously, anywhere from the late 1930s to the 1950s."
+      },
+      {
+        "year": "2024",
+        "title": "From boteco to the world",
+        "text": "For many years the humble aperitif of neighborhood bars, the Rabo de Galo reached the menus of elegant bars with Brazil’s new generation of cocktail makers. The IBA added it to its Contemporary Classics list in 2024."
+      }
+    ],
+    "ingredients": [
+      { "id": "cachaca", "name": "Cachaça" },
+      { "id": "vermouth", "name": "Sweet Red Vermouth (Cinzano Rosso)" },
+      { "id": "cynar", "name": "Cynar (artichoke amaro)" },
+      { "id": "bitters", "name": "Angostura Bitters (optional)" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Optional: add 2 dashes of Angostura",
+      "Add ice cubes to the glass",
+      "Stir briefly and gently",
+      "Twist the orange peel to express its oils and drop it into the glass"
+    ]
+  },
+  {
+    "slug": "ramos-fizz",
+    "city": "New Orleans",
+    "country": "USA",
+    "tagline": "A cloud-soft New Orleans legend.",
+    "world": "1910s New Orleans Carnival · white marble saloon · purple, green and gold confetti",
+    "intro": "Gin, two kinds of citrus, cream, egg white and orange flower water: the legendary New Orleans fizz, shaken for minutes until it billows like a cloud, then lifted with soda.",
+    "method": "Double shake & topped",
+    "glassName": "Highball",
+    "garnishText": "No garnish",
+    "tip": "Chill all the ingredients and the glass in advance, and add the soda last and very cold. When the foam rises above the rim like a soufflé, the shake was right.",
+    "story": [
+      {
+        "year": "1888",
+        "title": "Imperial Cabinet",
+        "text": "In 1888 Henry C. Ramos took over the Imperial Cabinet Saloon in New Orleans and began serving this drink, known as the “New Orleans Fizz.” Cream, egg white and orange flower water turned the ordinary gin fizz into a silky creation."
+      },
+      {
+        "year": "1915",
+        "title": "The shaker boys",
+        "text": "When Ramos moved to the Stag Saloon in 1907, the drink’s fame reached its peak. It is said that during the 1915 Carnival, more than thirty “shaker boys” worked side by side, passing shakers from hand to hand to keep up with the long shaking time."
+      },
+      {
+        "year": "1919",
+        "title": "Then came Prohibition",
+        "text": "Prohibition shut the doors of Ramos’s bar in 1919. Ramos died in 1928, but his recipe lived on in the city’s memory and in its kitchens."
+      },
+      {
+        "year": "1935",
+        "title": "The Roosevelt and the senator",
+        "text": "When Prohibition ended, the Roosevelt Hotel in New Orleans acquired the rights to the drink’s name and made it the signature of its bar. In July 1935, Senator Huey Long, the former governor of Louisiana, took the hotel’s bartender to New York to teach the drink to the bartenders there; the moment made it into the newsreels."
+      }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "London Dry Gin" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "syrup", "name": "Simple Syrup" },
+      { "id": "cream", "name": "Cream" },
+      { "id": "egg", "name": "Egg White" },
+      { "id": "ofw", "name": "Orange Flower Water" },
+      { "id": "vanilla", "name": "Vanilla Extract" },
+      { "id": "soda", "name": "Soda Water" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Add 3 drops of orange flower water to the shaker",
+      "Add 2 drops of vanilla extract",
+      "Fill the shaker with ice cubes",
+      "Shake with ice for a full 2 minutes",
+      "Double strain the mixture off the ice and back into the shaker; shake hard without ice for 1 more minute",
+      "Strain into a highball glass and wait a few seconds for the foam to settle",
+      "Add the soda in a thin stream through the center, letting the foam rise above the rim of the glass"
+    ]
+  },
+  {
+    "slug": "remember-the-maine",
+    "city": "Havana",
+    "country": "Cuba",
+    "tagline": "A cherry-red memory from Havana harbor.",
+    "world": "1933 Havana harbor bar · tropical storm · cherry red and brass",
+    "intro": "Rye whiskey, sweet vermouth and cherry liqueur meet a mist of absinthe: the dark, mysterious cousin the Manhattan acquired in Havana on a stormy night.",
+    "method": "Stirred",
+    "glassName": "Coupe",
+    "garnishText": "Lemon zest",
+    "tip": "Only a fine mist of absinthe should remain in the glass: any more overpowers the cherry and the vermouth. Pre-chill the coupe in the freezer; this drink is served without ice, and bracingly cold.",
+    "story": [
+      {
+        "year": "1898",
+        "title": "Explosion in the harbor",
+        "text": "On February 15, 1898, the US battleship USS Maine exploded and sank in Havana harbor; more than 260 sailors lost their lives. The slogan “Remember the Maine!” soon became the rallying cry of the Spanish-American War."
+      },
+      {
+        "year": "1933",
+        "title": "A night of revolution",
+        "text": "The American traveler and writer Charles H. Baker Jr. recounts drinking this cocktail in Havana in 1933, in the days when the city was shaken by revolution. In the recipe’s heading he recalls a night when every sip was punctuated by explosions and gunfire from the Prado."
+      },
+      {
+        "year": "1935",
+        "title": "McKinley’s Delight",
+        "text": "The Old Waldorf-Astoria Bar Book, published in 1935, included a nearly identical recipe. Its name came from McKinley, the US president at the time of the Maine disaster: “McKinley’s Delight.”"
+      },
+      {
+        "year": "1939",
+        "title": "The Gentleman’s Companion",
+        "text": "Baker recorded the recipe in The Gentleman’s Companion, published in 1939, and cautioned his readers to approach the drink with the respect it deserves. The IBA added the cocktail to The Unforgettables list in 2024."
+      }
+    ],
+    "ingredients": [
+      { "id": "rye", "name": "Rye Whiskey" },
+      { "id": "vermouth", "name": "Sweet Vermouth" },
+      { "id": "cherry", "name": "Cherry Liqueur (Cherry Brandy)" },
+      { "id": "absinthe", "name": "Absinthe (for rinsing)" }
+    ],
+    "steps": [
+      "Pour the absinthe into the coupe, swirl until the inside is coated and discard the excess",
+      "",
+      "",
+      "",
+      "Fill the mixing glass three-quarters full with ice",
+      "Stir until thoroughly chilled",
+      "Strain into the absinthe-rinsed coupe",
+      "Express the lemon zest’s oils over the surface and set it on the rim"
+    ]
+  },
+  {
+    "slug": "russian-spring-punch",
+    "city": "London",
+    "country": "England",
+    "tagline": "A Kir Royal wakes to spring with vodka.",
+    "world": "1980s Kensington party flat · spring flowers · crystal and neon pink",
+    "intro": "Vodka, lemon, cassis and sugar, topped with sparkling wine: the “spiked Kir Royal” on ice that Dick Bradsell devised for a London party.",
+    "method": "Shaken & topped",
+    "glassName": "Tall Tumbler",
+    "garnishText": "Blackberry and an optional lemon slice",
+    "tip": "Pour the sparkling wine slowly into the tilted glass and lift just once, from bottom to top, with a bar spoon; over-stirring kills the bubbles.",
+    "story": [
+      {
+        "year": "1980s",
+        "title": "For a party",
+        "text": "London’s legendary bartender Dick Bradsell created this drink in the 1980s for a party held in a flat in Kensington. The hosts had no budget for drinks, so each guest was asked to bring a bottle of sparkling wine; Bradsell prepared the glasses with vodka, lemon, cassis and sugar and topped each one with the wine the guests had brought."
+      },
+      {
+        "year": "1988",
+        "title": "Zanzibar or Fred’s?",
+        "text": "Years later, Bradsell was unsure whether he had been working at the Zanzibar or at Fred’s Club at the time, but he remembered that the drink was born before 1988. Bradsell, who would also create modern classics such as the Bramble and the Espresso Martini, was reshaping London’s cocktail scene."
+      },
+      {
+        "year": "1998",
+        "title": "In his own words",
+        "text": "In the December–January 1998 issue of CLASS magazine, Bradsell described the recipe in his own words: a “spiked Kir Royal” on ice. The logic of the name was simple too: vodka was Russian, and Collins- or fizz-style drinks were spring drinks."
+      },
+      {
+        "year": "2011",
+        "title": "The IBA’s new era",
+        "text": "In its 2011 revision, the IBA added the Russian Spring Punch to its New Era list. Since Bradsell’s death in 2016, the drink has gone on being served as the most joyful keepsake of London bartending’s golden generation."
+      }
+    ],
+    "ingredients": [
+      { "id": "vodka", "name": "Vodka" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "cassis", "name": "Crème de Cassis" },
+      { "id": "syrup", "name": "Simple Syrup" },
+      { "id": "sparkling", "name": "Sparkling Wine" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake well",
+      "Fill the tall glass with ice cubes",
+      "Strain into the ice-filled glass",
+      "Top up with cold sparkling wine",
+      "Garnish with a blackberry and a lemon slice"
+    ]
+  },
+  {
+    "slug": "rusty-nail",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "A midnight conversation between Scotch and honey.",
+    "world": "1960s Manhattan supper club · tartan and mahogany · city lights",
+    "intro": "Blended Scotch whisky and Drambuie, with its notes of honey and heather: a warm, golden digestif built on two ingredients that left its mark on the New York nights of the 1960s.",
+    "method": "Built",
+    "glassName": "Old Fashioned",
+    "garnishText": "Lemon zest",
+    "tip": "Use large, clear ice cubes: the Rusty Nail is sipped slowly, and slow-melting ice keeps its honeyed sweetness in balance down to the last sip.",
+    "story": [
+      {
+        "year": "1746",
+        "title": "The prince’s secret (legend)",
+        "text": "According to Drambuie’s long-told legend, Bonnie Prince Charlie, fleeing to the Isle of Skye after the defeat at Culloden in 1746, left a secret liqueur recipe to the MacKinnon clan who sheltered him. Historians largely regard the story as a sales tale."
+      },
+      {
+        "year": "1893",
+        "title": "The Broadford Hotel",
+        "text": "James Ross, owner of the Broadford Hotel on Skye, developed the recipe on a Scotch whisky base in the 1880s and registered the name “Drambuie” in 1893. The name is said to derive from a Scottish Gaelic phrase meaning “the drink that satisfies.”"
+      },
+      {
+        "year": "1937",
+        "title": "B.I.F.",
+        "text": "The first known pairing of Scotch whisky and Drambuie is the “B.I.F.” recipe, attributed to F. Benniman in 1937 and named after the British Industries Fair. In the years that followed, the mix circulated through New York bars under various names, such as the “Little Club No. 1.”"
+      },
+      {
+        "year": "1963",
+        "title": "The name is settled",
+        "text": "Dale DeGroff writes that the drink was credited to the bartenders of Manhattan’s 21 Club in the early 1960s. The name “Rusty Nail” was settled in 1963 with the endorsement, in the New York Times, of Drambuie company chair Gina MacKinnon; the Rat Pack’s fondness for the drink only added to its fame."
+      }
+    ],
+    "ingredients": [
+      { "id": "scotch", "name": "Scotch Whisky" },
+      { "id": "drambuie", "name": "Drambuie (honey and herb whisky liqueur)" }
+    ],
+    "steps": [
+      "Fill the old fashioned glass with ice cubes",
+      "",
+      "",
+      "Stir gently",
+      "Express the lemon zest’s oils and drop it into the glass"
+    ]
+  },
+  {
+    "slug": "sazerac",
+    "city": "New Orleans",
+    "country": "USA",
+    "tagline": "New Orleans’ absinthe-misted signature.",
+    "world": "1850s New Orleans coffee house · gas lamps · French Quarter balconies",
+    "intro": "Cognac, sugar, Peychaud’s bitters and a mist of absinthe: the official cocktail of New Orleans, and one of the most charismatic names in American cocktail history.",
+    "method": "Stirred",
+    "glassName": "Old Fashioned",
+    "garnishText": "Lemon zest",
+    "tip": "The Sazerac is served without ice, so chill both the glass and the mixing glass thoroughly. Express the lemon zest’s oils over the surface; in the traditional New Orleans style, the peel often stays out of the glass.",
+    "story": [
+      {
+        "year": "1830s",
+        "title": "The apothecary’s bitters",
+        "text": "Antoine Amédée Peychaud, a Creole apothecary who had come to New Orleans from the Caribbean, prepared an aromatic bitters from a family recipe in his shop in the French Quarter. The tale that he served drinks in an egg cup (“coquetier”) and that the word “cocktail” was born from it is a legend; the word had appeared in print since 1803."
+      },
+      {
+        "year": "1850",
+        "title": "Sazerac Coffee House",
+        "text": "Sewell T. Taylor gave up his bar and began importing Sazerac-de-Forge et Fils cognac; Aaron Bird, who took over the bar, renamed it the Sazerac Coffee House. Here the “Sazerac Cocktail,” made with this cognac and, it is said, with Peychaud’s bitters, began to be served."
+      },
+      {
+        "year": "1870",
+        "title": "From cognac to rye",
+        "text": "Under Thomas Handy, who took over the establishment around 1870, the phylloxera epidemic ravaging Europe’s vineyards made cognac scarce, and the base spirit shifted to rye whiskey. The IBA recipe, however, preserves the cocktail’s original cognac soul today."
+      },
+      {
+        "year": "2008",
+        "title": "The city’s official cocktail",
+        "text": "The recipe was first printed in 1908 in William T. Boothby’s book; after the absinthe ban of 1912, local anise liqueurs were used in New Orleans. In June 2008 the Louisiana legislature declared the Sazerac the official cocktail of New Orleans."
+      }
+    ],
+    "ingredients": [
+      { "id": "cognac", "name": "Cognac" },
+      { "id": "absinthe", "name": "Absinthe (for rinsing)" },
+      { "id": "sugar", "name": "Sugar Cube", "unit": "cube" },
+      { "id": "peychaud", "name": "Peychaud’s Bitters" }
+    ],
+    "steps": [
+      "Rinse the chilled old fashioned glass with absinthe, coating the inside",
+      "Add crushed ice to the glass and set it aside",
+      "Drop a sugar cube into the mixing glass",
+      "Add 2 dashes of Peychaud’s bitters onto the sugar",
+      "Muddle the sugar cube with the bitters in the mixing glass",
+      "",
+      "Fill the mixing glass with ice cubes",
+      "Stir calmly until thoroughly chilled",
+      "Discard the ice and excess absinthe from the serving glass, then strain the cocktail into it",
+      "Express the lemon zest’s oils over the surface"
+    ]
+  },
+  {
+    "slug": "sea-breeze",
+    "city": "Boston",
+    "country": "USA",
+    "tagline": "A New England breeze of cranberry and grapefruit.",
+    "world": "New England summer · Cape Cod shore · cranberry red and sail white",
+    "intro": "Vodka, cranberry and grapefruit juice: as light as a salty sea breeze, a pinkish-red classic of summer afternoons.",
+    "method": "Built",
+    "glassName": "Highball",
+    "garnishText": "Orange zest and cherry",
+    "tip": "Squeeze the grapefruit fresh: the sugar in bottled juices, combined with the cranberry’s sweetness, makes the drink heavy. Fill the glass to the top with ice so it stays refreshing to the last sip.",
+    "story": [
+      {
+        "year": "1937",
+        "title": "The first breeze, with gin",
+        "text": "The name “Sea Breeze” was in circulation long before today’s recipe. The Sea Breeze in the Café Royal Cocktail Book, published in London in 1937, was a drink of gin, apricot brandy, grenadine and lemon, finished with soda and mint."
+      },
+      {
+        "year": "1945",
+        "title": "The cranberry cooperative",
+        "text": "Ocean Spray, the cranberry growers’ cooperative, began promoting cranberry juice as a mixer and in 1945 proposed the “Red Devil,” made of vodka, cranberry and lime. Later renamed the Cape Codder, this drink became the ancestor of the “breeze” family, the Sea Breeze among them."
+      },
+      {
+        "year": "1965",
+        "title": "Today’s recipe",
+        "text": "The first known printed trace of today’s Sea Breeze, which brings together vodka, cranberry and grapefruit juice over ice, appears in March 1965 in the drinks column of a Boston newspaper. Though the drink’s exact birthplace is unknown, this record places it close to New England, the home of the cranberry."
+      },
+      {
+        "year": "1990s",
+        "title": "Summer’s favorite",
+        "text": "Joint promotions by vodka and cranberry juice producers made the Sea Breeze one of the most popular drinks of the 1990s. The IBA added it to its list in 2004; today it sits among the Contemporary Classics."
+      }
+    ],
+    "ingredients": [
+      { "id": "vodka", "name": "Vodka" },
+      { "id": "cranberry", "name": "Cranberry Juice" },
+      { "id": "grapefruit", "name": "Grapefruit Juice" }
+    ],
+    "steps": [
+      "Fill the highball glass with ice cubes",
+      "",
+      "",
+      "",
+      "Stir gently",
+      "Garnish with orange zest and a cherry"
+    ]
+  },
+  {
+    "slug": "sex-on-the-beach",
+    "city": "Fort Lauderdale",
+    "country": "USA",
+    "tagline": "A Florida sunset, by the glassful.",
+    "world": "1980s Fort Lauderdale spring break · neon sunset · palms and ocean",
+    "intro": "Vodka, peach liqueur, orange and cranberry juice: a cheerful, fruity, sunset-colored long drink that rose from the Florida beaches of the 1980s.",
+    "method": "Built",
+    "glassName": "Highball",
+    "garnishText": "Half an orange slice",
+    "tip": "Pour the cranberry juice slowly over the back of a bar spoon onto the ice: a sunset forms, orange below and red above. Leave the stirring to your guest.",
+    "story": [
+      {
+        "year": "1982",
+        "title": "The first trace",
+        "text": "Reportedly, the first known printed trace of the name is in the American Bartenders School’s 1982 drinks guide, which means the drink was known even before the famous Florida story. Some historians see it as a combination of the Fuzzy Navel (peach liqueur and orange) and the Cape Codder (vodka and cranberry)."
+      },
+      {
+        "year": "1987",
+        "title": "The spring break contest",
+        "text": "According to the most-told story, in 1987 a distributor launching a new peach liqueur promised a prize to whichever Fort Lauderdale bar sold the most. Ted Pizio, bartender at a bar called Confetti, made a drink with peach liqueur, vodka, orange juice and grenadine and named it after the spring breakers who crowded the beaches."
+      },
+      {
+        "year": "2004",
+        "title": "On the IBA list",
+        "text": "Over time, cranberry juice took the place of the original recipe’s grenadine, and the drink became one of the best-known cocktail names in the world. The IBA added it to its official list in 2004; today it sits among the Contemporary Classics."
+      }
+    ],
+    "ingredients": [
+      { "id": "vodka", "name": "Vodka" },
+      { "id": "peach", "name": "Peach Liqueur (Schnapps)" },
+      { "id": "orange", "name": "Fresh Orange Juice" },
+      { "id": "cranberry", "name": "Cranberry Juice" }
+    ],
+    "steps": [
+      "Fill the highball glass with ice cubes",
+      "",
+      "",
+      "",
+      "Stir gently",
+      "Add the cranberry juice last and slowly, so the sunset gradient forms",
+      "Garnish with half an orange slice"
+    ]
+  },
+  {
+    "slug": "sherry-cobbler",
+    "city": "New York",
+    "country": "USA",
+    "tagline": "The crushed-ice star of the 19th century.",
+    "world": "1840s American summer hotel · silver julep cups · towers of fruit and ice",
+    "intro": "Two different sherries, sugar and citrus in a julep cup heaped with crushed ice: the most beloved, most refreshing drink of 19th-century America is back in the spotlight.",
+    "method": "Shaken",
+    "glassName": "Julep Cup",
+    "garnishText": "Fresh berries, quarter orange and lemon slices; served with a straw",
+    "tip": "Fill the cup with a mound of crushed ice and let it rise above the rim like a dome: the pleasure of a cobbler is that, with every sip, the melting ice opens the sherry up a little more.",
+    "story": [
+      {
+        "year": "1838",
+        "title": "A traveler’s diary",
+        "text": "The first known mention of the cobbler appears in the 1838 diary of Katherine Jane Ellice, who was traveling through America. Exactly where the drink was born is unknown, but it spread rapidly across the USA in the 1830s."
+      },
+      {
+        "year": "1840s",
+        "title": "Dickens’s cobbler",
+        "text": "In his novel Martin Chuzzlewit, Charles Dickens has one of his characters in America served a sherry cobbler, introducing the drink on the far side of the Atlantic. With crushed ice and the newly popular drinking straw, the cobbler suddenly became a symbol of modern times."
+      },
+      {
+        "year": "1862",
+        "title": "Jerry Thomas’s book",
+        "text": "In his first bartender’s guide, published in 1862, Jerry Thomas recorded the Sherry Cobbler with nothing but sherry, sugar and orange slices. In 1888 Harry Johnson called it “without doubt the most popular beverage in this country.”"
+      },
+      {
+        "year": "2024",
+        "title": "A return in the new era",
+        "text": "Fallen from favor after Prohibition, the cobbler returned to bars with the craft cocktail renaissance. In 2024 the IBA added this recipe, which unites Amontillado and Palo Cortado, to its New Era list."
+      }
+    ],
+    "ingredients": [
+      { "id": "amontillado", "name": "Amontillado Sherry" },
+      { "id": "palo", "name": "Palo Cortado Sherry" },
+      { "id": "sugar", "name": "Superfine Sugar", "unit": "tsp" },
+      { "id": "orangewheel", "name": "Orange Slice", "unit": "quarter slices" },
+      { "id": "lemonwheel", "name": "Lemon Slice", "unit": "quarter slices" }
+    ],
+    "steps": [
+      "Put a teaspoon of superfine sugar in the shaker",
+      "Add two quarter slices of orange",
+      "Add two quarter slices of lemon",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake briefly and briskly",
+      "Fill the julep cup with crushed ice",
+      "Strain over the crushed ice",
+      "Crown with the fruit and citrus slices and add a straw"
+    ]
+  },
+  {
+    "slug": "sidecar",
+    "city": "Paris",
+    "country": "France",
+    "tagline": "Cognac’s elegant Jazz Age journey.",
+    "world": "1920s Paris hotel · Art Deco bar · rainy night and golden light",
+    "intro": "Cognac, orange liqueur and lemon: born between Paris and London after the First World War, it is one of the noblest expressions of sweet-and-sour balance.",
+    "method": "Shaken",
+    "glassName": "Coupe",
+    "garnishText": "No garnish",
+    "tip": "In a recipe this simple, the quality of the cognac is everything; a VSOP makes itself felt at once. If you want a sugared rim, apply it only to the outer half of the glass so you can choose with every sip.",
+    "story": [
+      {
+        "year": "1918",
+        "title": "The motorcycle sidecar (legend)",
+        "text": "According to the best-loved account, toward the end of the First World War an American captain in Paris used to arrive at his bar in a motorcycle sidecar, and the drink took its name from it. The story is related by David A. Embury in 1948; no record confirms it."
+      },
+      {
+        "year": "1922",
+        "title": "The first recipes",
+        "text": "The Sidecar’s first printed recipes appeared in two books at once in 1922: Robert Vermeire’s Cocktails: How to Mix Them and Harry MacElhone’s Harry’s ABC of Mixing Cocktails. Both call for equal parts cognac, Cointreau and lemon; in early editions MacElhone credits the drink to Pat MacGarry, bartender at London’s Buck’s Club."
+      },
+      {
+        "year": "1930",
+        "title": "The French and English schools",
+        "text": "The Savoy Cocktail Book, published in 1930, proposed a 2:1:1 ratio that doubled the cognac’s share, setting an “English school” against the equal-parts “French school.” The Ritz Hotel in Paris is also among those claiming the drink was born at its bar."
+      },
+      {
+        "year": "1961",
+        "title": "The IBA’s first list",
+        "text": "The sugared rim came into fashion in the early 1930s, but the IBA recipe is plain and rimless. The Sidecar also appeared on the first official cocktail list the IBA announced in 1961."
+      }
+    ],
+    "ingredients": [
+      { "id": "cognac", "name": "Cognac" },
+      { "id": "triple", "name": "Triple Sec" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "Fill the shaker with ice cubes",
+      "Shake hard for 10–12 seconds",
+      "Strain into a chilled coupe"
+    ]
+  },
+  {
+    "slug": "singapore-sling",
+    "city": "Singapore",
+    "country": "Singapore",
+    "tagline": "The Long Bar’s rosy tropical legend.",
+    "world": "1910s Raffles Long Bar · palm-leaf fans · tropical pink and green",
+    "intro": "Gin, cherry liqueur, Bénédictine, Cointreau, pineapple and lime: a pink, frothy tropical legend that traveled the world from the Long Bar of Singapore’s Raffles Hotel.",
+    "method": "Shaken",
+    "glassName": "Hurricane",
+    "garnishText": "Pineapple slice and maraschino cherry",
+    "tip": "Use freshly pressed pineapple juice and shake hard: the pink foam head that is the Singapore Sling’s signature comes from the pineapple itself.",
+    "story": [
+      {
+        "year": "1915",
+        "title": "Ngiam Tong Boon",
+        "text": "According to the traditional account, Ngiam Tong Boon, a Chinese-born bartender at the Raffles Hotel’s Long Bar, created this drink around 1915. Since it was frowned upon at the time for women to drink alcohol in public, he is said to have dressed the drink in a pink hue that resembled fruit juice."
+      },
+      {
+        "year": "1930",
+        "title": "The sling at the Savoy",
+        "text": "The name “Singapore Sling” was recorded in 1930 in the Savoy Cocktail Book, published in London; the recipe there consisted only of gin, cherry liqueur, lemon and soda. The historian David Wondrich, however, argues that the drink’s link to Raffles was forged later."
+      },
+      {
+        "year": "1936",
+        "title": "A note on a bar chit",
+        "text": "The original recipe was lost after the 1930s. Today the hotel displays a recipe that a guest jotted on a bar chit in 1936, and bases its modern formula on that note."
+      },
+      {
+        "year": "2015",
+        "title": "A centenary",
+        "text": "In 2015 Raffles celebrated the drink’s hundredth year. Hundreds of Singapore Slings are still made every day at the Long Bar, where regulars, true to tradition, toss their peanut shells on the floor."
+      }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "London Dry Gin" },
+      { "id": "cherry", "name": "Cherry Liqueur (Sangue Morlacco)" },
+      { "id": "cointreau", "name": "Cointreau" },
+      { "id": "benedictine", "name": "Bénédictine D.O.M." },
+      { "id": "pineapple", "name": "Fresh Pineapple Juice" },
+      { "id": "lime", "name": "Fresh Lime Juice" },
+      { "id": "grenadine", "name": "Grenadine Syrup" },
+      { "id": "bitters", "name": "Angostura Bitters" }
+    ],
+    "steps": [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "Add a dash of Angostura bitters",
+      "Fill the shaker with ice cubes",
+      "Shake hard until the pineapple juice froths",
+      "Strain into a hurricane glass",
+      "Garnish with a pineapple slice and a maraschino cherry"
+    ]
+  },
+  {
+    "slug": "south-side",
+    "city": "Long Island",
+    "country": "USA",
+    "tagline": "A mint-green summer evening.",
+    "world": "1920s Long Island estate · mint-green lawns · firefly-lit garden party",
+    "intro": "Gin, lemon, sugar and fresh mint: the Mojito’s elegant, gin-based cousin, served straight up. The refreshing secret of Prohibition-era New York and the estates of Long Island.",
+    "method": "Shaken",
+    "glassName": "Coupe",
+    "garnishText": "Fresh mint sprig",
+    "tip": "Don’t muddle the mint in the shaker; shaking with ice is enough to draw out its aroma, and crushed mint turns bitter. Slap the garnish sprig once in your palm so its scent opens up above the glass.",
+    "story": [
+      {
+        "year": "1890s",
+        "title": "The Long Island club (claim)",
+        "text": "According to one account, the drink takes its name from the Southside Sportsmen’s Club on Long Island, a gathering place for hunters and anglers where a gin version of the mint julep was served. Difford’s Guide considers this origin the strongest candidate, but no record settles it."
+      },
+      {
+        "year": "1916",
+        "title": "The first recipe",
+        "text": "New York bartender Hugo Ensslin’s book Recipes for Mixed Drinks (1916, expanded edition 1917) recorded the “South Side Fizz” with lemon, lime, sugar, mint and soda. Over time the soda was dropped, and the drink arrived at its present form, served straight up in a coupe."
+      },
+      {
+        "year": "1930s",
+        "title": "The 21 Club and the Chicago legend",
+        "text": "During and after Prohibition, the South Side became the signature drink of New York’s 21 Club. Another popular but unproven account ties it to Chicago’s South Side, and to the need to soften the Al Capone gang’s harsh gin with sugar and mint."
+      },
+      {
+        "year": "2000",
+        "title": "Rebirth",
+        "text": "Sasha Petraske’s Milk & Honey bar in New York made the South Side one of the beloved classics of the modern cocktail renaissance. After adding the drink to its list and removing it several times, the IBA placed it in the New Era in 2024 under the name “South Side.”"
+      }
+    ],
+    "ingredients": [
+      { "id": "gin", "name": "London Dry Gin" },
+      { "id": "lemon", "name": "Fresh Lemon Juice" },
+      { "id": "syrup", "name": "Simple Syrup" },
+      { "id": "mint", "name": "Fresh Mint Leaves", "unit": "leaves" },
+      { "id": "egg", "name": "Egg White (optional)" }
+    ],
+    "steps": [
+      "Put 5–6 fresh mint leaves in the shaker",
+      "",
+      "",
+      "",
+      "Optional: add a few drops of egg white",
+      "Fill the shaker with ice cubes",
+      "Shake hard; a little longer if using egg white",
+      "Double strain into a chilled coupe",
+      "Garnish with a mint sprig"
+    ]
+  }
+]

@@ -1,0 +1,947 @@
+[
+ {
+  "slug": "grasshopper",
+  "city": "New Orleans",
+  "country": "USA",
+  "tagline": "A mint-green, velvet dessert.",
+  "world": "French Quarter courtyard · wrought-iron balconies · mint & pink",
+  "intro": "Cacao, mint and cream, all three in equal measure. A silky, mint-green cocktail that carries dinner into dessert in New Orleans.",
+  "method": "Shaken",
+  "glassName": "Cocktail Glass",
+  "garnishText": "Fresh mint leaf (optional)",
+  "tip": "Don’t shake the cream for long: a few seconds is enough, or the texture turns heavy. If the liqueurs and the cream come cold from the fridge, the drink will be far silkier.",
+  "story": [
+   {
+    "year": "1908",
+    "title": "The first green layers",
+    "text": "William “Cocktail Bill” Boothby’s 1908 cocktail book gave a recipe for a layered “Grasshopper” made with equal parts mint and cacao liqueurs. The recipe was credited to Harry O’Brien, a former bartender at San Francisco’s Palace Hotel, and did not yet contain cream."
+   },
+   {
+    "year": "1918",
+    "title": "Tujague’s",
+    "text": "Tujague’s, open in New Orleans since 1856, is considered the home of today’s creamy Grasshopper. As the story goes, Philibert Guichet, one of the restaurant’s partners, took second place with this drink at a cocktail competition in New York in 1918; but no document confirms the story."
+   },
+   {
+    "year": "1950",
+    "title": "Darling of the Midwest",
+    "text": "In 1950 American newspapers wrote up the Grasshopper as the new darling of the cocktail lounges of Milwaukee and Minneapolis. By then the recipe was as it is today: white crème de cacao, green crème de menthe and cream in equal parts, shaken with ice and strained into a small cocktail glass."
+   },
+   {
+    "year": "1950s–70s",
+    "title": "In place of dessert",
+    "text": "In post-war America, the Grasshopper became the drink taken after dinner in place of dessert, especially in the Southern states. Its golden age also gave rise to offshoots such as the vodka-laced “Flying Grasshopper”."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "cacao",
+    "name": "White Crème de Cacao"
+   },
+   {
+    "id": "menthe",
+    "name": "Green Crème de Menthe"
+   },
+   {
+    "id": "cream",
+    "name": "Fresh Cream"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake briskly for a few seconds, so the cream foams lightly",
+   "Strain into a chilled cocktail glass",
+   "If you like, add a single mint leaf"
+  ]
+ },
+ {
+  "slug": "hanky-panky",
+  "city": "London",
+  "country": "England",
+  "tagline": "A secret from the Savoy’s legendary female bartender.",
+  "world": "Edwardian Savoy bar · theatre velvet · rose & gold",
+  "intro": "A few drops of Fernet added to the classic pairing of gin and sweet vermouth. A bittersweet star of the stage, bearing the signature of Ada Coleman, the Savoy’s legendary head bartender.",
+  "method": "Stirred",
+  "glassName": "Coupe",
+  "garnishText": "Orange peel",
+  "tip": "Measure the Fernet precisely with a jigger: even half a teaspoon too much drowns the vermouth’s fruit. The oils from the orange peel soften the Fernet’s bitterness with a sweet aroma.",
+  "story": [
+   {
+    "year": "1903",
+    "title": "American Bar",
+    "text": "Ada “Coley” Coleman began working at the American Bar of London’s Savoy Hotel in 1903 and for nearly a quarter of a century was known as its head bartender. She served a host of celebrities, from Mark Twain to the Prince of Wales and Charlie Chaplin."
+   },
+   {
+    "year": "1900s",
+    "title": "“Something with a bit of punch”",
+    "text": "As Coley told a newspaper in 1925, the actor Sir Charles Hawtrey, worn out from overwork, asked her for a drink with a bit of “punch” in it. Tasting the mixture Coley had spent hours experimenting with, Hawtrey exclaimed, “By Jove! That is the real hanky-panky!”, and the name stuck."
+   },
+   {
+    "year": "1926",
+    "title": "Farewell",
+    "text": "At the end of 1925 the Savoy closed the American Bar for renovation and announced Coley’s retirement; the news appeared in the London papers in early 1926. Harry Craddock took charge of the bar."
+   },
+   {
+    "year": "1930",
+    "title": "Savoy Cocktail Book",
+    "text": "Harry Craddock’s The Savoy Cocktail Book, published in 1930, put the Hanky Panky recipe on record. Thanks to this the cocktail was never forgotten, and today it is still counted among the Savoy’s emblems."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "London Dry Gin"
+   },
+   {
+    "id": "vermouth",
+    "name": "Sweet Red Vermouth"
+   },
+   {
+    "id": "fernet",
+    "name": "Fernet"
+   }
+  ],
+  "steps": [
+   "Fill the mixing glass with ice cubes",
+   "",
+   "",
+   "",
+   "Stir calmly for 25–30 seconds",
+   "Strain into a chilled coupe",
+   "Express the orange peel over the surface and perch it on the rim"
+  ]
+ },
+ {
+  "slug": "hemingway-special",
+  "city": "Havana",
+  "country": "Cuba",
+  "tagline": "No sugar, double rum, Papa’s way.",
+  "world": "Off the Gulf Stream · wooden fishing boat · golden hour",
+  "intro": "Rum, grapefruit, lime and maraschino. A sharp, refreshing Daiquiri born of Hemingway’s request for “no sugar, double rum”.",
+  "method": "Shaken",
+  "glassName": "Large Coupe",
+  "garnishText": "",
+  "tip": "Squeeze the grapefruit fresh rather than using bottled juice: all of the drink’s freshness comes from the fresh fruit. For the Floridita style, you can blend the same mix with crushed ice and serve it frozen.",
+  "story": [
+   {
+    "year": "1914",
+    "title": "Floridita",
+    "text": "Opened in Havana in 1817 as La Piña de Plata, the bar became El Floridita roughly a century later. Catalan immigrant Constantino Ribalaigua Vert started there as a bartender in 1914, became its owner in 1918, and by the early 1930s was known as the creator of the frozen Daiquiri."
+   },
+   {
+    "year": "1930s",
+    "title": "Papa Doble",
+    "text": "Ernest Hemingway became a Floridita regular while staying at Havana’s Hotel Ambos Mundos between 1932 and 1939. As the story goes, he tasted the bar’s Daiquiri and asked for it “without sugar and with double rum”; and so the “Papa Doble” was born."
+   },
+   {
+    "year": "Later years",
+    "title": "Grapefruit and maraschino",
+    "text": "Years later, Constante’s protégé Antonio Meilán added maraschino liqueur and grapefruit juice to the recipe at the Floridita. Fruit took the place of the sugar Hemingway avoided for health reasons, and the drink spread around the world as the “Hemingway Special”."
+   },
+   {
+    "year": "2003",
+    "title": "The bronze regular",
+    "text": "Since 2003, a life-size bronze statue of Hemingway by the sculptor José Villa Soberón has sat at the end of the Floridita’s bar counter. That corner of the bar is still considered his place."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "rum",
+    "name": "White Rum"
+   },
+   {
+    "id": "grapefruit",
+    "name": "Fresh Grapefruit Juice"
+   },
+   {
+    "id": "maraschino",
+    "name": "Maraschino Liqueur"
+   },
+   {
+    "id": "lime",
+    "name": "Fresh Lime Juice"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake hard, until fine ice crystals form on the surface",
+   "Double strain into a large, chilled coupe"
+  ]
+ },
+ {
+  "slug": "horses-neck",
+  "city": "New York",
+  "country": "USA",
+  "tagline": "A long lemon ribbon trailing from the glass.",
+  "world": "1950s naval officers’ mess · porthole light · navy & brass",
+  "intro": "Cognac, ginger ale and a single unbroken lemon spiral hanging over the rim of the glass. A highball born without alcohol that went on to become a favourite of naval officers.",
+  "method": "Built",
+  "glassName": "Highball",
+  "garnishText": "Long lemon peel spiral",
+  "tip": "Peel the lemon with a channel knife, starting at the top and circling round without breaking it: one long, unbroken spiral is the secret of both the look and the aroma. Set the spiral in the glass before the ice and it will stay in place.",
+  "story": [
+   {
+    "year": "1895",
+    "title": "An alcohol-free beginning",
+    "text": "In George J. Kappeler’s Modern American Drinks, published in New York in 1895, the Horse’s Neck was a plain ginger ale garnished with a long lemon peel; it contained no alcohol. It is thought to take its name from the peel, which hangs from the glass like a horse’s neck."
+   },
+   {
+    "year": "1910s",
+    "title": "The one “with a kick”",
+    "text": "In the 1910s bartenders began adding brandy or bourbon to the mix. Those who wanted the alcoholic version ordered a “Horse’s Neck with a kick”."
+   },
+   {
+    "year": "1940s",
+    "title": "The President’s drink",
+    "text": "According to the memoirs of Michael Reilly, Franklin D. Roosevelt’s chief of security, published in 1947, the president would sometimes ask for a non-alcoholic Horse’s Neck during long, drink-filled gatherings."
+   },
+   {
+    "year": "1960s",
+    "title": "“H-N or G&T?”",
+    "text": "In the 1960s the Horse’s Neck took the place of pink gin in the Royal Navy’s officers’ messes and became the officers’ favourite drink. At cocktail parties, stewards would ask, “H-N or G&T, sir?”"
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "cognac",
+    "name": "Cognac"
+   },
+   {
+    "id": "gingerale",
+    "name": "Ginger Ale"
+   },
+   {
+    "id": "bitters",
+    "name": "Angostura Bitters (optional)"
+   }
+  ],
+  "steps": [
+   "Fill the highball glass with ice cubes",
+   "",
+   "Top up with cold ginger ale",
+   "If you like, add a dash of Angostura",
+   "Stir gently without losing the fizz",
+   "Coil the unbroken lemon spiral inside the glass and let it hang over the rim"
+  ]
+ },
+ {
+  "slug": "iba-tiki",
+  "city": "Havana",
+  "country": "Cuba",
+  "tagline": "A new tiki classic from Havana.",
+  "world": "Havana tiki lounge · torchlight · bamboo & turquoise",
+  "intro": "Two Cuban rums, amaretto, hazelnut liqueur, passion fruit, pineapple and a slice of ginger. The youngest tiki classic, born in honour of the IBA’s 2022 championship in Cuba.",
+  "method": "Muddled & shaken",
+  "glassName": "Tiki Mug",
+  "garnishText": "Dried pineapple slice and citrus",
+  "tip": "Use just one thin slice of ginger and muddle it lightly: the aim is to leave a warm trace on the palate, not to set the drink on fire. A double strain keeps ginger fibres and ice shards out of the glass.",
+  "story": [
+   {
+    "year": "1958",
+    "title": "Havana Hilton",
+    "text": "When the Havana Hilton opened in 1958, it housed a Trader Vic’s tiki bar. After the 1959 revolution the hotel was nationalised and its tiki lounges were put to other uses."
+   },
+   {
+    "year": "1996",
+    "title": "El Polinesio",
+    "text": "The hotel carried on under the name Habana Libre. In 1996, under new management, the hotel’s El Polinesio restaurant revived the old tiki atmosphere."
+   },
+   {
+    "year": "2022",
+    "title": "For the championship",
+    "text": "In November 2022 Cuba hosted the 69th IBA World Cocktail Championship in Varadero, the first to be held after the pandemic hiatus. At the organisers’ request, Cuban bartender Diosmel Mendoza Medrano created this drink at El Polinesio in honour of the IBA board."
+   },
+   {
+    "year": "2024",
+    "title": "The 101st classic",
+    "text": "In March 2024 the IBA Tiki joined the IBA’s official cocktail list, becoming the 101st cocktail in the organisation’s “101 IBA Cocktails” book. The recipe names the Cuban rums and the maraschino of the championship’s sponsors."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "profundo",
+    "name": "Dark Cuban Rum (Havana Club Profundo)"
+   },
+   {
+    "id": "smoky",
+    "name": "Smoky Cuban Rum (Havana Club Smoky)"
+   },
+   {
+    "id": "amaretto",
+    "name": "Amaretto Liqueur"
+   },
+   {
+    "id": "hazelnut",
+    "name": "Hazelnut Liqueur (Frangelico)"
+   },
+   {
+    "id": "maraschino",
+    "name": "Maraschino Liqueur"
+   },
+   {
+    "id": "passion",
+    "name": "Passion Fruit Purée"
+   },
+   {
+    "id": "pineapple",
+    "name": "Fresh Pineapple Juice"
+   },
+   {
+    "id": "lime",
+    "name": "Fresh Lime Juice"
+   },
+   {
+    "id": "ginger",
+    "name": "Fresh Ginger",
+    "unit": "thin slice"
+   }
+  ],
+  "steps": [
+   "Lightly muddle a thin slice of ginger in the bottom of the shaker",
+   "",
+   "",
+   "",
+   "",
+   "Add 5 drops of maraschino",
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake hard with plenty of ice",
+   "Fill the tiki mug with crushed ice",
+   "Double strain so no ginger fibres get through",
+   "Garnish with a dried pineapple slice and a lime wheel"
+  ]
+ },
+ {
+  "slug": "illegal",
+  "city": "Cison di Valmarino",
+  "country": "Italy",
+  "tagline": "Smoky, sharp and a little forbidden.",
+  "world": "Medieval castle cellar · candlelight · smoke & terracotta",
+  "intro": "Espadín mezcal, overproof Jamaican rum and falernum, sharpened with lime. A smoky, spiced new-era classic that takes its name from its “forbidden” flavour.",
+  "method": "Hard shake",
+  "glassName": "Coupe",
+  "garnishText": "",
+  "tip": "Use the overproof rum sparingly but to good effect: don’t increase the measure, as it should only leave a glimmer of fruit behind the mezcal’s smoke. If you add egg white, shake for longer so a fine, silky foam settles on top.",
+  "story": [
+   {
+    "year": "For centuries",
+    "title": "The smoke of Oaxaca",
+    "text": "Mezcal is made by roasting agave hearts in earthen pits, and in Oaxaca the craft has been handed down for generations. Espadín, the most common agave variety, gives the Illegal its smoky character."
+   },
+   {
+    "year": "Late 1990s",
+    "title": "The bar in the castle",
+    "text": "According to Italian sources, the Illegal was created in the late 1990s by bartender Samuele Ambrosi at Castel Brando, a castle hotel in the Veneto. As the story goes, an American guest who tasted the drink’s first, tequila-based version exclaimed, “If it’s this good, it must be illegal!”"
+   },
+   {
+    "year": "Later years",
+    "title": "From tequila to mezcal",
+    "text": "Ambrosi later refined the recipe in Oderzo, replacing the tequila with mezcal. The name’s link to a mezcal brand of the same name is also often mentioned; the drink’s exact origin is still disputed."
+   },
+   {
+    "year": "2020",
+    "title": "On the IBA list",
+    "text": "In 2020 the Illegal joined the IBA’s “New Era” list. The IBA recipe suggests an optional few drops of egg white and says the drink can be served in a chilled cocktail glass or over ice in a traditional clay cup."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "mezcal",
+    "name": "Espadín Mezcal"
+   },
+   {
+    "id": "rum",
+    "name": "Jamaican Overproof White Rum"
+   },
+   {
+    "id": "falernum",
+    "name": "Falernum"
+   },
+   {
+    "id": "maraschino",
+    "name": "Maraschino Liqueur (1 bar spoon)"
+   },
+   {
+    "id": "lime",
+    "name": "Fresh Lime Juice"
+   },
+   {
+    "id": "syrup",
+    "name": "Sugar Syrup"
+   },
+   {
+    "id": "egg",
+    "name": "Egg White (optional, a few drops)"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Add a bar spoon of maraschino",
+   "",
+   "",
+   "If you like, add a few drops of egg white",
+   "Fill the shaker with ice cubes",
+   "Shake very hard and long",
+   "Double strain into a chilled coupe"
+  ]
+ },
+ {
+  "slug": "irish-coffee",
+  "city": "Foynes",
+  "country": "Ireland",
+  "tagline": "A warm welcome on a stormy night.",
+  "world": "1940s flying-boat terminal · rainy night · fireside & emerald",
+  "intro": "Hot coffee, Irish whiskey, a spoonful of sugar and cold cream floating on top. Born to warm chilled travellers on a cold night.",
+  "method": "Built & floated",
+  "glassName": "Irish Coffee Glass",
+  "garnishText": "",
+  "tip": "Lightly thicken the cream by shaking it for a few seconds in a closed container: pourable yet dense, it will sit perfectly on top of the coffee. Don’t stir as you drink; sip the hot coffee through the cold cream.",
+  "story": [
+   {
+    "year": "1943",
+    "title": "A winter’s night in Foynes",
+    "text": "In 1943 chef Joe Sheridan began working at the Foynes flying-boat terminal in the west of Ireland. As the story goes, he served coffee with whiskey to chilled passengers turned back by bad weather; to those who asked, “Is this Brazilian coffee?”, he replied, “No, this is Irish coffee.”"
+   },
+   {
+    "year": "1945",
+    "title": "Shannon",
+    "text": "When Foynes closed in October 1945, Sheridan moved with his kitchen team to the new Shannon Airport. There, Irish Coffee became the traditional welcome drink offered to passengers."
+   },
+   {
+    "year": "1952",
+    "title": "San Francisco",
+    "text": "Passing through Shannon, San Francisco Chronicle writer Stanton Delaplane told Jack Koeppler, owner of the Buena Vista Cafe, about the drink. After struggling to float the cream, the bar began serving Irish Coffee on 10 November 1952; that same year Sheridan, too, emigrated to San Francisco on a job offer from Koeppler."
+   },
+   {
+    "year": "1962",
+    "title": "Legacy",
+    "text": "Joe Sheridan died in 1962 and was buried in Oakland, just outside San Francisco. The Buena Vista remains one of the most famous Irish Coffee addresses in the world."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "whiskey",
+    "name": "Irish Whiskey"
+   },
+   {
+    "id": "coffee",
+    "name": "Hot Black Coffee"
+   },
+   {
+    "id": "cream",
+    "name": "Cold Fresh Cream"
+   },
+   {
+    "id": "sugar",
+    "name": "Sugar",
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Fill the pre-warmed glass with hot coffee",
+   "Add a teaspoon of sugar",
+   "",
+   "Stir until the sugar has completely dissolved",
+   "Slowly float the cold cream over the back of a spoon"
+  ]
+ },
+ {
+  "slug": "john-collins",
+  "city": "London",
+  "country": "England",
+  "tagline": "A refreshing punch rising from Mayfair.",
+  "world": "Regency Mayfair · coffee room · spring morning",
+  "intro": "Gin, lemon, sugar and soda. Named after a legendary London head waiter, a refreshing highball that fathered the entire Collins family.",
+  "method": "Built",
+  "glassName": "Collins / Highball",
+  "garnishText": "Lemon slice and maraschino cherry",
+  "tip": "Pour the soda last, over the ice, then stir just once or twice: bubbles are the soul of a Collins. Use Old Tom gin and the drink becomes a Tom Collins.",
+  "story": [
+   {
+    "year": "Early 1800s",
+    "title": "Limmer’s",
+    "text": "Limmer’s Old House on Conduit Street in Mayfair was a meeting place for the racing set and by 1814 had become famous for its gin punch. Its coffee room had been run since at least 1807 by a head waiter named John Collins."
+   },
+   {
+    "year": "1840s",
+    "title": "Hero of a poem",
+    "text": "A poem attributed to two grandsons of the playwright Richard Brinsley Sheridan immortalised John Collins as the head waiter who made Limmer’s famous gin punch; a version of the poem was printed in 1842. The drink is held to take its name from him, though this rests on hearsay."
+   },
+   {
+    "year": "1874",
+    "title": "From John to Tom",
+    "text": "The drink crossed the Atlantic; in 1874 the “Have you seen Tom Collins?” prank that swept New York popularised the name. In 1882 Harry Johnson’s bartender’s manual distinguished the John Collins, made with Dutch gin, from the Tom Collins, made with Old Tom gin."
+   },
+   {
+    "year": "1891",
+    "title": "Whose drink?",
+    "text": "In 1891 the English physician Sir Morell Mackenzie wrote that the drink was English and had been created by John Collins; the humour magazine Punch, however, said he had misquoted the old song. The debate has never quite been settled."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "Gin"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   },
+   {
+    "id": "syrup",
+    "name": "Sugar Syrup"
+   },
+   {
+    "id": "soda",
+    "name": "Soda Water"
+   }
+  ],
+  "steps": [
+   "Fill the highball glass with ice cubes",
+   "",
+   "",
+   "",
+   "Top up with cold soda water",
+   "Stir gently once or twice",
+   "Add the lemon slice and the cherry"
+  ]
+ },
+ {
+  "slug": "jungle-bird",
+  "city": "Kuala Lumpur",
+  "country": "Malaysia",
+  "tagline": "A bittersweet tropical greeting from Kuala Lumpur.",
+  "world": "1970s Kuala Lumpur hotel · bird garden · emerald & flamingo",
+  "intro": "Dark rum, Campari, pineapple and lime. A Malaysian-born classic that brings Italian bitterness to a tropical tiki drink.",
+  "method": "Shaken",
+  "glassName": "Rocks",
+  "garnishText": "Pineapple slice",
+  "tip": "The molasses depth of blackstrap rum softens Campari’s bitterness; if you can’t find it, use a dark Jamaican rum. Squeeze the pineapple fresh and the foam on top will last much longer.",
+  "story": [
+   {
+    "year": "1973",
+    "title": "Aviary Bar",
+    "text": "When the Kuala Lumpur Hilton opened on 6 July 1973, beverage manager Jeffrey Ong created a welcome drink for its guests. The drink took its name from the colourful tropical birds visible from the Aviary Bar and was served in a bird-shaped ceramic vessel."
+   },
+   {
+    "year": "1989",
+    "title": "Into a book",
+    "text": "The recipe was first printed in John J. Poister’s The New American Bartender’s Guide, published in 1989. There it simply called for “dark rum”."
+   },
+   {
+    "year": "2002",
+    "title": "The tiki detective",
+    "text": "Tiki historian Jeff “Beachbum” Berry found the recipe in Poister’s book and republished it in his 2002 book Intoxica!, specifying “dark Jamaican rum”."
+   },
+   {
+    "year": "2010",
+    "title": "The blackstrap touch",
+    "text": "At the Painkiller bar in New York, Giuseppe González used blackstrap rum and cut back the pineapple juice. This modern version is the recipe considered standard today and adopted by the IBA."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "rum",
+    "name": "Blackstrap Rum"
+   },
+   {
+    "id": "campari",
+    "name": "Campari"
+   },
+   {
+    "id": "pineapple",
+    "name": "Pineapple Juice"
+   },
+   {
+    "id": "lime",
+    "name": "Fresh Lime Juice"
+   },
+   {
+    "id": "demerara",
+    "name": "Demerara Sugar Syrup"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake hard so the pineapple forms a fine foam",
+   "Fill the rocks glass with ice cubes",
+   "Strain over the ice",
+   "Set the pineapple slice on the rim"
+  ]
+ },
+ {
+  "slug": "kir",
+  "city": "Dijon",
+  "country": "France",
+  "tagline": "An aperitif that bears a mayor’s name.",
+  "world": "Burgundy rooftops · Dijon terrace · blackcurrant & gold",
+  "intro": "Dry white wine and a finger of blackcurrant liqueur. An elegant Burgundian aperitif that spread around the world from the receptions of Dijon’s mayor.",
+  "method": "Built",
+  "glassName": "Wine Glass",
+  "garnishText": "",
+  "tip": "For the classic Dijon style, choose Bourgogne Aligoté: the wine’s lively acidity balances the sweetness of the liqueur. Both wine and liqueur should be well chilled; a Kir never takes ice.",
+  "story": [
+   {
+    "year": "1841",
+    "title": "Cassis",
+    "text": "Commercial production of the blackcurrant liqueur crème de cassis began in 1841, and it soon became a favourite of the region’s cafés. In Burgundy, the drink made by adding a little cassis to white wine was called “blanc-cassis”."
+   },
+   {
+    "year": "1940s",
+    "title": "The Resistance priest",
+    "text": "During the Second World War, the Catholic priest Félix Kir helped 5,000 prisoners of war escape from a camp at Longvic. He was arrested and sentenced to death, but released because he was a man of the cloth."
+   },
+   {
+    "year": "1945",
+    "title": "The mayor’s glass",
+    "text": "Kir was elected mayor of Dijon in 1945 and remained in office until his death in 1968. A pioneer of the twin-town tradition, the mayor always served blanc-cassis to visiting delegations; in time the drink came to be known by his name."
+   },
+   {
+    "year": "1951",
+    "title": "The right to a name",
+    "text": "In a letter dated 20 November 1951, Kir allowed the Dijon cassis producer Lejay-Lagoute to use his name, and the “Kir” trademark was registered in March 1952. The mayor later extended the right to rival producers too; its sibling made with champagne took the name Kir Royal."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "wine",
+    "name": "Dry White Wine"
+   },
+   {
+    "id": "cassis",
+    "name": "Crème de Cassis (Blackcurrant Liqueur)"
+   }
+  ],
+  "steps": [
+   "Pour the crème de cassis into a chilled glass",
+   "Top up with well-chilled dry white wine"
+  ]
+ },
+ {
+  "slug": "last-word",
+  "city": "Detroit",
+  "country": "USA",
+  "tagline": "In equal measure, the last word.",
+  "world": "1916 Detroit club · Renaissance palazzo · chartreuse & gold",
+  "intro": "Gin, green Chartreuse, maraschino and lime, all four in equal measure. A herbal classic from pre-Prohibition Detroit, reborn almost a century later.",
+  "method": "Shaken",
+  "glassName": "Coupe",
+  "garnishText": "",
+  "tip": "With four equal ingredients, the smallest measuring error shows at once: fill the jigger to the brim and always squeeze the lime fresh. An ice-cold coupe opens up the herbal aromas of the Chartreuse more clearly.",
+  "story": [
+   {
+    "year": "1916",
+    "title": "Detroit Athletic Club",
+    "text": "Detroit Athletic Club archives show that in 1916 the Last Word was the most expensive cocktail on the club’s menu, at 35 cents. Its inventor is unknown; the drink was born just before Prohibition."
+   },
+   {
+    "year": "1951",
+    "title": "Bottoms Up",
+    "text": "Ted Saucier’s 1951 book Bottoms Up linked the drink to the Detroit Athletic Club. According to the book, it was carried to New York in the late 1910s by Frank Fogarty, a vaudeville performer who had also played in Detroit."
+   },
+   {
+    "year": "2003",
+    "title": "Rebirth in Seattle",
+    "text": "Forgotten after the Second World War, the Last Word was found in Bottoms Up in 2003 by Murray Stenson, bartender at Seattle’s Zig Zag Café, who put it on the menu. The drink first became a local cult, then spread across the whole country."
+   },
+   {
+    "year": "2000s",
+    "title": "The legacy of equal parts",
+    "text": "In the cocktail renaissance, the Last Word became a bartenders’ favourite for the flawless balance of its four equal ingredients, and it inspired new classics such as the Paper Plane."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "Gin"
+   },
+   {
+    "id": "chartreuse",
+    "name": "Green Chartreuse"
+   },
+   {
+    "id": "maraschino",
+    "name": "Maraschino Liqueur"
+   },
+   {
+    "id": "lime",
+    "name": "Fresh Lime Juice"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake hard for 12–15 seconds",
+   "Double strain into a chilled coupe"
+  ]
+ },
+ {
+  "slug": "lemon-drop-martini",
+  "city": "San Francisco",
+  "country": "USA",
+  "tagline": "A lemon sweet, reimagined in a glass.",
+  "world": "1970s San Francisco fern bar · Tiffany lamps · lemon yellow",
+  "intro": "Vodka, triple sec and fresh lemon. A bright sour from San Francisco’s “fern bar” era, named after the lemon candy.",
+  "method": "Shaken",
+  "glassName": "Martini Glass",
+  "garnishText": "",
+  "tip": "The IBA recipe has no garnish, but many bars coat the rim with fine caster sugar. Moisten the rim with a lemon slice and apply the sugar only to the outside so it doesn’t fall into the drink.",
+  "story": [
+   {
+    "year": "1969",
+    "title": "Henry Africa’s",
+    "text": "In 1969 Norman Jay Hobday opened Henry Africa’s in San Francisco’s Russian Hill neighbourhood. Decorated with hanging ferns, stained-glass lamps and antiques, the bar is considered one of the pioneers of the so-called “fern bar” movement."
+   },
+   {
+    "year": "1970s",
+    "title": "From candy to cocktail",
+    "text": "The Lemon Drop was created by Hobday at Henry Africa’s in the 1970s and most likely took its name from the lemon candy. It soon spread to many of San Francisco’s bars."
+   },
+   {
+    "year": "1990s",
+    "title": "In a shot glass",
+    "text": "In the early 1990s the Lemon Drop was often drunk as a “shooter”, in a shot glass."
+   },
+   {
+    "year": "2006",
+    "title": "On screen",
+    "text": "The Lemon Drop that Oprah Winfrey and Rachael Ray made on The Oprah Winfrey Show in 2006 sent its popularity soaring again. The IBA lists it today as the “Lemon Drop Martini”."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "vodka",
+    "name": "Vodka"
+   },
+   {
+    "id": "triple",
+    "name": "Triple Sec"
+   },
+   {
+    "id": "lemon",
+    "name": "Fresh Lemon Juice"
+   }
+  ],
+  "steps": [
+   "",
+   "",
+   "",
+   "Fill the shaker with ice cubes",
+   "Shake hard",
+   "Double strain into a chilled martini glass"
+  ]
+ },
+ {
+  "slug": "long-island-iced-tea",
+  "city": "Long Island",
+  "country": "USA",
+  "tagline": "No tea, but nobody notices.",
+  "world": "1970s Long Island beach · dunes & boardwalk · sunset",
+  "intro": "Five white spirits, lemon, syrup and a finger of cola. Looking like iced tea without a single drop of tea in it, the most audacious highball of the 1970s.",
+  "method": "Built",
+  "glassName": "Highball",
+  "garnishText": "Lemon slice (optional)",
+  "tip": "Each of the five spirits is only 15 ml: get the measures wrong and the balance collapses at once. Add the cola only for colour and a light fizz; any more drowns the freshness of the lemon.",
+  "story": [
+   {
+    "year": "1920s",
+    "title": "The Tennessee claim",
+    "text": "According to a rival story, the drink’s first version was made during Prohibition by a man nicknamed “Old Man Bishop” in a community called Long Island in Kingsport, Tennessee. This version contained whiskey and maple syrup; the tale is undocumented."
+   },
+   {
+    "year": "1972",
+    "title": "Oak Beach Inn",
+    "text": "Bartender Robert “Rosebud” Butt says he created the drink in 1972 at the Oak Beach Inn on Long Island, for a competition in which using triple sec was compulsory. The result contained no tea, yet resembled iced tea in colour and taste."
+   },
+   {
+    "year": "1980s",
+    "title": "Going global",
+    "text": "By Butt’s account, the drink was being served in every bar on Long Island by the mid-1970s, and in the 1980s it became known worldwide. Today the IBA counts it among its “Contemporary Classics”."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "vodka",
+    "name": "Vodka"
+   },
+   {
+    "id": "tequila",
+    "name": "Tequila"
+   },
+   {
+    "id": "rum",
+    "name": "White Rum"
+   },
+   {
+    "id": "gin",
+    "name": "Gin"
+   },
+   {
+    "id": "cointreau",
+    "name": "Cointreau"
+   },
+   {
+    "id": "lemon",
+    "name": "Lemon Juice"
+   },
+   {
+    "id": "syrup",
+    "name": "Sugar Syrup"
+   },
+   {
+    "id": "cola",
+    "name": "Cola (to top up)"
+   }
+  ],
+  "steps": [
+   "Fill the highball glass to the brim with ice cubes",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "Top up with a finger of cola",
+   "Stir gently",
+   "If you like, garnish with a lemon slice"
+  ]
+ },
+ {
+  "slug": "manhattan",
+  "city": "New York",
+  "country": "USA",
+  "tagline": "A velvet classic bearing a city’s name.",
+  "world": "1880s Broadway saloon · gas lamps · burgundy & gold",
+  "intro": "Rye whiskey, sweet vermouth and a dash of Angostura. Stirred and crowned with a cherry, New York’s most noble cocktail.",
+  "method": "Stirred",
+  "glassName": "Cocktail Glass",
+  "garnishText": "Cocktail cherry",
+  "tip": "Once opened, vermouth ages like wine: keep the bottle in the fridge and finish it within a few weeks. Fresh vermouth is the Manhattan’s velvet.",
+  "story": [
+   {
+    "year": "1874",
+    "title": "The Manhattan Club legend",
+    "text": "According to the best-known story, the drink was born in 1874 at New York’s Manhattan Club, at a party given by Jennie Jerome (Winston Churchill’s mother) in honour of Samuel J. Tilden. But Jennie was in England at the time; her son Winston had been born there on 30 November 1874. The story is a legend."
+   },
+   {
+    "year": "1874–1881",
+    "title": "George Black’s bar",
+    "text": "According to the findings of historian David Wondrich, George Black ran a bar called the “Manhattan Inn” on Broadway from 1874 until his death in 1881. A bartender’s memoir published in 1923 says that “the Manhattan was invented by a man named Black”, which is today seen as the most plausible origin."
+   },
+   {
+    "year": "1882",
+    "title": "The first record",
+    "text": "The earliest known written mention appeared on 5 September 1882 in a newspaper’s New York column, which reported that a mixture of whiskey, vermouth and bitters was the new fashion and went by the name of the “Manhattan”, “Turf Club” or “Jockey Club” cocktail."
+   },
+   {
+    "year": "1884",
+    "title": "Into the books",
+    "text": "The first full recipes were published in 1884 in several bartenders’ books, most notably O.H. Byron’s The Modern Bartenders’ Guide. Having survived the Prohibition years on Canadian whisky, the Manhattan is made with rye whiskey in today’s IBA recipe."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "rye",
+    "name": "Rye Whiskey"
+   },
+   {
+    "id": "vermouth",
+    "name": "Sweet Red Vermouth"
+   },
+   {
+    "id": "bitters",
+    "name": "Angostura Bitters"
+   }
+  ],
+  "steps": [
+   "Fill the mixing glass with ice cubes",
+   "",
+   "",
+   "Add a dash of Angostura",
+   "Stir calmly for 30 seconds",
+   "Strain into a chilled cocktail glass",
+   "Drop the cherry into the bottom of the glass"
+  ]
+ },
+ {
+  "slug": "martinez",
+  "city": "Martinez",
+  "country": "USA",
+  "tagline": "The Martini’s sweet and mysterious ancestor.",
+  "world": "Gold Rush California · Carquinez Strait · sunset",
+  "intro": "Equal parts gin and sweet vermouth, a bar spoon of maraschino and orange bitters. A ruby-hued 19th-century classic, considered the ancestor of the Martini.",
+  "method": "Stirred",
+  "glassName": "Coupe",
+  "garnishText": "Lemon peel",
+  "tip": "For a more historic Martinez, try a lightly sweet Old Tom gin in place of London Dry. Expressing the lemon peel over the glass lightens the weight of the vermouth.",
+  "story": [
+   {
+    "year": "1860s",
+    "title": "The San Francisco legend",
+    "text": "According to one account, the famous bartender Jerry Thomas made this drink at San Francisco’s Occidental Hotel for a traveller bound for the town of Martinez. Historians consider the story weak."
+   },
+   {
+    "year": "1874",
+    "title": "The town’s claim",
+    "text": "According to a plaque in Martinez, in 1874 bartender Julio Richelieu made the first “Martinez Special” for a miner who arrived with a fistful of gold nuggets and asked for something special. The plaque’s story, too, rests not on documents but on local legend."
+   },
+   {
+    "year": "1884",
+    "title": "The first written trace",
+    "text": "The name Martinez first appeared in print in 1884, in O.H. Byron’s The Modern Bartenders’ Guide. The book described the recipe briefly as “like a Manhattan, only with gin instead of whisky”."
+   },
+   {
+    "year": "1887",
+    "title": "The road to the Martini",
+    "text": "Jerry Thomas’s book, published in 1887 after his death, gave the full recipe: Old Tom gin, vermouth, maraschino and Boker’s bitters. Simplified over time with drier gin and vermouth, the Martinez is considered the direct ancestor of the Martini."
+   }
+  ],
+  "ingredients": [
+   {
+    "id": "gin",
+    "name": "London Dry Gin"
+   },
+   {
+    "id": "vermouth",
+    "name": "Sweet Red Vermouth"
+   },
+   {
+    "id": "maraschino",
+    "name": "Maraschino Liqueur (1 bar spoon)"
+   },
+   {
+    "id": "orangebitters",
+    "name": "Orange Bitters"
+   }
+  ],
+  "steps": [
+   "Fill the mixing glass with ice cubes",
+   "",
+   "",
+   "Add a bar spoon of maraschino",
+   "Add two dashes of orange bitters",
+   "Stir calmly for 30 seconds",
+   "Strain into a chilled coupe",
+   "Express the lemon peel over the surface and perch it on the rim"
+  ]
+ }
+]
